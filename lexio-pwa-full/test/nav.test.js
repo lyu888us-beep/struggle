@@ -866,7 +866,7 @@ function animClean() {
   await sleep(20);
   check('voice-00 例句播放失败也不会回退到设备语音',gradeDom.window.__gradeSpeechCalls===speechBeforeExample);
 
-  const shortPhraseIndex = usGradeWords.findIndex(word => word.word==='ginger');
+  const shortPhraseIndex = usGradeWords.findIndex(word => word.word==='exhaust');
   const shortPhraseWord = usGradeWords[shortPhraseIndex];
   gradeDom.window.__lexioStudy.goTo(shortPhraseIndex);
   const shortPhraseButton = gradeDoc.getElementById('exampleSpeak');
@@ -876,7 +876,7 @@ function animClean() {
   shortPhraseButton.disabled=false; // Exercise the defensive handler for a missing recording.
   shortPhraseButton.click();
   check('没有精确 voice-00 例句时明确禁用且不借用设备语音或其他录音',
-    shortPhraseIndex>=0 && shortPhraseWord.example==='ginger is used in recipes' && shortPhraseInitiallyDisabled &&
+    shortPhraseIndex>=0 && shortPhraseWord.example==='The exhaust pipe is rusty.' && shortPhraseInitiallyDisabled &&
     shortPhraseButton.title.includes('不会使用设备语音') &&
     gradeDoc.getElementById('tryVoicedCard').hidden &&
     (gradeDom.window.__gradeAudioInstances||[]).length===audioBeforeUnmappedExample &&
