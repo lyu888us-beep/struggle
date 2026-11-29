@@ -331,19 +331,22 @@ const dir=path.join(__dirname,'..');
   const usExampleSentenceManifest=JSON.parse(fs.readFileSync(path.join(dir,'media/voice/sentence-audio-manifest.json')));
   const usGradeExampleBatch015=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-015-us-grade-examples');
   const usGradeExampleBatch016=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-016-us-grade-examples');
+  const usGradeExampleBatch017=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-017-us-grade-examples');
   assert.ok(usGradeExampleBatch015,'US grade exact-text sentence batch 015 is recorded');
   assert.ok(usGradeExampleBatch016,'US grade exact-text sentence batch 016 is recorded');
+  assert.ok(usGradeExampleBatch017,'US grade exact-text sentence batch 017 is recorded');
   assert.equal(usGradeExampleBatch015.clipsPublished,454);
   assert.equal(usGradeExampleBatch016.clipsPublished,356);
-  assert.equal(mappedUSExamples.length,812);
-  const expectedMappedUSExamples=['I feel warm.','The meal was amazingly cheap.',...usGradeExampleBatch015.items.map(item=>item.text),...usGradeExampleBatch016.items.map(item=>item.text)].sort();
+  assert.equal(usGradeExampleBatch017.clipsPublished,74);
+  assert.equal(mappedUSExamples.length,886);
+  const expectedMappedUSExamples=['I feel warm.','The meal was amazingly cheap.',...usGradeExampleBatch015.items.map(item=>item.text),...usGradeExampleBatch016.items.map(item=>item.text),...usGradeExampleBatch017.items.map(item=>item.text)].sort();
   assert.deepEqual(mappedUSExamples.map(word=>word.example).sort(),expectedMappedUSExamples);
   for(const word of mappedUSExamples){
     const clip=recordings[word.example],url=`./media/voice/${clip}.mp3`;
     assert.ok(cached.includes(url),`US example is not listed for offline playback: ${word.example}`);
     assert.ok(fs.readFileSync(path.join(dir,url)).length>1000,`US example clip is missing: ${word.example}`);
   }
-  console.log('✓ 1,942 条美国年级例句中，2 条精确复用、810 条新增 voice-00 录音；内容排除及不安全/歧义切点均未发布');
+  console.log('✓ 1,942 条美国年级例句中，2 条原有精确映射、884 条新增 voice-00 录音；78 条内容排除与不安全/歧义切点均未发布');
   for(const clip of clips){const url=`./media/voice/${clip}.mp3`;assert.ok(cached.includes(url));const mp3=fs.readFileSync(path.join(dir,url));assert.ok(mp3.length>1000);
     const buf=mp3.buffer.slice(mp3.byteOffset,mp3.byteOffset+mp3.length);
     for(const [range,status,size] of [['bytes=0-1',206,2],['bytes=-9',206,9],[`bytes=${buf.byteLength}-`,416,0],[null,200,buf.byteLength]]){
@@ -730,6 +733,7 @@ const dir=path.join(__dirname,'..');
   console.log('✓ 句子补录批次 014：最后 7 条逐项语境复核、精确对齐、双解码及离线资源验证通过（未人工听检）');
   const sentenceBatch015=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-015-us-grade-examples');
   const sentenceBatch016=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-016-us-grade-examples');
+  const sentenceBatch017=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-017-us-grade-examples');
   assert.ok(sentenceBatch015,'US grade exact-text sentence batch 015 is recorded');
   assert.equal(sentenceBatch015.itemsConsidered,486);
   assert.equal(sentenceBatch015.clipsPublished,454);
@@ -814,6 +818,13 @@ const dir=path.join(__dirname,'..');
       assert.equal(recovered.alignment,'PocketSphinx exact token sequence');
       assert.equal(recordings[recovered.text],item.clip);
       assert.ok(cached.includes(`./media/voice/${item.clip}.mp3`));
+    }else if(sentenceBatch017.items.some(candidate=>candidate.clip===item.clip)){
+      const recoveredLater=sentenceBatch017.items.find(candidate=>candidate.clip===item.clip);
+      assert.equal(item.reason,'unsafe-boundary','only a prior boundary-only skip may be recovered later');
+      assert.equal(recoveredLater.safe,true);
+      assert.equal(recoveredLater.alignment,'PocketSphinx exact token sequence');
+      assert.equal(recordings[recoveredLater.text],item.clip);
+      assert.ok(cached.includes(`./media/voice/${item.clip}.mp3`));
     }else{
       assert.ok(!Object.values(recordings).includes(item.clip),'unrecovered unsafe clip must not be mapped');
       assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${item.clip}.mp3`)),'unrecovered unsafe clip must not be published');
@@ -883,18 +894,107 @@ const dir=path.join(__dirname,'..');
     assert.equal(item.clip,`s-${item.textSha256.slice(0,16)}`);
     assert.ok(usExamples.some(word=>require('node:crypto').createHash('sha256').update(word.example.trim()).digest('hex')===item.textSha256));
     assert.ok(['unsafe-boundary','ambiguous-source-content'].includes(item.reason));
+    const recovered=sentenceBatch017.items.find(candidate=>candidate.clip===item.clip);
+    if(recovered){
+      assert.equal(item.reason,'unsafe-boundary','only a previously boundary-only skip can be independently recovered');
+      assert.equal(recovered.safe,true);
+      assert.equal(recovered.alignment,'PocketSphinx exact token sequence');
+      assert.equal(recordings[recovered.text],item.clip);
+      assert.ok(cached.includes(`./media/voice/${item.clip}.mp3`));
+    }else{
+      assert.ok(!Object.values(recordings).includes(item.clip));
+      assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${item.clip}.mp3`)));
+      assert.ok(!cached.includes(`./media/voice/${item.clip}.mp3`));
+    }
+  }
+  console.log('✓ 例句批次 016：390 条先筛查；356 条通过精确对齐、安静切点和解码发布；56 条内容排除与 34 条不安全/歧义行均未发布（未人工听检）');
+  assert.ok(sentenceBatch017,'US grade exact-text sentence batch 017 is recorded');
+  assert.equal(sentenceBatch017.itemsConsidered,82);
+  assert.equal(sentenceBatch017.eligibleRows,82);
+  assert.equal(sentenceBatch017.clipsPublished,74);
+  assert.equal(sentenceBatch017.skippedAfterSafetyChecks,8);
+  assert.equal(sentenceBatch017.unsafeBoundaries,4);
+  assert.deepEqual(sentenceBatch017.alignmentFailedGroups,[]);
+  assert.equal(sentenceBatch017.generatedSourceClips,9);
+  assert.equal(sentenceBatch017.decodedSourceClips,10);
+  assert.deepEqual(sentenceBatch017.reusedPreviouslyGeneratedSourceTrackIndices,[0]);
+  assert.equal(sentenceBatch017.individuallyHumanListened,false);
+  assert.equal(sentenceBatch017.items.length,74);
+  assert.equal(new Set(sentenceBatch017.items.map(item=>item.text)).size,74);
+  assert.equal(sentenceBatch017.groupReports.length,10);
+  assert.deepEqual(sentenceBatch017.groupReports.map(group=>group.rows),[1,1,10,10,10,10,10,10,10,10]);
+  assert.deepEqual(sentenceBatch017.groupReports.map(group=>group.alignedRows),[1,1,10,10,10,10,10,10,10,10]);
+  assert.deepEqual(sentenceBatch017.groupReports.map(group=>group.published),[1,1,10,10,8,8,10,6,10,10]);
+  assert.deepEqual(sentenceBatch017.groupReports.map(group=>group.skipped),[0,0,0,0,2,2,0,4,0,0]);
+  assert.deepEqual(sentenceBatch017.groupReports.map(group=>group.unsafeBoundaries),[0,0,0,0,1,1,0,2,0,0]);
+  assert.equal(sentenceBatch017.groupReports.reduce((sum,group)=>sum+group.rows,0),82);
+  assert.equal(sentenceBatch017.groupReports.reduce((sum,group)=>sum+group.alignedRows,0),82);
+  assert.equal(sentenceBatch017.groupReports.reduce((sum,group)=>sum+group.published,0),74);
+  assert.equal(sentenceBatch017.groupReports.reduce((sum,group)=>sum+group.skipped,0),8);
+  assert.equal(sentenceBatch017.sourceTrackReports.length,10);
+  assert.ok(sentenceBatch017.sourceTrackReports.every(track=>track.exactTokenSequenceMatched&&track.decoded));
+  assert.equal(sentenceBatch017.sourceTrackReports.filter(track=>track.sourceOrigin==='generated-this-batch').length,9);
+  assert.equal(sentenceBatch017.sourceTrackReports.filter(track=>track.sourceOrigin==='previously-generated-probe-reused').length,1);
+  assert.equal(sentenceBatch017.contentSafetyReview.candidateSentencesReviewed,82);
+  assert.equal(sentenceBatch017.contentSafetyReview.newCandidatesCleared,80);
+  assert.equal(sentenceBatch017.contentSafetyReview.recoveredPreviouslyScreenedSafeCutSkips,2);
+  assert.equal(sentenceBatch017.contentSafetyReview.excludedCandidates,0);
+  assert.equal(sentenceBatch017.contentSafetyReview.protectedPriorExclusionsRetried,0);
+  assert.equal(sentenceBatch017.contentSafetyReview.excludedTextSha256.length,0);
+  assert.equal(sentenceBatch017.contentSafetyReview.individualTextDecisions.length,82);
+  assert.ok(sentenceBatch017.contentSafetyReview.individualTextDecisions.every(item=>item.decision==='cleared'));
+  assert.equal(sentenceBatch017.priorBatch016SafeCutRecovery.priorBatchId,'sentence-batch-016-us-grade-examples');
+  assert.equal(sentenceBatch017.priorBatch016SafeCutRecovery.recoveredCount,2);
+  assert.equal(sentenceBatch017.priorBatch016SafeCutRecovery.recoveredItems.length,2);
+  assert.match(sentenceBatch017.priorBatch016SafeCutRecovery.method,/as its own voice-00\/en-US utterance/);
+  const prior016UnsafeClips=new Set(sentenceBatch016.skippedItems.filter(item=>item.reason==='unsafe-boundary').map(item=>item.clip));
+  assert.deepEqual(sentenceBatch017.priorBatch016SafeCutRecovery.recoveredItems.map(item=>item.clip).sort(),['s-c47a364a8572f72a','s-d16c9f9f7e66bbaf'].sort());
+  for(const item of sentenceBatch017.items){
+    const id='s-'+require('node:crypto').createHash('sha256').update(item.text.trim()).digest('hex').slice(0,16);
+    assert.equal(item.clip,id);
+    assert.equal(item.safe,true);
+    assert.equal(item.source.startsWith('us-grade:'),true);
+    assert.ok(usExamples.some(word=>word.example.trim()===item.text),`published clip is not a US grade example: ${item.text}`);
+    assert.equal(recordings[item.text],id);
+    assert.equal(item.alignment,'PocketSphinx exact token sequence');
+    assert.equal(item.ffmpegDecoded,true);
+    assert.ok(!allReviewedExcludedHashes.includes(require('node:crypto').createHash('sha256').update(item.text.trim()).digest('hex')),'protected content-screened text is never retried');
+    const bytes=fs.readFileSync(path.join(dir,'media/voice',`${id}.mp3`));
+    assert.equal(bytes.length,item.bytes);
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),item.sha256);
+    assert.ok(cached.includes(`./media/voice/${id}.mp3`));
+  }
+  const sentenceBatch017SkippedClips=new Set();
+  for(const item of sentenceBatch017.skippedItems){
+    assert.match(item.textSha256,/^[a-f0-9]{64}$/);
+    assert.equal(item.clip,`s-${item.textSha256.slice(0,16)}`);
+    assert.equal(item.reason,'unsafe-boundary');
+    assert.ok(usExamples.some(word=>require('node:crypto').createHash('sha256').update(word.example.trim()).digest('hex')===item.textSha256));
     assert.ok(!Object.values(recordings).includes(item.clip));
     assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${item.clip}.mp3`)));
     assert.ok(!cached.includes(`./media/voice/${item.clip}.mp3`));
+    sentenceBatch017SkippedClips.add(item.clip);
   }
-  console.log('✓ 例句批次 016：390 条先筛查；356 条通过精确对齐、安静切点和解码发布；56 条内容排除与 34 条不安全/歧义行均未发布（未人工听检）');
+  assert.ok(sentenceBatch017.skippedItems.every(item=>!Object.hasOwn(item,'text')),'skipped source sentences stay withheld from the release manifest');
+  assert.equal(sentenceBatch017.unsafeBoundaryDetails.length,4);
+  for(const boundary of sentenceBatch017.unsafeBoundaryDetails){
+    assert.ok(boundary.minimum20msRms>boundary.thresholdRms);
+    assert.equal(boundary.thresholdRms,160);
+    assert.ok(sentenceBatch017SkippedClips.has(boundary.leftClip));
+    assert.ok(sentenceBatch017SkippedClips.has(boundary.rightClip));
+  }
+  for(const item of sentenceBatch017.priorBatch016SafeCutRecovery.recoveredItems){
+    assert.ok(prior016UnsafeClips.has(item.clip),'only prior batch-016 boundary-only skips are retried');
+    assert.ok(!allReviewedExcludedHashes.includes(item.textSha256),'a protected content exclusion is never recovered');
+  }
+  console.log('✓ 例句批次 017：82 条精确对齐，74 条解码并发布；4 个不安全切点关联的 8 条保留跳过；恢复 2 条旧边界暂缓句；未人工听检');
   const voiceQueue=spawnSync(process.execPath,['scripts/voice-queue.mjs'],{cwd:dir,encoding:'utf8'});
   assert.equal(voiceQueue.status,0,voiceQueue.stderr||voiceQueue.stdout);
   const queueSummary=JSON.parse(voiceQueue.stdout);
   assert.equal(queueSummary.uniqueRecordableSentences,19298);
   assert.equal(queueSummary.contentExcludedSentences,78);
-  assert.equal(queueSummary.recordedRecordableSentences,18238);
-  assert.equal(queueSummary.pendingRecordableSentences,1060);
+  assert.equal(queueSummary.recordedRecordableSentences,18312);
+  assert.equal(queueSummary.pendingRecordableSentences,986);
   assert.equal(queueSummary.uniqueDictionaryPhrases,471);
   assert.equal(queueSummary.recordedDictionaryPhrases,471);
   assert.equal(queueSummary.pendingDictionaryPhrases,0);
@@ -908,12 +1008,12 @@ const dir=path.join(__dirname,'..');
   const uniqueUSExampleTexts=new Set(usExamples.map(word=>word.example.trim()));
   const unmappedUSExampleTexts=[...uniqueUSExampleTexts].filter(text=>!Object.hasOwn(recordings,text));
   assert.equal(uniqueUSExampleTexts.size,1942);
-  assert.equal(unmappedUSExampleTexts.length,1130);
+  assert.equal(unmappedUSExampleTexts.length,1056);
   const excludedUSExamples=unmappedUSExampleTexts.filter(text=>contentScreenExcludedTexts.includes(text));
   const recordableUnmappedUSExamples=unmappedUSExampleTexts.filter(text=>!contentScreenExcludedTexts.includes(text));
   assert.equal(excludedUSExamples.length,78);
-  assert.equal(recordableUnmappedUSExamples.length,1052);
+  assert.equal(recordableUnmappedUSExamples.length,978);
   assert.ok(recordableUnmappedUSExamples.every(text=>pendingTexts.has(text)), 'every recordable unmapped US-grade example is queued for exact voice-00 recording');
   assert.ok(excludedUSExamples.every(text=>!pendingTexts.has(text)), 'content-screened examples are not offered for recording again');
-  console.log('✓ 19,298 条可录完整句中 18,238 条有 voice-00 录音，1,060 条待录；美国年级还缺 1,130 条例句，其中 78 条内容排除、1,052 条仍待录；471 个词典短语均有映射');
+  console.log('✓ 19,298 条可录完整句中 18,312 条有 voice-00 录音，986 条待录；美国年级还缺 1,056 条例句，其中 78 条内容排除、978 条仍待录；471 个词典短语均有映射');
 })().catch(e=>{console.error(e);process.exitCode=1;});

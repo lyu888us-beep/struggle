@@ -21106,6 +21106,1861 @@
         "recoveredCount": 7,
         "method": "These seven rows were previously withheld only because the older source had unsafe boundaries. Each was independently re-aligned in a new source window and passed a new quiet-cut check; no prior content-screen exclusion was retried."
       }
+    },
+    {
+      "id": "sentence-batch-017-us-grade-examples",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 82,
+      "eligibleRows": 82,
+      "clipsPublished": 74,
+      "skippedAfterSafetyChecks": 8,
+      "unsafeBoundaries": 4,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 9,
+      "decodedSourceClips": 10,
+      "individuallyHumanListened": false,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "voice-00/en-US source tracks; PocketSphinx exact-token alignment; conservative low-energy sentence cuts",
+      "groupCutMethod": "Only exact aligned transcript windows were cut. For each inter-sentence boundary, choose the lowest-energy 20 ms sample in the aligned gap; threshold RMS <=160. Adjacent rows at any failed boundary were withheld; no forced cuts.",
+      "sourceAudioGroups": [
+        "us-grade-sentence-batch-003-track-00",
+        "us-grade-sentence-batch-003-track-01",
+        "us-grade-sentence-batch-003-track-02",
+        "us-grade-sentence-batch-003-track-03",
+        "us-grade-sentence-batch-003-track-04",
+        "us-grade-sentence-batch-003-track-05",
+        "us-grade-sentence-batch-003-track-06",
+        "us-grade-sentence-batch-003-track-07",
+        "us-grade-sentence-batch-003-track-08",
+        "us-grade-sentence-batch-003-track-09"
+      ],
+      "sourceTrackReports": [
+        {
+          "index": 0,
+          "rows": 1,
+          "exactSequenceRows": 1,
+          "published": 1,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b0.mp3",
+          "bytes": 13810,
+          "sha256": "fc295a571d3fcf1a5d298fc238d0def202c54d130f7d15d5e9df5141aca4feab",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "previously-generated-probe-reused"
+        },
+        {
+          "index": 1,
+          "rows": 1,
+          "exactSequenceRows": 1,
+          "published": 1,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b1.mp3",
+          "bytes": 14228,
+          "sha256": "8d46a43d99cb1eea7736234a45ffc558bc61e129995ea949e12cc87a4ef46279",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 2,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 10,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b2.mp3",
+          "bytes": 227805,
+          "sha256": "06a92dffc169c61b94aeecee388f69c734979a44d7864180d308b89cb097bc45",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 3,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 10,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b3.mp3",
+          "bytes": 201892,
+          "sha256": "69e8c8f30741cdcaa556594ca87d6b0239ceab2e6f0d8e372c98a8397ab5ae3b",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 4,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 8,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b4.mp3",
+          "bytes": 206907,
+          "sha256": "610ecca04236afc11ba3a3cfc1527af1439e773fd7c97f3a0904a9a97daa0ee3",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 5,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 8,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b5.mp3",
+          "bytes": 222790,
+          "sha256": "f24ea76b7a667038563dc42ccd6550ca6552936585dd2a9078a26553efff3443",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 6,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 10,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b6.mp3",
+          "bytes": 231567,
+          "sha256": "2ff36002cc162ca98cbbcc847bb2c03e79baac8aa5faa2dcc9bd4c7d48a5cdfd",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 7,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 6,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b7.mp3",
+          "bytes": 210042,
+          "sha256": "fb851a608316b4b3e6f0a8bf0c5ce181d8a426130a889688ba7fca8ccb2a72ae",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 8,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 10,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b8.mp3",
+          "bytes": 202728,
+          "sha256": "9fd97aa2a3afea52eebdeea1cf7e1c317d1d5a6df3bc8a56bfcac3e47835432e",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 9,
+          "rows": 10,
+          "exactSequenceRows": 10,
+          "published": 10,
+          "decoded": true,
+          "exactTokenSequenceMatched": true,
+          "file": "b9.mp3",
+          "bytes": 232612,
+          "sha256": "4a8b6ea4b9cd470114d1d73816166abfedaa2ed852df4f94ba97308a3ddc53fa",
+          "individuallyHumanListened": false,
+          "sourceOrigin": "generated-this-batch"
+        }
+      ],
+      "groupReports": [
+        {
+          "group": 0,
+          "rows": 1,
+          "alignedRows": 1,
+          "published": 1,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourceBytes": 13810,
+          "sourceSha256": "fc295a571d3fcf1a5d298fc238d0def202c54d130f7d15d5e9df5141aca4feab",
+          "sourceDecoded": true
+        },
+        {
+          "group": 1,
+          "rows": 1,
+          "alignedRows": 1,
+          "published": 1,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourceBytes": 14228,
+          "sourceSha256": "8d46a43d99cb1eea7736234a45ffc558bc61e129995ea949e12cc87a4ef46279",
+          "sourceDecoded": true
+        },
+        {
+          "group": 2,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourceBytes": 227805,
+          "sourceSha256": "06a92dffc169c61b94aeecee388f69c734979a44d7864180d308b89cb097bc45",
+          "sourceDecoded": true
+        },
+        {
+          "group": 3,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourceBytes": 201892,
+          "sourceSha256": "69e8c8f30741cdcaa556594ca87d6b0239ceab2e6f0d8e372c98a8397ab5ae3b",
+          "sourceDecoded": true
+        },
+        {
+          "group": 4,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 8,
+          "skipped": 2,
+          "unsafeBoundaries": 1,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourceBytes": 206907,
+          "sourceSha256": "610ecca04236afc11ba3a3cfc1527af1439e773fd7c97f3a0904a9a97daa0ee3",
+          "sourceDecoded": true,
+          "unsafeBoundaryDetails": [
+            {
+              "sourceTrack": 4,
+              "boundary": 8,
+              "leftClip": "s-cd43874cc80f9b8f",
+              "rightClip": "s-bf0da49bd3344a6a",
+              "minimum20msRms": 168.69614881496258,
+              "thresholdRms": 160
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 8,
+          "skipped": 2,
+          "unsafeBoundaries": 1,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourceBytes": 222790,
+          "sourceSha256": "f24ea76b7a667038563dc42ccd6550ca6552936585dd2a9078a26553efff3443",
+          "sourceDecoded": true,
+          "unsafeBoundaryDetails": [
+            {
+              "sourceTrack": 5,
+              "boundary": 4,
+              "leftClip": "s-ee68d190d8da4ae1",
+              "rightClip": "s-028385c2953c44d9",
+              "minimum20msRms": 213.5696461344636,
+              "thresholdRms": 160
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourceBytes": 231567,
+          "sourceSha256": "2ff36002cc162ca98cbbcc847bb2c03e79baac8aa5faa2dcc9bd4c7d48a5cdfd",
+          "sourceDecoded": true
+        },
+        {
+          "group": 7,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 6,
+          "skipped": 4,
+          "unsafeBoundaries": 2,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourceBytes": 210042,
+          "sourceSha256": "fb851a608316b4b3e6f0a8bf0c5ce181d8a426130a889688ba7fca8ccb2a72ae",
+          "sourceDecoded": true,
+          "unsafeBoundaryDetails": [
+            {
+              "sourceTrack": 7,
+              "boundary": 2,
+              "leftClip": "s-b5cd7eb7e7fa4e2f",
+              "rightClip": "s-3a5a0e9093c45170",
+              "minimum20msRms": 177.31559082607484,
+              "thresholdRms": 160
+            },
+            {
+              "sourceTrack": 7,
+              "boundary": 6,
+              "leftClip": "s-b6a9fc83505b7b10",
+              "rightClip": "s-be64c8d3740a4845",
+              "minimum20msRms": 174.04739835745895,
+              "thresholdRms": 160
+            }
+          ]
+        },
+        {
+          "group": 8,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 8,
+          "sourceFile": "b8.mp3",
+          "sourceBytes": 202728,
+          "sourceSha256": "9fd97aa2a3afea52eebdeea1cf7e1c317d1d5a6df3bc8a56bfcac3e47835432e",
+          "sourceDecoded": true
+        },
+        {
+          "group": 9,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "exactTokenSequenceMatched": true,
+          "sourceTrack": 9,
+          "sourceFile": "b9.mp3",
+          "sourceBytes": 232612,
+          "sourceSha256": "4a8b6ea4b9cd470114d1d73816166abfedaa2ed852df4f94ba97308a3ddc53fa",
+          "sourceDecoded": true
+        }
+      ],
+      "contentSafetyReview": {
+        "reviewMethod": "Individual exact-text content review; only ordinary classroom, household, nature, food, literature, and neutral everyday sentences were selected. Previously excluded/held content was not retried, except the two explicit prior unsafe-boundary-only rows which were separately reviewed and are being regenerated as isolated exact utterances.",
+        "candidateSentencesReviewed": 82,
+        "newCandidatesCleared": 80,
+        "recoveredPreviouslyScreenedSafeCutSkips": 2,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "individualTextDecisions": [
+          {
+            "textSha256": "d16c9f9f7e66bbaff2280cdbf0c7f350e26209282d09c1e791c3ad021a8f1c88",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "c47a364a8572f72a997647ddf85c4c13b60880c2d6aa646f0b6c4239eaec67e7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "16538416b32ec7ed61db282ff2001b5863de2a03dfe8effe3553ba15e2b32cc4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e05490ae1b08de4e3fbccb1192e59c6d32d24a00bd530d3838eedc8eda0da373",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5f8810d2443b07418b345d5cbbdeebc6f6d04d8215ffe7f57706ea3c1f0313eb",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "73d98226f0c2a190c8498137ba3aad463c3f7dbab29f44678b09d701529d99e7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "328b4b65b08f96219270054fff737f35dc4743642a1037b6538da8ddb3b1a715",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b46b0b1ed995d38cbd20c6a8689fc8b775c0a15398c3af0a3ee4c69d04f9399e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "02a7522dcd2479094456318c0087fc352bd55dfedcde1aa88ae6934b98702752",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e3a0e5a5783c12e3f6c1553ce92b8e7bce980737a8a45f6eee3f6f6dc7947056",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f051840db7d249daef34900e35f915cfd0e3f1f1bad277e8953fb6a810a738a6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3f1cc33cb8a4100b9cce62778023fc88e055df55f8118d317462903a11bd08f4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0389b7fd30325a475c8a385cd9255b36f9bca90603d590085be4b0170622e850",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "de97f714d0f5cf45e3d9d91bfde5d7503f92001b3b0dc7a3082a2832d0cfc980",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "159e0e1a3ba4a098c50157c8acdc5ce43efa11058e0840049ce767888bfbbc7d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4cc0711e1a5ac121017105367037bdcc9cf55253002fc966d9a3e261fa437323",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bf4fed72843c50e42bae7ad6d578d3bcbacf92c2d6087142e2efb3541e41758e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "eaba03162776ca23767beb227bac50e7d54eb90b6ce435e214f7d3cac7546689",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0a26b10adc011e8ec1f7e14894ca6fa4f3d4aef27cde35c28602c011386378a6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2a296ed4db75650991d0109e7b019b468028fc9878ae881dc40aaba21319f2e4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "824014eea751205a0eaa62a5512cbde287360360c2cacab712b91210604645ef",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "70e45cf9e4857ffcd06ffe66cc8ed14d004fa18db9cbb33a82fbe0f31cc8c2e7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7be6704bd2998d22c44ed213c37d3ecd5eac18e74704478eaa8be0a19e99880c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bcaaf285ad6e66534b2f2d55a7dd2c3c50e52e6287860f5a8a37c4d74d4a7691",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9ac295f595694fc83ddb18b2bdb8c01f7f969e0c177c45a8672a5b0b89f246bb",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2c6d8efe99f3fb5ef2b6d9951251ea312e80b9d3e0429a92e3fb24d833cf14ca",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "140cd66df6690f20052bc5b4584e14c73eed24285686e6fd418825fde0b0280f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f057ba0cd1f0b04d6d00a9aff1bdf0e6ef969bc331575f0cca332b3f09ab7969",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9187251767f5345febfb445b6647148272aae3b3e897c399026a6f15e1f6856b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d020d8bf26fc613e2161bd3ba03c2f136bcc787395da2eb1dddf9df6eff23911",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "cd43874cc80f9b8f17ccf1fdf8f08ca906456c5c0f294b62f4c8ff67d647d860",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bf0da49bd3344a6a86687c2da7fb0b8aff6ad38110919f3444dcafc450a16b74",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0738b6c41e8bd8cb6707b9f637a73dee79394c3b9a9373e7b2dd871ee58b6f24",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3504de9886661cfcb29d6e19e770402afa29aa2befcc1b85670e1d7058f2a649",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e7f57445b53fb478b95fc8e1131c6a6daba89c221d7c7fc54a663b2e5784f8b8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7f14806baa3cce31ccf2a9ed073b645fcbf7eadd2b85d7c5fc241ddf97a1270a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ee68d190d8da4ae11f454cbb9625ed7daa540ff89f148560d3f814014e7c1f78",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "028385c2953c44d91821eedc80aacac03aca09f971de6c62f8eb1b8871f95fb7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "16431a5528ab18d19baa019e02b6dcc96b9c82aaa112c6063f13190efafe24e3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f97bedb1dc1f341aba2ce0371420aa2d26ac7f5398412063d875a86fe125e890",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f4a808b84d5f937db62ece6e35c6a84406ba7f63a369aef91693990e89e94402",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "746e6d140236399d268db2b4e3bccb9cf1c5ae990eb21c264c4edfc1ac7f17e4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3fa0d894f1651202a1501daa9808b1bb7512a5356ff0fab69469889c6b2c49c7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2ad517412413dffab9d75770ce2a15406f466283d143c57748baac2b938b8ec2",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a000f41c85235cabbc0ea4b12481374300b9c394f6dbeabf357f55f2ab24046f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d294a78c9eed53a0649df0c31867e8ba7933f5d5f7c80bfedb8d9c43cd707d73",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8666487d96a6586689563b18238c96bf3d4116d4fb1721bdbb8e6b7489a2bd53",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "db797bbe457493c14031cc2180a23d298f8ecb49a6b759142975ea41eeabdb42",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "98131c0790df7cd7e8601f54c19ef7e929be6bdeb0e20cf83f277574f5d451d4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "47caf6519097443d804eeea04efe9db3174a1beff126d27e953213918ba7146a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "eb01babea843feb6ba808385c31ae5f3e8658118b65dc41512d1560a8c5d8a2a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4715d8e074026887589dbb07ee7ea64016fd289c29625b91a7dbdd4df9fb421d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "692512019d2f45f10d3e30dbc4a37b0b91c57b32d69e2b6dd2ba6e1b91af9cb7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "26cc5b11ec11d01b945383475a8f0a65bf04a8474ad1b0fd3c17a888831cc2b0",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b5cd7eb7e7fa4e2fe2332d2999abb653b72b150f10420344d857d53b9ecb7bce",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3a5a0e9093c45170813acb3e32d03615450bee9ab4c35e7b3132507e2bab54a1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b1be52c4f12a290eb7d9ea2bd1026ff332ebd284115bc23e56acd7e82aa4477c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a877b6c8ef19b4764b0d0e98f77fc849973151e11cc1fa268826a456069bed6a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b6a9fc83505b7b1015d56f160901fd85f893ea4a911386b1be70155246820be7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "be64c8d3740a4845e6c11def2c1c8d8212b114f7cec8835ee6b87c08fbc8823d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "317baf5784fe772603cc6ea4a5ee1d012dc94a401199b34ad396ab4718b8e570",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f75a707c2e4fe97421c9c2e569a964151b154ad370a03f183ad36e931e44ad4c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "734c6dfe1fb7b4aeb8d550356cbc8f0d3c8a05fcb51b1dff2b229c11670efee0",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "83f33cd22275074ccb7089a8cec18819c7c4e045374400ab7fc364124f7abe07",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "216f001b8f683427e720f2b92510889359608807b4cb0752e4b02e332777da8a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9374ab6a2b3c3ce38569bda38696d42fbec853e1cb83abd11c4802884d1f0d63",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "57dce5cea649aa3d090bbf936ad554010a0f47d79998a871fdea11de4ff50762",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8ec532cd6b2f0987a0eb51a54553518dded3ae07ffc8064c9927fe4927b043e4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "82e0b38c97672010c8aa8ec07521eebd4959b0fe5c6c44d547b0aa6e17eee0b5",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0b1c3d1a1dcdb62852cf5f3010b05588f09909102eaeb066050e8d86e9563f4c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9b73059587b60dca28e13a1dfa5457011e0e196f203f3f69cbb00cfeacf746f1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8198666e6e68b222f662b752a0f061f6d906f5b6225dff66ea4506fb62a8c0f0",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b9a6a9d7e318b346a0b74959a1133d81e8d8a2e03cfa6d270b5b7f5caf581e73",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "fd44bcee0fe28f8ed67f80e1f4481ded7352f7bf8be7e95aab7c440376946373",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "1974e48400ff1e357bb37550a4270575516c814cffbfcdf613db0f6e32c3f70b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "969ce85779332e0b4715c25741ccde1eadd56a43e5258ce1c6aacb4a9442c652",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9725b68c5c26108cd9f2e30a2de4d8b24c2b54a2f1dbbe74559c257fe7693b1b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f76fbd5ddc531008c0aa78be35f15bf2418eb6267cff1c97aadc543315a8b0e6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f160ca9a9561f0655e18b3fc6cb135413ec702f838af62d776d602330be8d3cc",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4d5e121340f5a1cdad3b133a80592bc5b8c34e31049b049ca3b9a2f83a55b095",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "588ef7675fb675cc4c24385bdafee617208f92ada5b74189ef6ddd0e05daafb2",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a01936cd731e1e8e718772bb44bc10a6be14044420917108b30ea6154b91c937",
+            "decision": "cleared"
+          }
+        ],
+        "protectedPriorExclusionsRetried": 0
+      },
+      "items": [
+        {
+          "text": "The book is under my desk.",
+          "source": "us-grade:school-us1-under",
+          "clip": "s-d16c9f9f7e66bbaf",
+          "sha256": "319a4704d3d18be2462111913043bc024ed67db0201bed5f180faa45f04c948c",
+          "bytes": 10604,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "index": 0,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The sight is very pretty.",
+          "source": "us-grade:school-us1-sight",
+          "clip": "s-c47a364a8572f72a",
+          "sha256": "b6ec92cec4e956915c6d70bae0ac3748ba8b82ac1ed4b57aeee673186e9d274d",
+          "bytes": 10892,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "index": 0,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The chef recommended mutton dishes.",
+          "source": "us-grade:school-us5-mutton",
+          "clip": "s-16538416b32ec7ed",
+          "sha256": "d92423600ec766c009a759e6a6543df614b608c1167e619973cac3e51f8be04c",
+          "bytes": 14492,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 0,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The poet wrote a beautiful stanza.",
+          "source": "us-grade:school-us5-stanza",
+          "clip": "s-e05490ae1b08de4e",
+          "sha256": "68546fdc858fbf80b1ee44b3827f460130ae18985ee833de21383a6d04b4408a",
+          "bytes": 15068,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 1,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The sparrow is searching for food on the ground.",
+          "source": "us-grade:school-us6-sparrow",
+          "clip": "s-5f8810d2443b0741",
+          "sha256": "323dc2b593f3ac2554e422e6bc397b9eb359ae39d5167c5a7ab497b5a8e3656a",
+          "bytes": 17804,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 2,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The lantern in the garden is lovely.",
+          "source": "us-grade:school-us6-lantern",
+          "clip": "s-73d98226f0c2a190",
+          "sha256": "52cecb2f252f32ddc5f670964e1ec907171f80a35337371d0c10039a4b1dee9c",
+          "bytes": 13772,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 3,
+          "alignedTokens": 7
+        },
+        {
+          "text": "New ideas help companies prosper.",
+          "source": "us-grade:school-us6-prosper",
+          "clip": "s-328b4b65b08f9621",
+          "sha256": "ae38ed83f2ab8d107d6854d3b2f186c11260dc82aab2ae04c3bcfcdb8bcc9f56",
+          "bytes": 14348,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 4,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The trainee is shadowing an experienced train driver.",
+          "source": "us-grade:school-us6-trainee",
+          "clip": "s-b46b0b1ed995d38c",
+          "sha256": "c2c27251c568ab51380f82076c1b7b064b6a76e0278b8b645adce107f0497ec2",
+          "bytes": 23132,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 5,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The triangle is a symbol of strength and stability.",
+          "source": "us-grade:school-us6-triangle",
+          "clip": "s-02a7522dcd247909",
+          "sha256": "7499a668e1cb4a18fcb93a264ab0096d8a36bfdfc36d1ca398c0ff858e61bdd8",
+          "bytes": 19100,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 6,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The hair stylist works very hard every day.",
+          "source": "us-grade:school-us6-stylist",
+          "clip": "s-e3a0e5a5783c12e3",
+          "sha256": "36e5a80ff62f7f0aac0f14173da91b1646046d58794daa37020e9b0020e97af3",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 7,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The publisher decided to reprint bestselling novels.",
+          "source": "us-grade:school-us6-reprint",
+          "clip": "s-f051840db7d249da",
+          "sha256": "548eb452a82c98481614a223a2f62116ece3fe9a428f1974894a64da27fb763b",
+          "bytes": 21548,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 8,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The scientist began to inquire about the environment.",
+          "source": "us-grade:school-us6-inquire",
+          "clip": "s-3f1cc33cb8a4100b",
+          "sha256": "1c5843a2380452d883c54b599add839bd26cbc82666eddfb4df254c45051eeb6",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "index": 9,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The project faced a setback due to rain.",
+          "source": "us-grade:school-us6-setback",
+          "clip": "s-0389b7fd30325a47",
+          "sha256": "0838132590a5a94f2e9e83a16cfe14afa150baf8e580bccd89500398071c03d8",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 0,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The manufacturer depends on its supplier.",
+          "source": "us-grade:school-us6-supplier",
+          "clip": "s-de97f714d0f5cf45",
+          "sha256": "9d32f6b72978a6f4ae1b8f163e8b4b86108525120d8b5bf8d69368471bca1cad",
+          "bytes": 16076,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 1,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The banquet was catered by a famous chef.",
+          "source": "us-grade:school-us6-banquet",
+          "clip": "s-159e0e1a3ba4a098",
+          "sha256": "8808ea5861fb16a61a65b1699432b1ebf63713099d03906da87d6719fd9a492b",
+          "bytes": 17948,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 2,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The complex puzzle left me puzzled.",
+          "source": "us-grade:school-us6-puzzled",
+          "clip": "s-4cc0711e1a5ac121",
+          "sha256": "dda4203a1694345445732874402913e700200dd92b7d63c26e3b0ff0e5836ffb",
+          "bytes": 14492,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The old book is my dearest treasure.",
+          "source": "us-grade:school-us6-dearest",
+          "clip": "s-bf4fed72843c50e4",
+          "sha256": "adfc28782564a1b92cdd053fd993a59e2628db71298110529240ab46112cee06",
+          "bytes": 15356,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 4,
+          "alignedTokens": 7
+        },
+        {
+          "text": "I borrowed a book to finish my report.",
+          "source": "us-grade:school-us6-borrowed",
+          "clip": "s-eaba03162776ca23",
+          "sha256": "035d92f756e280da5d3d18ced06ec6ef9aabddce1d2a2a9e8b91dfc0c21fddce",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 5,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The beautiful bouquet was expensive.",
+          "source": "us-grade:school-us6-bouquet",
+          "clip": "s-0a26b10adc011e8e",
+          "sha256": "0f4efa8485020ef60266b88a331871d9e2ffe6ea5e08d3e57729a7bde509fad0",
+          "bytes": 14924,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 6,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The famous maestro conducted symphonies.",
+          "source": "us-grade:school-us6-maestro",
+          "clip": "s-2a296ed4db756509",
+          "sha256": "0ff842e722d25893213039ba25865741c0068814e746ce1119a9131731061cd9",
+          "bytes": 17516,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 7,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The newspaper has many car listings.",
+          "source": "us-grade:school-us6-listings",
+          "clip": "s-824014eea751205a",
+          "sha256": "987185da6f148ba89737668d7b036503579a9f685ecb9f9823ffa51a9b2ac834",
+          "bytes": 14348,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 8,
+          "alignedTokens": 6
+        },
+        {
+          "text": "Artists perceive beauty in their surroundings.",
+          "source": "us-grade:school-us6-perceive",
+          "clip": "s-70e45cf9e4857ffc",
+          "sha256": "b3f5d3a30d10cb8b7a1f390562104d6d362265d015402b43cf25db650226a25d",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "index": 9,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The company donates to goodwill organizations.",
+          "source": "us-grade:school-us6-goodwill",
+          "clip": "s-7be6704bd2998d22",
+          "sha256": "5fdd9ac3a62fd6b188a01f30f69e545b8a5725e3fbd1b9c8127a8aa8e33e90af",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 0,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The satellite is used to transmit information.",
+          "source": "us-grade:school-us6-transmit",
+          "clip": "s-bcaaf285ad6e6653",
+          "sha256": "8c794d04c90f4a609db5be961b161cc0de65393189fab1e2d45b75bec1ece3ad",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 1,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The city lights will twinkle tonight.",
+          "source": "us-grade:school-us6-twinkle",
+          "clip": "s-9ac295f595694fc8",
+          "sha256": "8289a8d847179773b49a2a2778da98aaeb90b4e5b6ef096b1ca7faedf0b44d0e",
+          "bytes": 14204,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 2,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The tourists are grabbing their cameras quickly.",
+          "source": "us-grade:school-us6-grabbing",
+          "clip": "s-2c6d8efe99f3fb5e",
+          "sha256": "491d6bd15af7a58d6b52bcd845caaf43f591d8ea7c10fba4e90d81a665146bfa",
+          "bytes": 16076,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 3,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The prefect of our school is elected.",
+          "source": "us-grade:school-us6-prefect",
+          "clip": "s-140cd66df6690f20",
+          "sha256": "c4bf309099287184594cab9d90c5d799f65168091f21b05873c85533d65be6f5",
+          "bytes": 13772,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 4,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The device in my pocket will vibrate.",
+          "source": "us-grade:school-us6-vibrate",
+          "clip": "s-f057ba0cd1f0b04d",
+          "sha256": "fbab2503228b4ec753421eecf472c12dc29bc03855fc0b70616b3030cc8b957e",
+          "bytes": 14780,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 5,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The revival of the old car was a big project.",
+          "source": "us-grade:school-us6-revival",
+          "clip": "s-9187251767f5345f",
+          "sha256": "9f1638f2625e898dfb60ccde84ed1e04ad3d793f7a2b527618631e06f4459b7e",
+          "bytes": 20972,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 6,
+          "alignedTokens": 10,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The beautiful cherry tree begins to blossom.",
+          "source": "us-grade:school-us6-blossom",
+          "clip": "s-d020d8bf26fc613e",
+          "sha256": "b16258781969912a4bcf2a38f7daf4a54314117d5496fa1b3eba9d2d13e6d0c9",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "index": 7,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "Experienced teachers instill critical thinking skills.",
+          "source": "us-grade:school-us6-instill",
+          "clip": "s-0738b6c41e8bd8cb",
+          "sha256": "1dcf7d9cd01b6d4b4942ac240ab75a38f4bafd6e385763bf3c9df434853612c5",
+          "bytes": 22700,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 0,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The lowland is a wetland.",
+          "source": "us-grade:school-us6-lowland",
+          "clip": "s-3504de9886661cfc",
+          "sha256": "10abe797978e77d2bf80c9691c6afb38458b4cc9da4c215af4754f09d0ecb07e",
+          "bytes": 13196,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 1,
+          "alignedTokens": 5,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The nursery school is nearby.",
+          "source": "us-grade:school-us6-nursery",
+          "clip": "s-e7f57445b53fb478",
+          "sha256": "d303ddb4a70dbadec7f2333ff3aa039b0bdbe24bc69ec68b5d5b58f2c7a6a128",
+          "bytes": 11900,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 2,
+          "alignedTokens": 5,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "I decided to postpone my decision.",
+          "source": "us-grade:school-us6-postpone",
+          "clip": "s-7f14806baa3cce31",
+          "sha256": "ce2fa5f8440d95a291e7efcb121bfa85310ff51e5a891856b818b0bd7047a548",
+          "bytes": 15932,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 3,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The workman is fixing the broken bridge.",
+          "source": "us-grade:school-us6-workman",
+          "clip": "s-16431a5528ab18d1",
+          "sha256": "fad1007647f151c4c00930ac58e397898ba333a4eda0aea6b0d8df73f3da739d",
+          "bytes": 18380,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 6,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The instructor will clarify the difficult concept.",
+          "source": "us-grade:school-us6-clarify",
+          "clip": "s-f97bedb1dc1f341a",
+          "sha256": "05ff728b565d7f1d49264e99bb545f2f366c662f9cf36c68957aa12a467cc414",
+          "bytes": 18956,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 7,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The company strives for flawless customer service.",
+          "source": "us-grade:school-us6-flawless",
+          "clip": "s-f4a808b84d5f937d",
+          "sha256": "1b8bc03544d421810bcb1a1ba74edf99994c7dc9eab399cbfd9ab61a510ca53e",
+          "bytes": 18236,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 8,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The teacher helps us immerse ourselves fully in the lesson.",
+          "source": "us-grade:school-us6-immerse",
+          "clip": "s-746e6d140236399d",
+          "sha256": "0b95c7446dc06b0b78b9798384acb8d17d3dbe4cc498a08d65a9deff41eb0d37",
+          "bytes": 21836,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "index": 9,
+          "alignedTokens": 10,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The book provides a nutshell summary of the events.",
+          "source": "us-grade:school-us6-nutshell",
+          "clip": "s-3fa0d894f1651202",
+          "sha256": "5b481d0baee9487106c3d1d380d5da274d957b01e3f3311db84a9de3d69fc150",
+          "bytes": 17372,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 0,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The ancient gateway is a historical landmark today.",
+          "source": "us-grade:school-us6-gateway",
+          "clip": "s-2ad517412413dffa",
+          "sha256": "35af815c62b508311258ea72a7efaf0b04fc4a3dce2578cb70b13eb340290091",
+          "bytes": 20828,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 1,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The team will traverse the difficult terrain.",
+          "source": "us-grade:school-us6-traverse",
+          "clip": "s-a000f41c85235cab",
+          "sha256": "1d55434ef9df8e5d868aca02275fa3a84c2f3182037ace16a76e98a7500bcb80",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 2,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The contestants scramble to answer questions.",
+          "source": "us-grade:school-us6-scramble",
+          "clip": "s-d294a78c9eed53a0",
+          "sha256": "2a60a0a538ee31179fbb1489d465c3942c2715dddc9fe5c46d7e775d31bd102b",
+          "bytes": 18092,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The university awarded him a diploma.",
+          "source": "us-grade:school-us6-diploma",
+          "clip": "s-8666487d96a65866",
+          "sha256": "6740d367d953981792646e131caa8b5a943eafc5875d5c701f36d79caae92b4e",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 4,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The blooming season is my favorite.",
+          "source": "us-grade:school-us6-blooming",
+          "clip": "s-db797bbe457493c1",
+          "sha256": "0c51b8ac55eb861455c614896f3938b1f5ba9baddfcdf68c232fd1917df9f253",
+          "bytes": 16076,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 5,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The teacher needs to instruct the students carefully.",
+          "source": "us-grade:school-us6-instruct",
+          "clip": "s-98131c0790df7cd7",
+          "sha256": "60534a3a8f70adbc576ca950bfb9493fe57fc881d3b6e35cf284f3feb3b61e67",
+          "bytes": 19100,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 6,
+          "alignedTokens": 8
+        },
+        {
+          "text": "crackers are often served with dips.",
+          "source": "us-grade:school-us6-crackers",
+          "clip": "s-47caf6519097443d",
+          "sha256": "ac98c295f7053a8299bcb279b66c8c28979100f2e7e5100ff464434520b12438",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 7,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The archaeologists are digging slowly and carefully.",
+          "source": "us-grade:school-us6-digging",
+          "clip": "s-eb01babea843feb6",
+          "sha256": "a749ea1d9c36b75c708225e905214de82c2829edf835583b9c8232deebec6dc0",
+          "bytes": 19388,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 8,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The tournament will commence with the opening ceremony.",
+          "source": "us-grade:school-us6-commence",
+          "clip": "s-4715d8e074026887",
+          "sha256": "e0ebd0267d818afe72742e58552d4bd2e63dff2e7da9149ba4d2bc95742c42bb",
+          "bytes": 19388,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "index": 9,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The replica of the dinosaur is life-sized.",
+          "source": "us-grade:school-us6-replica",
+          "clip": "s-692512019d2f45f1",
+          "sha256": "fdcb2cd45eaa93843eeb194aba82fa52c44a17f03c9488a606f87a97ff39c6da",
+          "bytes": 19244,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 0,
+          "alignedTokens": 8,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The company produces novelty items.",
+          "source": "us-grade:school-us6-novelty",
+          "clip": "s-26cc5b11ec11d01b",
+          "sha256": "753e12e87ec797e43f21c3bd4d505ece66f6ddc9c55a02bfadc79e092f253ab8",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 1,
+          "alignedTokens": 5,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The scientist measured the thickness carefully.",
+          "source": "us-grade:school-us6-thickness",
+          "clip": "s-b1be52c4f12a290e",
+          "sha256": "a54d171aa4475a8c8713c2aec84b38b192d3c71d1698393ad063b99d0588b81c",
+          "bytes": 15356,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 4,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The hiker followed the trail eastward.",
+          "source": "us-grade:school-us6-eastward",
+          "clip": "s-a877b6c8ef19b476",
+          "sha256": "3cc6778d41e1b81e22db399feb16e610b44af7fa1f0d6228bfd9757878592f22",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 5,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The crowd was clapping along happily.",
+          "source": "us-grade:school-us6-clapping",
+          "clip": "s-317baf5784fe7726",
+          "sha256": "b0f86f9c0148c547d456bd22867b80ff493ffdef945a6fad2bd20fab5b23a8b1",
+          "bytes": 15356,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 8,
+          "alignedTokens": 6,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "The snowball was too heavy to lift.",
+          "source": "us-grade:school-us6-snowball",
+          "clip": "s-f75a707c2e4fe974",
+          "sha256": "8841b91da1638800b64fb59b7de67599239c8f5f69f8645825c93627170eea0b",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "index": 9,
+          "alignedTokens": 7,
+          "cutMethod": "safe low-energy segment; adjacent failed-boundary items withheld"
+        },
+        {
+          "text": "As we age, we outgrow habits.",
+          "source": "us-grade:school-us6-outgrow",
+          "clip": "s-734c6dfe1fb7b4ae",
+          "sha256": "898223867d0c1fc1a1f2bd2ed5c0649e1b717af6458590d68b4b5dd1a432746c",
+          "bytes": 16364,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 0,
+          "alignedTokens": 6
+        },
+        {
+          "text": "I hope to fulfill my dreams.",
+          "source": "us-grade:school-us6-fulfill",
+          "clip": "s-83f33cd22275074c",
+          "sha256": "59091e67c946b6a51c5012c096bc1e173ae001075d10b39608e18fd3897996a1",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 1,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The professor is a respected theorist today.",
+          "source": "us-grade:school-us6-theorist",
+          "clip": "s-216f001b8f683427",
+          "sha256": "79b31821e4f18b2717272c08769759aa26e0cade0b8e98455c6735accc9e6210",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 2,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The bananas in the store were on sale.",
+          "source": "us-grade:school-us6-bananas",
+          "clip": "s-9374ab6a2b3c3ce3",
+          "sha256": "ee936a975ca0a6e576437aeeb5d625588ee48c4c701c582956a4156f07bd2e03",
+          "bytes": 14636,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 3,
+          "alignedTokens": 8
+        },
+        {
+          "text": "She is skillful at painting.",
+          "source": "us-grade:school-us6-skillful",
+          "clip": "s-57dce5cea649aa3d",
+          "sha256": "625ea4c414b35d51982edbef954220d98a20f38fd91973fd24ee076fef08467d",
+          "bytes": 12908,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 4,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The forest was covered thickly with fallen leaves.",
+          "source": "us-grade:school-us6-thickly",
+          "clip": "s-8ec532cd6b2f0987",
+          "sha256": "1c3cab30ee084c30b8e6728a1ed3d6e302d927cd607cada09ffc232111cb90e5",
+          "bytes": 18956,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 5,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The wondrous machine is very interesting.",
+          "source": "us-grade:school-us6-wondrous",
+          "clip": "s-82e0b38c97672010",
+          "sha256": "728b4f567746a4dd5dfa9573dbf198e362c22f83da2dc4014624eb60cd5b8fd1",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The company will repaint the entire building.",
+          "source": "us-grade:school-us6-repaint",
+          "clip": "s-0b1c3d1a1dcdb628",
+          "sha256": "5686e41b3270e7a8fc95b2540a1a1003a81e6c1979f58ca175da0090d78002ab",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 7,
+          "alignedTokens": 7
+        },
+        {
+          "text": "subtract nine minutes from the timer.",
+          "source": "us-grade:school-us6-subtract",
+          "clip": "s-9b73059587b60dca",
+          "sha256": "0a370c2952bafe86ecb580de84d80a5ece0f41f5cc0c94bb2cf0fe1200ac052f",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 8,
+          "alignedTokens": 6
+        },
+        {
+          "text": "She eagerly learned a new language.",
+          "source": "us-grade:school-us6-eagerly",
+          "clip": "s-8198666e6e68b222",
+          "sha256": "570d749a30ba309ffbe083c1f9ca5590c9cf5c2e288f56256b815e25dcc45f68",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 8,
+          "sourceTrack": 8,
+          "index": 9,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The company offers seasonal discounts sometimes.",
+          "source": "us-grade:school-us6-seasonal",
+          "clip": "s-b9a6a9d7e318b346",
+          "sha256": "4a14b7526f8a07f9b4f6840176308c81e789702d798ef2946fa90e5effaecc07",
+          "bytes": 17372,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 0,
+          "alignedTokens": 6
+        },
+        {
+          "text": "sensible people make plans for the future.",
+          "source": "us-grade:school-us6-sensible",
+          "clip": "s-fd44bcee0fe28f8e",
+          "sha256": "d2b3aa0a0d9f1a1ed06186fe15d2630575e47363596cc33cd1c6690507f4f6cc",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 1,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The bookish atmosphere of the library is great.",
+          "source": "us-grade:school-us6-bookish",
+          "clip": "s-1974e48400ff1e35",
+          "sha256": "86027676ed59050d6c95a0188384057378c40dad61722d5e22206987a995062c",
+          "bytes": 18956,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 2,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The software helps to compress large data files.",
+          "source": "us-grade:school-us6-compress",
+          "clip": "s-969ce85779332e0b",
+          "sha256": "3962df5405bab1602b4f8657d46b03bbd8c6defdd83cedf6a6529280ff49dbb8",
+          "bytes": 17948,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 3,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The baby turtles are hatching from their eggs now.",
+          "source": "us-grade:school-us6-hatching",
+          "clip": "s-9725b68c5c26108c",
+          "sha256": "ff3b649931ac7eba219cb3c846b4b7708656f8514b1feb0c5edc6449bb2dfd51",
+          "bytes": 17372,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 4,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The investor researches companies carefully.",
+          "source": "us-grade:school-us6-investor",
+          "clip": "s-f76fbd5ddc531008",
+          "sha256": "16a439770f41fb95a282c6cea287291c4e2e852b6a9f501b89815797e3f6e2d9",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 5,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The water is sparkling with tiny bubbles.",
+          "source": "us-grade:school-us6-sparkling",
+          "clip": "s-f160ca9a9561f065",
+          "sha256": "23e9eace9bc3b34d2a3b8da28cb53fd0650e36abf64a907ced57f0fdcf68759d",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 6,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The employees worked overtime to complete the project ahead of schedule.",
+          "source": "us-grade:school-us6-overtime",
+          "clip": "s-4d5e121340f5a1cd",
+          "sha256": "fd3da097425cd88cd6b17ad3851e521467be50ede8eec22fa9b5182db44b92ad",
+          "bytes": 24716,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 7,
+          "alignedTokens": 11
+        },
+        {
+          "text": "The erosion of the coastline is a problem.",
+          "source": "us-grade:school-us6-coastline",
+          "clip": "s-588ef7675fb675cc",
+          "sha256": "c2f01e17f72804f2b46f5e06df21244bcdc798c51dfbc52657d4bf1e0db5af69",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 8,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The teacher preferred informal discussions.",
+          "source": "us-grade:school-us6-informal",
+          "clip": "s-a01936cd731e1e8e",
+          "sha256": "a813ed36f40f5a6512c75282804780c6e0e8d00efb91bb325000afea2848cb8a",
+          "bytes": 17516,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 9,
+          "sourceTrack": 9,
+          "index": 9,
+          "alignedTokens": 5
+        }
+      ],
+      "skippedItems": [
+        {
+          "clip": "s-cd43874cc80f9b8f",
+          "textSha256": "cd43874cc80f9b8f17ccf1fdf8f08ca906456c5c0f294b62f4c8ff67d647d860",
+          "reason": "unsafe-boundary",
+          "group": 4,
+          "index": 8
+        },
+        {
+          "clip": "s-bf0da49bd3344a6a",
+          "textSha256": "bf0da49bd3344a6a86687c2da7fb0b8aff6ad38110919f3444dcafc450a16b74",
+          "reason": "unsafe-boundary",
+          "group": 4,
+          "index": 9
+        },
+        {
+          "clip": "s-ee68d190d8da4ae1",
+          "textSha256": "ee68d190d8da4ae11f454cbb9625ed7daa540ff89f148560d3f814014e7c1f78",
+          "reason": "unsafe-boundary",
+          "group": 5,
+          "index": 4
+        },
+        {
+          "clip": "s-028385c2953c44d9",
+          "textSha256": "028385c2953c44d91821eedc80aacac03aca09f971de6c62f8eb1b8871f95fb7",
+          "reason": "unsafe-boundary",
+          "group": 5,
+          "index": 5
+        },
+        {
+          "clip": "s-b5cd7eb7e7fa4e2f",
+          "textSha256": "b5cd7eb7e7fa4e2fe2332d2999abb653b72b150f10420344d857d53b9ecb7bce",
+          "reason": "unsafe-boundary",
+          "group": 7,
+          "index": 2
+        },
+        {
+          "clip": "s-3a5a0e9093c45170",
+          "textSha256": "3a5a0e9093c45170813acb3e32d03615450bee9ab4c35e7b3132507e2bab54a1",
+          "reason": "unsafe-boundary",
+          "group": 7,
+          "index": 3
+        },
+        {
+          "clip": "s-b6a9fc83505b7b10",
+          "textSha256": "b6a9fc83505b7b1015d56f160901fd85f893ea4a911386b1be70155246820be7",
+          "reason": "unsafe-boundary",
+          "group": 7,
+          "index": 6
+        },
+        {
+          "clip": "s-be64c8d3740a4845",
+          "textSha256": "be64c8d3740a4845e6c11def2c1c8d8212b114f7cec8835ee6b87c08fbc8823d",
+          "reason": "unsafe-boundary",
+          "group": 7,
+          "index": 7
+        }
+      ],
+      "unsafeBoundaryDetails": [
+        {
+          "sourceTrack": 4,
+          "boundary": 8,
+          "leftClip": "s-cd43874cc80f9b8f",
+          "rightClip": "s-bf0da49bd3344a6a",
+          "minimum20msRms": 168.69614881496258,
+          "thresholdRms": 160
+        },
+        {
+          "sourceTrack": 5,
+          "boundary": 4,
+          "leftClip": "s-ee68d190d8da4ae1",
+          "rightClip": "s-028385c2953c44d9",
+          "minimum20msRms": 213.5696461344636,
+          "thresholdRms": 160
+        },
+        {
+          "sourceTrack": 7,
+          "boundary": 2,
+          "leftClip": "s-b5cd7eb7e7fa4e2f",
+          "rightClip": "s-3a5a0e9093c45170",
+          "minimum20msRms": 177.31559082607484,
+          "thresholdRms": 160
+        },
+        {
+          "sourceTrack": 7,
+          "boundary": 6,
+          "leftClip": "s-b6a9fc83505b7b10",
+          "rightClip": "s-be64c8d3740a4845",
+          "minimum20msRms": 174.04739835745895,
+          "thresholdRms": 160
+        }
+      ],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "alignmentPronunciationWithheldWordIds": [],
+      "priorBatch016SafeCutRecovery": {
+        "priorBatchId": "sentence-batch-016-us-grade-examples",
+        "recoveredItems": [
+          {
+            "clip": "s-d16c9f9f7e66bbaf",
+            "textSha256": "d16c9f9f7e66bbaff2280cdbf0c7f350e26209282d09c1e791c3ad021a8f1c88"
+          },
+          {
+            "clip": "s-c47a364a8572f72a",
+            "textSha256": "c47a364a8572f72a997647ddf85c4c13b60880c2d6aa646f0b6c4239eaec67e7"
+          }
+        ],
+        "recoveredCount": 2,
+        "method": "Each previously unsafe-boundary-only item was regenerated as its own voice-00/en-US utterance, exact-token-aligned and decoded independently. No boundary was forced; the new source clips have no inter-sentence cut."
+      },
+      "sourceReviewNote": "80 previously unattempted, individually content-reviewed plain US-grade sentences were generated in eight groups. Two prior batch-016 unsafe-boundary-only rows were independently regenerated as isolated exact utterances. All ten source sequences aligned exactly and decoded. Three grouped tracks had four unsafe boundaries; the eight adjacent sentences remain unpublished. No human listening was performed.",
+      "reusedPreviouslyGeneratedSourceTrackIndices": [
+        0
+      ]
     }
   ]
 }
