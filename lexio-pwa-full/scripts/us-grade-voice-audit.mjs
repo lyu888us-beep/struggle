@@ -61,6 +61,8 @@ for(const row of wordRows){
   if(text&&!gradeExamples.has(text))gradeExamples.set(text,row);
 }
 const sha=(text,length=16)=>createHash('sha256').update(text).digest('hex').slice(0,length);
+const contentExcludedSentenceHashes=new Set((sentenceManifest.generatedBatches||[]).flatMap(batch=>batch.contentSafetyReview?.excludedTextSha256||[]));
+const isContentExcludedExample=text=>contentExcludedSentenceHashes.has(sha(text,64));
 const wordAudio={mapped:[],missing:[],orphanExact:[],invalid:[]};
 for(const [text,row] of uniqueWords){
   const expected=`w-${sha(text)}`;
@@ -99,7 +101,15 @@ if(wordAudio.invalid.length||sentenceAudio.invalid.length){
 }
 const wordReady=[...wordAudio.missing.map(item=>item.text),...wordAudio.orphanExact.map(item=>item.text)];
 const exampleReady=[...sentenceAudio.missing.map(item=>item.text),...sentenceAudio.orphanExact.map(item=>item.text)];
+const contentExcludedExampleTexts=[...gradeExamples.keys()].filter(isContentExcludedExample);
+for(const text of contentExcludedExampleTexts){
+  if(Object.hasOwn(selectedSentences,text)||sentenceAudio.orphanExact.some(item=>item.text===text)){
+    throw new Error(`Content-screened example must not have a mapped or orphan audio file: ${text}`);
+  }
+}
+const recordableExampleReady=exampleReady.filter(text=>!isContentExcludedExample(text));
 const summary={
+
   voiceId:'voice-00',
   language:'en-US',
   grades:gradeBooks.map(book=>({id:book.id,count:book.words.length})),
@@ -110,6 +120,8 @@ const summary={
   uniqueExistingExamples:gradeExamples.size,
   mappedExampleClips:sentenceAudio.mapped.length,
   missingExampleClips:sentenceAudio.missing.length,
+  contentExcludedExampleClips:contentExcludedExampleTexts.length,
+  recordableMissingExampleClips:recordableExampleReady.length,
   exactExampleFilesNotMapped:sentenceAudio.orphanExact.length,
   mappedFilesMissingOrWrong:wordAudio.invalid.length+sentenceAudio.invalid.length,
 };
@@ -119,7 +131,7 @@ if(process.argv.includes('--pending')){
     const clip=`w-${sha(text)}`;
     console.log(JSON.stringify({type:'word',voice_id:'voice-00',language:'en-US',text,word:row.word,wordId:row.id,bookId:row.bookId,clip,file:`media/voice/${clip}.mp3`,existingExactFile:wordAudio.orphanExact.some(item=>item.text===text)}));
   }
-  for(const text of exampleReady){
+  for(const text of recordableExampleReady){
     const row=gradeExamples.get(text);
     const clip=`s-${sha(text)}`;
     console.log(JSON.stringify({type:'example',voice_id:'voice-00',language:'en-US',text,word:row.word,wordId:row.id,bookId:row.bookId,clip,file:`media/voice/${clip}.mp3`,existingExactFile:sentenceAudio.orphanExact.some(item=>item.text===text)}));

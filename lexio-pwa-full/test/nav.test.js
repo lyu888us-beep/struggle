@@ -374,7 +374,7 @@ function animClean() {
   check('例句优先播放精确录音，缺录完整句用设备英语语音兜底',
     pageHtml.includes("playPronunciation(sentence,'en-US',1,url,onDone,onError,true,allowSystemFallback,onDeviceFallback)") &&
     pageHtml.includes("speak(sentence,'en-US',finish,fail,1)") &&
-    pageHtml.includes('isModerationExcludedText(sentence)') && pageHtml.includes('onDeviceFallback?.()'));
+    pageHtml.includes('isSpeechExcludedText(sentence)') && pageHtml.includes('onDeviceFallback?.()'));
   check('例句按钮区分录音与设备语音回退，不把合成声称作 voice-00',
     pageHtml.includes('使用设备 en-US 系统语音朗读例句；不是 voice-00 录音') &&
     pageHtml.includes('⏸ 设备语音 · 停止') && !pageHtml.includes('正在播放美式例句'));
@@ -866,7 +866,7 @@ function animClean() {
   await sleep(20);
   check('voice-00 例句播放失败也不会回退到设备语音',gradeDom.window.__gradeSpeechCalls===speechBeforeExample);
 
-  const shortPhraseIndex = usGradeWords.findIndex(word => word.word==='tell');
+  const shortPhraseIndex = usGradeWords.findIndex(word => word.word==='ginger');
   const shortPhraseWord = usGradeWords[shortPhraseIndex];
   gradeDom.window.__lexioStudy.goTo(shortPhraseIndex);
   const shortPhraseButton = gradeDoc.getElementById('exampleSpeak');
@@ -876,7 +876,7 @@ function animClean() {
   shortPhraseButton.disabled=false; // Exercise the defensive handler for a missing recording.
   shortPhraseButton.click();
   check('没有精确 voice-00 例句时明确禁用且不借用设备语音或其他录音',
-    shortPhraseIndex>=0 && shortPhraseWord.example==='tell me a story' && shortPhraseInitiallyDisabled &&
+    shortPhraseIndex>=0 && shortPhraseWord.example==='ginger is used in recipes' && shortPhraseInitiallyDisabled &&
     shortPhraseButton.title.includes('不会使用设备语音') &&
     gradeDoc.getElementById('tryVoicedCard').hidden &&
     (gradeDom.window.__gradeAudioInstances||[]).length===audioBeforeUnmappedExample &&
@@ -926,14 +926,16 @@ function animClean() {
       pageHtml.includes('词典短语 · ') && pageHtml.includes('isDictionaryPhrase(exampleText)'));
     check('非美国词库保留既有回退；美国年级未录短语禁用设备语音与错配录音',
       pageHtml.includes('const exampleClip = recordingFor(word.example);') &&
-      pageHtml.includes('const canUseDeviceVoice = !isUSGrade && !moderationExcluded && !exampleIsPhrase;') &&
-      pageHtml.includes('exSpeakBtn.disabled = moderationExcluded || (!exampleClip && !canUseDeviceVoice);') &&
+      pageHtml.includes('const canUseDeviceVoice = !isUSGrade && !speechExcluded && !exampleIsPhrase;') &&
+      pageHtml.includes('exSpeakBtn.disabled = speechExcluded || (!exampleClip && !canUseDeviceVoice);') &&
       pageHtml.includes('const allowDeviceVoiceFallback = !isUSGradeExample && !isDictionaryPhrase(word.example);') &&
       pageHtml.includes('该美国年级例句暂无精确匹配的 voice-00 录音；不会使用设备语音替代') &&
       pageHtml.includes('🔊 朗读短语') && pageHtml.includes('暂无可播放语音'));
-    check('审核阻止文本被明确排除在系统语音兜底之外',
-      pageHtml.includes("MODERATION_EXCLUDED_SPEECH_TEXTS = ['men who molest young boys']") &&
-      pageHtml.includes('if(isModerationExcludedText(sentence))'));
+    check('审核阻止及内容筛查文本被明确排除在系统语音兜底之外',
+      pageHtml.includes('const SPEECH_EXCLUDED_TEXTS = [') &&
+      pageHtml.includes("'men who molest young boys'") &&
+      pageHtml.includes("'The community works to prevent rape.'") &&
+      pageHtml.includes('if(isSpeechExcludedText(sentence))'));
     // 生成的练习提示句必须标注“不是真实语料例句”
     check('自动生成的提示句明确标注非真实语料',
       pageHtml.includes('练习提示句 · 不是真实语料例句') &&

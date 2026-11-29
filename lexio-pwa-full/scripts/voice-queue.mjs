@@ -6,6 +6,9 @@ import vm from 'node:vm';
 const root=new URL('../',import.meta.url), read=p=>readFileSync(new URL(p,root),'utf8');
 const html=read('index.html');
 const clips=JSON.parse(html.match(/const selectedRecordings = (\{[\s\S]*?\});/)[1]);
+const sentenceManifest=JSON.parse(read('media/voice/sentence-audio-manifest.json'));
+const contentExcludedSentenceHashes=new Set((sentenceManifest.generatedBatches||[]).flatMap(batch=>batch.contentSafetyReview?.excludedTextSha256||[]));
+const isContentExcludedSentence=text=>contentExcludedSentenceHashes.has(createHash('sha256').update(text).digest('hex'));
 const demo=vm.runInNewContext(html.match(/const SAMPLE_WORDS = (\[[\s\S]*?\n      \]);/)[1]);
 const wordbank=JSON.parse(read('data/original-site-wordbank.json'));
 const books=wordbank.books;
@@ -36,6 +39,11 @@ for(const {id,words} of [...books,{id:'demo',words:demo}]){
   }
 }
 for(const p of phrases)add(sentences,p.en,`phrase:${p.id}`);
+const contentExcludedRecordableSentences=[...sentences.keys()].filter(isContentExcludedSentence);
+for(const text of contentExcludedRecordableSentences){
+  if(Object.hasOwn(clips,text))throw Error(`Content-screened sentence must not have a recording map: ${text}`);
+  sentences.delete(text);
+}
 const phraseOnly=[...dictionaryFragments].filter(([text])=>!sentences.has(text));
 for(const [text,clip] of Object.entries(clips)){
   if(!sentences.has(text)&&!dictionaryFragments.has(text)&&!preservedMigrationTexts.has(text))throw Error(`Unmatched recording text: ${clip} (${text})`);
@@ -45,6 +53,7 @@ const missing=[...sentences].filter(([text])=>!Object.hasOwn(clips,text));
 const missingDictionaryPhrases=phraseOnly.filter(([text])=>!Object.hasOwn(clips,text));
 const summary={
   uniqueRecordableSentences:sentences.size,
+  contentExcludedSentences:contentExcludedRecordableSentences.length,
   recordedRecordableSentences:sentences.size-missing.length,
   pendingRecordableSentences:missing.length,
   uniqueDictionaryPhrases:phraseOnly.length,
