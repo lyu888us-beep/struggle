@@ -274,7 +274,37 @@ const dir=path.join(__dirname,'..');
     assert.equal(bytes.length,item.bytes);
     assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),item.sha256);
   }
-  assert.equal(wordManifest.count,9840);
+  const usGradeBatch002Retry=wordManifest.generatedBatches.find(batch=>batch.id==='us-grade-1-9-voice00-batched-002-retry');
+  assert.ok(usGradeBatch002Retry,'US Grade 1–9 grouped voice-00 retry batch is recorded');
+  assert.equal(usGradeBatch002Retry.sourcePack,'us-grade-1-9');
+  assert.equal(usGradeBatch002Retry.voice_id,'voice-00');
+  assert.equal(usGradeBatch002Retry.language,'en-US');
+  assert.equal(usGradeBatch002Retry.rowsConsidered,656);
+  assert.equal(usGradeBatch002Retry.eligibleRows,634);
+  assert.equal(usGradeBatch002Retry.generatedSourceClips,10);
+  assert.equal(usGradeBatch002Retry.decodedSourceClips,10);
+  assert.equal(usGradeBatch002Retry.generatedClips,609);
+  assert.equal(usGradeBatch002Retry.decodedClips,609);
+  assert.equal(usGradeBatch002Retry.unsafeBoundaries,15);
+  assert.equal(usGradeBatch002Retry.skippedRows,47);
+  assert.equal(usGradeBatch002Retry.individuallyHumanListened,false);
+  assert.deepEqual(usGradeBatch002Retry.sourceGroups,[0,1,2,3,4,5,6,7,8,9]);
+  assert.deepEqual(usGradeBatch002Retry.alignmentFailedGroups,[]);
+  assert.equal(usGradeBatch002Retry.items.length,609);
+  assert.deepEqual(usGradeBatch002Retry.words,usGradeBatch002Retry.items.map(item=>item.text));
+  assert.equal(usGradeBatch002Retry.skippedWords.filter(item=>item.reason==='alignment-pronunciation-unavailable').length,22);
+  assert.equal(usGradeBatch002Retry.skippedWords.filter(item=>item.reason==='unsafe-boundary').length,25);
+  for(const item of usGradeBatch002Retry.items){
+    const id='w-'+require('node:crypto').createHash('sha256').update(item.text).digest('hex').slice(0,16);
+    assert.equal(item.clip,id);
+    assert.equal(wordRecordings[item.text],id);
+    assert.equal(wordManifest.clips[item.text],id);
+    assert.equal(item.ffmpegDecoded,true);
+    const bytes=fs.readFileSync(path.join(dir,'media/voice',`${id}.mp3`));
+    assert.equal(bytes.length,item.bytes);
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'),item.sha256);
+  }
+  assert.equal(wordManifest.count,10449);
   const expectedWords=[...approvedWords,...generatedBatchWords].sort();
   assert.equal(wordManifest.count,expectedWords.length);
   assert.deepEqual(Object.keys(wordRecordings).sort(),expectedWords);
