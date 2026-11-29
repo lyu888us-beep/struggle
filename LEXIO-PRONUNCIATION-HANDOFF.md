@@ -6,7 +6,7 @@
 
 - 仓库：`lyu888us-beep/struggle`。
 - 固定分支：`arena/749eb136-struggle`（active；不得切换、改名或推送到别的分支），分支基点 `acf72ed4b80c34f0ec92ef462f02155557fc8fe4`。
-- 最近一次确认成功部署为 SHA `4826db74764492b2bc0640be210b2e625fbe7f86`（Pages run `45422436638`）；其审计基线为美国年级词头 `1,634 / 2,300`、例句 `2 / 1,942`。后续提交 `fcf4396e38a645654742f4a08021eb0a66351c9c` 已推送，但 Pages run `45648359898` **失败**，故线上仍是上一成功版。当前本地分支已快进到 `fcf4396e`，并重新生成、自动检查和纳入了 609 个美国年级词头 MP3；本批更改尚未推送/部署。`gh workflow run` 返回 403，旧 run 也不能 rerun；新提交推送后须用 `gh run list --workflow deploy-lexio-pages.yml --limit 5` 核实自动部署，不能把 Git push 成功当成部署成功。
+- 当前线上部署已核实：提交 `d8f56e37961b8bdd699819b92f30b8e8499a55f7`，Pages run `46280181769` **成功**（https://github.com/lyu888us-beep/struggle/actions/runs/46280181769）。该提交包含此前已推送的 10 个独立美国词头录音及本批 609 个新安全切片；线上审计现为词头 `2,253 / 2,300`、例句 `2 / 1,942`。较早的 run `45648359898` 曾失败，已被本次成功部署取代。上一轮未推送的本地 253 个暂存片段未存在于本次新 checkout，未计入；本批由当前分支重新审计待录队列后生成并部署 609 个。以后每次推送仍需核验 Pages workflow 结果，不能把 Git push 成功当成部署成功。
 - 自动部署工作流：`.github/workflows/deploy-lexio-pages.yml`。推送本分支中 `lexio-pwa-full/**` 的改动会触发 GitHub Pages 部署。
 - 上次完整测试命令：`cd lexio-pwa-full && npm test`，通过导航、语音、Service Worker 和美国年级语音审计。
 
@@ -47,7 +47,7 @@
 
 ## 现有语音资产与历史注意事项
 
-- 生产源文件以 `lexio-pwa-full/media/voice/`、`media/voice/word-audio-manifest.json`、`media/voice/sentence-audio-manifest.json` 和 HTML 精确映射为准。当前工作树的音频目录有 28,992 个 MP3；本批生成 10 个 voice-00/en-US 源音频，解码 10/10 通过，并纳入 609 个安全切片（FFmpeg 解码 609/609 通过；未逐条人工听检）。本批推送和部署结果尚待核验。
+- 生产源文件以 `lexio-pwa-full/media/voice/`、`media/voice/word-audio-manifest.json`、`media/voice/sentence-audio-manifest.json` 和 HTML 精确映射为准。当前工作树的音频目录有 28,992 个 MP3；本批生成 10 个 voice-00/en-US 源音频，解码 10/10 通过，并纳入 609 个安全切片（FFmpeg 解码 609/609 通过；未逐条人工听检）。本批提交 `d8f56e37` 已推送，Pages run `46280181769` 成功；已部署。
 - 根目录 `LEXIO-PRONUNCIATION-BUNDLE-2026-11.zip` 是旧归档快照（约 56.9 MB、7,919 个 MP3），不包含当前生产目录的全部资产；不要据此判断当前录音覆盖率，也不要无必要地重打包/推送这个大 ZIP。
 - `.tmp-voice/` 是忽略/本机暂存目录；里面即使有原始 WAV、切片或报告，也不能默认已提交或已部署。先与 Git 中 manifest、HTML 映射及生产 MP3 逐项核验。批次 008 的 1,240 个安全词音频属于通用词队列 9,830 个映射的一部分，不要重复发布。
 - 根目录 `VOICE-00-WORD-REVIEW.mp3` 是已确认音色的试听样本，不是任何词条的生产录音；不要加入应用音频清单或提交。
