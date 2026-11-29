@@ -22961,6 +22961,3050 @@
       "reusedPreviouslyGeneratedSourceTrackIndices": [
         0
       ]
+    },
+    {
+      "id": "sentence-batch-018-us-grade-examples",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 80,
+      "eligibleRows": 80,
+      "clipsPublished": 80,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 1,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 10,
+      "decodedSourceClips": 10,
+      "individuallyHumanListened": false,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "voice-00/en-US source tracks; PocketSphinx exact-token alignment; conservative low-energy sentence cuts; two adjacent utterances were independently recorded after one source-track boundary failed the quiet-cut threshold.",
+      "groupCutMethod": "Every boundary used for a published cut had a 20 ms RMS <=160. One boundary in group 6 measured RMS 180.87 and was not used; its adjacent sentences were synthesized as separate exact-text source tracks. All 80 clips passed FFmpeg decoding.",
+      "sourceAudioGroups": [
+        "us-grade-sentence-batch-004-track-00",
+        "us-grade-sentence-batch-004-track-01",
+        "us-grade-sentence-batch-004-track-02",
+        "us-grade-sentence-batch-004-track-03",
+        "us-grade-sentence-batch-004-track-04",
+        "us-grade-sentence-batch-004-track-05",
+        "us-grade-sentence-batch-004-track-06",
+        "us-grade-sentence-batch-004-track-07",
+        "us-grade-sentence-batch-004-group6-isolated-row-04",
+        "us-grade-sentence-batch-004-group6-isolated-row-05"
+      ],
+      "sourceTrackReports": [
+        {
+          "index": 0,
+          "group": 0,
+          "sourceFile": "b0.mp3",
+          "bytes": 212759,
+          "sha256": "7b5a1cff1f5f2ba6978f71e6f26f37c733474422fe8a5f981869fa0b8f4baf86",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 72,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.247999999999978,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.107999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.108000000000077,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.394000000000073,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.012000000000087,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.024000000000065,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.10199999999989,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 21.17799999999987,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 23.867999999999885,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 1,
+          "group": 1,
+          "sourceFile": "b1.mp3",
+          "bytes": 226760,
+          "sha256": "69533835969f302d031f97137b03a3616ac93a5ac89d9cc16d05de9aeb7931ec",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 64,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.7959999999999727,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.9139999999999775,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.602000000000075,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.542000000000085,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.05800000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.667999999999846,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.153999999999865,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.673999999999864,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 25.653999999999883,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 2,
+          "group": 2,
+          "sourceFile": "b2.mp3",
+          "bytes": 206698,
+          "sha256": "2a658029f99f470071ac626434956c69a5a65ea368f9ba6b30d2ac5cc60f1156",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 62,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 3.5299999999999723,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.9599999999999715,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.988000000000074,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.116000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.41600000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.50600000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.15799999999987,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.37599999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.845999999999876,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 3,
+          "group": 3,
+          "sourceFile": "b3.mp3",
+          "bytes": 203146,
+          "sha256": "d21df99d8bf4a94969ccdb36cfd99a014bd2671b80c3eae24df37fb43b3051e8",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 63,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.675999999999971,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.317999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.157999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.632000000000085,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.488000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.74600000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.96799999999985,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.6800735254367721,
+              "thresholdRms": 160,
+              "cutSeconds": 19.785999999999852,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.67599999999987,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 4,
+          "group": 4,
+          "sourceFile": "b4.mp3",
+          "bytes": 181621,
+          "sha256": "3f59ff7030fabd71f8dd0436f5ffe695eb633f07e968a1144581a4b9464cf550",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 59,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.423999999999971,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.04799999999997,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.2199999999999624,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 118.48140676916357,
+              "thresholdRms": 160,
+              "cutSeconds": 8.390000000000027,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.468000000000076,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 30.627550914168765,
+              "thresholdRms": 160,
+              "cutSeconds": 13.044000000000045,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.88600000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.097999999999875,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.32599999999988,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 5,
+          "group": 5,
+          "sourceFile": "b5.mp3",
+          "bytes": 198966,
+          "sha256": "e8a0acfdac6d88db4f74af458bd91d217a9b1fbab88103f75d1b9d3e65d0cef4",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 57,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 1.9480000000000002,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.7179999999999715,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.44599999999997,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 20.074548562794632,
+              "thresholdRms": 160,
+              "cutSeconds": 10.014000000000125,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.99800000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.954000000000086,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.333999999999882,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.96399999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.333999999999875,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 6,
+          "group": 6,
+          "sourceFile": "b6.mp3",
+          "bytes": 215058,
+          "sha256": "e76f417cb70ad31e23e4e055415264c5d23bcc882d3c88d1189677124fa6b82a",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 70,
+          "exactTokenSequenceMatched": true,
+          "published": 8,
+          "safeCutsVerified": false,
+          "safeBoundaries": 8,
+          "unsafeBoundaries": 1,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.6379999999999737,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 28.48722301313345,
+              "thresholdRms": 160,
+              "cutSeconds": 5.609999999999977,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.581999999999969,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 180.86736334949984,
+              "thresholdRms": 160,
+              "cutSeconds": 10.336000000000027,
+              "safe": false
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.930000000000058,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.629999999999864,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 19.523999999999877,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 21.64199999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 24.253999999999877,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "prefix",
+            "tail"
+          ],
+          "unsafeBoundaryDisposition": "Not cut; its two adjacent sentences were independently synthesized as source tracks 8 and 9."
+        },
+        {
+          "index": 7,
+          "group": 7,
+          "sourceFile": "b7.mp3",
+          "bytes": 186427,
+          "sha256": "a6bc620ef0897b26d380fed7a31846b7391b435d05459d2a45ba56140ffca391",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 58,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.1679999999999824,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.849999999999975,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.455999999999973,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.184000000000086,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.796000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.768000000000084,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.888000000000087,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.919999999999874,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.84399999999986,
+              "safe": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 8,
+          "group": 6,
+          "sourceFile": "b6-isolated-03.mp3",
+          "bytes": 23005,
+          "sha256": "68cc93dcb35cd980d5d65b29be5f00f3f478c35c10fcf897f82ae32ee8f5a44b",
+          "decoded": true,
+          "expectedRows": 1,
+          "exactSequenceRows": 1,
+          "alignedTokens": 8,
+          "exactTokenSequenceMatched": true,
+          "published": 1,
+          "safeCutsVerified": true,
+          "safeBoundaries": 0,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [],
+          "sourceRole": "independent-recovery-utterance",
+          "recoveredRowIndex": 3
+        },
+        {
+          "index": 9,
+          "group": 6,
+          "sourceFile": "b6-isolated-04.mp3",
+          "bytes": 30529,
+          "sha256": "62883681d09a81faa8035e9f0a6da75e0e9c22052e0ac70b57d3658b96ec7d54",
+          "decoded": true,
+          "expectedRows": 1,
+          "exactSequenceRows": 1,
+          "alignedTokens": 7,
+          "exactTokenSequenceMatched": true,
+          "published": 1,
+          "safeCutsVerified": true,
+          "safeBoundaries": 0,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [],
+          "sourceRole": "independent-recovery-utterance",
+          "recoveredRowIndex": 4
+        }
+      ],
+      "groupReports": [
+        {
+          "group": 0,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            0
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.247999999999978,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.107999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.108000000000077,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.394000000000073,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.012000000000087,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.024000000000065,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.10199999999989,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 21.17799999999987,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 23.867999999999885,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 1,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            1
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.7959999999999727,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.9139999999999775,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.602000000000075,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.542000000000085,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.05800000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.667999999999846,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.153999999999865,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.673999999999864,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 25.653999999999883,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            2
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 3.5299999999999723,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.9599999999999715,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.988000000000074,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.116000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.41600000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.50600000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.15799999999987,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.37599999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.845999999999876,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            3
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.675999999999971,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.317999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.157999999999976,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.632000000000085,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.488000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.74600000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.96799999999985,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.6800735254367721,
+              "thresholdRms": 160,
+              "cutSeconds": 19.785999999999852,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.67599999999987,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            4
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.423999999999971,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.04799999999997,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.2199999999999624,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 118.48140676916357,
+              "thresholdRms": 160,
+              "cutSeconds": 8.390000000000027,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.468000000000076,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 30.627550914168765,
+              "thresholdRms": 160,
+              "cutSeconds": 13.044000000000045,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.88600000000008,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.097999999999875,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.32599999999988,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            5
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 1.9480000000000002,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.7179999999999715,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.44599999999997,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 20.074548562794632,
+              "thresholdRms": 160,
+              "cutSeconds": 10.014000000000125,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.99800000000009,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.954000000000086,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.333999999999882,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.96399999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.333999999999875,
+              "safe": true
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 1,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            6,
+            8,
+            9
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.6379999999999737,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 28.48722301313345,
+              "thresholdRms": 160,
+              "cutSeconds": 5.609999999999977,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.581999999999969,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 180.86736334949984,
+              "thresholdRms": 160,
+              "cutSeconds": 10.336000000000027,
+              "safe": false
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.930000000000058,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.629999999999864,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 19.523999999999877,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 21.64199999999988,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 24.253999999999877,
+              "safe": true
+            }
+          ],
+          "recoverySubgroups": [
+            {
+              "rows": 3,
+              "sourceTrack": 6,
+              "sourcePart": "prefix"
+            },
+            {
+              "rows": 1,
+              "sourceTrack": 8,
+              "sourcePart": "independent utterance"
+            },
+            {
+              "rows": 1,
+              "sourceTrack": 9,
+              "sourcePart": "independent utterance"
+            },
+            {
+              "rows": 5,
+              "sourceTrack": 6,
+              "sourcePart": "tail"
+            }
+          ],
+          "unsafeBoundaryDisposition": "The single >160 RMS boundary was not used; adjacent sentences were synthesized independently."
+        },
+        {
+          "group": 7,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            7
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.1679999999999824,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.849999999999975,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.455999999999973,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.184000000000086,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.796000000000083,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.768000000000084,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.888000000000087,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.919999999999874,
+              "safe": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.84399999999986,
+              "safe": true
+            }
+          ]
+        }
+      ],
+      "contentSafetyReview": {
+        "reviewMethod": "Individual line-by-line content review of all 80 final exact pending sentences; selected only neutral classroom, household, nature, science, arts, travel, and everyday-life examples.",
+        "candidateSentencesReviewed": 80,
+        "newCandidatesCleared": 80,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "individualTextDecisions": [
+          {
+            "textSha256": "6b1bf398582e63c4278d2aa7f000b4b82474f2b15a293b08bd64f0e19f2ad37d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "894f1f8a515768bdbcc9a7fe7a3342f401e921e754bc3386ce1c193928d38bc2",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "08895284723d5bec25334afade7db7cd2b397b821a88ef8a57800b9c168b2490",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5d825ef79d838beab8fd3f9ef4e6dba0f0b0f409a4cf0a35d726a0c66d13396e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "de6f5d3374046882db22d7c9481f1f048770cd73006f23df96f4411e41c4f943",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e065a631ba29699f0d60f16f849ba5b1829e15a2076e32ff7d49b070277f5011",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "47b5d62650f78fe49f6abad1ae0d87be6d43f9c8d9dbfc4f83d3a0bb6e9d251e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "fb9da4858e4f1d4e4634264646d1fc83c1b8119a730d3a0810ee39a73709e1f9",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b0e8b94f0460415eef045350ddfead5fd61bafee83c01b9b73bc862decdc3e62",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "71c916b2a83c68ae87edfcccb8b35f7fd990ae3c48ee70400a2cdd88cba62958",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6246740c7b32f07e3ec50bd2d7de1103015547ed06816856ce43a0b56b290ee6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "c4177e2504c37901eea36b1f3b8b14d63dec02c1fe36f6d503aee68ed0ee70ba",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "65c42da2b0bbc91725e404233959b3eb7b3b59142190776137a243b142e7b0ad",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ea54979589daa8185f92177ab68b6f49e66d655099587443f16d360453c24bd3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d4a271b9ffee2bce461d178eba97111d77ae90a38a979623b33a1a65d7a914e1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "dd2fa5a11ce03b6e63f9ff876db846f130aba0ead091cafa890b45c428668d0a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "50df7a44914b385c53f4d55ca9a77ee9dce9bfa98fa000024f9a48399214d752",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0892566dfd5e8937dd5e9aef5c0217a33d614c4cb6e292da1c46640b222051ef",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "208a5625d7a73105cb60561665a4870134b1a3b1243ccb4f2f3e02baa7254350",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "43a87da1134e0b38bd8d0d26055f95da7a6fe31b6930457ce53e6394cc3e0f7b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7a8812f1e202f485a3756fc80a5e55be6a6e0c17414340300e77c99d79fcea86",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "52889ae74e674ef48648574af058d713a76750e7c96b044e439fd46e4bbd9b5d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ac9f28f64a860e56aa88f36d5649a249274aca45895cc85ea85d040236d32bbc",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "35e4a535fc7ce308449768bacdc4f13b717aa4d827dd2ff692d006603546d1b1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3bd0b9f7143f4333a87dcdff1942679ba5898b04da5b30c5869d6f04e94b16b1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "53cf013cbba30e17a28d961ac0773537a9ab318d46cd3c3f176de0d7ce66878f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "34e38b6039eaa021463a76fdf2e104750ede28a0163ccd08b5b07485ae11baef",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "04794e16893d1db737bace384636880f0e229f5f3efe1436b1c0de73327e6731",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6e7841e2923855cdada148452049a9c9c76100b3cd0f03022d496c1d91981655",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f2f7f68563a82d94d7dbb56c500b62eccd8c6f1fe4abb4c0f1094f4a76b45ba8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e0e3e6140f6425d3c894bb9ffd77cb4767522fd17c8edf3343824a202edd4854",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6e42a4e15a0b8dcbb81160d3ec625e56d14cf2f7e24f4b8ffda3bdbc74527b51",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2d535ef774b2ea7d01e68af00900d6fd2078a66e7b8055dd72e72095d78e68e6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4faf0fe36a310539bdff4a9526110370a93965db09dd0a31d9fadd77e0ccc3a6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4200139d40aeffd74bdb354fc9d05d101c0bb667dd143769e5f9ecd8cc76e38d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8968d8318db53e6bf1a7bf84627b4607cee05f5efbea5835a761476ee5233017",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3fb4da40d05a8b56363b22882212c2079c96f2bb464e668d0cca4ca19034cd22",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "27e553f3e95e1895d471816b7f05b328497af0dbef707eacd02b413695602cb1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bea664ecce93a1bf6e5a2415ff70f7ebec6138749e91ed378f2489cf3add1943",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f1a93b6760c7c68956b412337c4c5100e4a8659a498598efc4c9b3900b4acd2e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5076244afa42afbb40f25933bc96218ed32916d9225c370ed3256b5f3b770ca4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0be3367167c86c392d52c18f1ab488892c8282d8aaa31ce33741128051d9b25c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "baeb1c522be40127c428e1de1d7baa2fbb86e18b537c61d6412390e64eda66de",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ac41170f03171ed2d22892fc2c86c108f77ad8595fe72f74485401cc1eebb47b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "650cb2faca29fd0cb2f1faaaf0d06f0d2f99db2fbdb6f351d792d5e1a4c92152",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a738c157355fa76ded36ee92d79ef1825d0c3a2964caceb43b9d977b0234121e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4602b51214135c369df21c1a3be36e6c41aaf9daf2d4e414698d9ac0ec360bb4",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e439c053e49a7216e5c2bc56cf90805b4024a0f4af7247daf252b3a514860859",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a71879317c0b90abb3516a696afd3953cfdd23d79f2ee1c53b9f609b0249263f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "47ed77134202fce0dd2ce04dae0e6c5c7a0a8024d019e279e29679b3179cc720",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7e75261aab31687218ef980752c76ca1c82899eaeb0407def26777165426cf43",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3b15f8eb628457c73259a8ddb21f8a0ce59a9dabcbad6d37dd00b907088899c0",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bb3332588805e46fe8005c4f4514db318fc7bfdfba79f996e91680a72e01dcda",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2695405da778a9064b3ad1e594818219e37792c8cd27ae603e1ae8c925cdeb16",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "fcde5aedadf281fd6c680d3e90b8e2b35020059f98635139e2b40d186bb92b80",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "dd343b18d7758a37f5bd61b704c29dbbc4c2edab8e5ba9ca0e2b837d46506c2e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f000725797fbcc87bb509d3f6fd2b3b9163ec718a16644dfb0ca1796e3aef40b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9bb9bed0ced5fdfe605fc5e70d4923a829ee2513d8e7f49492c7b084b43a30ec",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "c17f8e97a93ef6493f906abecf75ce260f5515276142abb01551a90449957392",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "848bb4c8d6b2b7e2b0f94cf79ea8f9b595f345c4c95682cd1643c236b3845718",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0d6b0b78748adad2312bc3690298a9a0135cdb8cd1d0957bad99a4dafa2a02bf",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "89cdea836df874047b96953313109c12c66e51de5af7df1e733b1f811670f2d8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "96c090666c8248107e794b32b16a67ef3c413f63dde873d7e05644fa6748af26",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "c1d53c4cbc9019aaf7dcbf159b49b1af2e426a7f337fe49d0c3a8cf40309f7eb",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bb862748eb7190a603399eab2df60165cb725cc3ad410400da0c98190ea8e71c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "531af5c96649faf9ecf7f68eedfe4f33b11ee25482e53de93fd91aabc2d8bc21",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4808609329447d7163d98113992f2076f3c9c60bb17ff6f532b647a726e822a1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e43faae1bfa985de10ddbf9b44929b0417db06847dc16a8f79bd60447ad7001a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "b9c459f54c8ca4e2ca58083bced679951c930ada8711b9589e0142a77868c636",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e39d1e2be549ad6e5dd3bdf4e534b391d713e37e5059af2f05210c2bc3a270e3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4f53885608d79348b70d80bb75120fcf4f30e10d9ddb5856720f3243c72d5b14",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a83f97f7d77d01e024f01cf28def5e64afe48f837aced78f195b50411b3f20b3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "70f150c98e10822a7b3652ca5de2064951d11267bf7a1d39d1db6f98f011572c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d2fd9910fdb02fe99dbc0caf616e7af8edafde9f02d6f5671d3e4413fa402fd7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0782a7195e871d54ad53b23be02ba7793c2d6955eb86dd9e013f8e790be79be6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e627c6688ddf5d8e8781b1ee6333d2d2b03b90be5142550a6b904c3eafd68f31",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7ee9d951cd742ed925b7106f11546dc8bc4a2ba1b81151467f5d073b7d2fc91b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "63d3b9b72f666214b6d9a907c7d19c362462d853231d48adffce529ae91fd284",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "38d3481e89a800ea81571fd9e6fff03b1ef0cf4af50864c2623281dbecb3d7fe",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "305e7c48e5c1692cea46d37b94845cbc73a282147f533e1f28774a6119372be0",
+            "decision": "cleared"
+          }
+        ],
+        "protectedPriorExclusionsRetried": 0,
+        "protectedPriorSkipsRetried": 0,
+        "priorHeldRowsRetried": 0
+      },
+      "items": [
+        {
+          "text": "The soil is soaking up the rain.",
+          "source": "us-grade:school-us6-soaking",
+          "clip": "s-6b1bf398582e63c4",
+          "sha256": "7e801d2fe08b985ef609eca56f8faa892e72a549d4883f39ccd7570c7e444ed1",
+          "bytes": 14060,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The museum's showcase has ancient artifacts.",
+          "source": "us-grade:school-us6-showcase",
+          "clip": "s-894f1f8a515768bd",
+          "sha256": "96fd55e1e5dd8a68817e04de26068a78ba41992f5ce12d1335fe86d7b09e16c2",
+          "bytes": 17804,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The standby generator provides power when the main one fails.",
+          "source": "us-grade:school-us6-standby",
+          "clip": "s-08895284723d5bec",
+          "sha256": "9664a72939b7749b8d3bf6f2aaf4243372c3d0b39e356fb56dd04dc110ad041d",
+          "bytes": 24572,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 10
+        },
+        {
+          "text": "The philosopher was a critical thinker.",
+          "source": "us-grade:school-us6-thinker",
+          "clip": "s-5d825ef79d838bea",
+          "sha256": "bc80e836dfde38573739d1702f2aea5142f0c906827e7e8ec19283143c14b9c8",
+          "bytes": 14348,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The artist drew a perfect eyebrow shape.",
+          "source": "us-grade:school-us6-eyebrow",
+          "clip": "s-de6f5d3374046882",
+          "sha256": "b3e117fe07aa805d82a6b89462e8384f85c1a8243c91a155cae17fae07979bd7",
+          "bytes": 16364,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 7
+        },
+        {
+          "text": "We can meet somewhere in the park.",
+          "source": "us-grade:school-us7-somewhere",
+          "clip": "s-e065a631ba29699f",
+          "sha256": "10fb6379b5d3657fd5d683a5b81070eaedd12df4a45cb121e23b38042cb3fac0",
+          "bytes": 12620,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The sunshine will lighten the room",
+          "source": "us-grade:school-us6-lighten",
+          "clip": "s-47b5d62650f78fe4",
+          "sha256": "d0e650e28e50dbcf1c65fdc9d2028411719dbf3c12a7b6a7c7db817d890a39cc",
+          "bytes": 13052,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The uncommon animal species needs protection.",
+          "source": "us-grade:school-us6-uncommon",
+          "clip": "s-fb9da4858e4f1d4e",
+          "sha256": "07b0b3870af961fc3b3826b63b091acc9aaa3722d9c361b397876615f01b103b",
+          "bytes": 19100,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The carnival is set up in the town square this week.",
+          "source": "us-grade:school-us6-carnival",
+          "clip": "s-b0e8b94f0460415e",
+          "sha256": "6b21b8bb28f00a9ddcf516b7c362a44334c34daf3298d1920e2d896a66d362f5",
+          "bytes": 16796,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 11
+        },
+        {
+          "text": "The explorer traveled very far away.",
+          "source": "us-grade:school-us6-explorer",
+          "clip": "s-71c916b2a83c68ae",
+          "sha256": "f9b9ad290ed71d68bae215a8c26234618d1eadd30c04d4f0fab210c17a55465a",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 6
+        },
+        {
+          "text": "She can tolerate her sister's loud music.",
+          "source": "us-grade:school-us6-tolerate",
+          "clip": "s-6246740c7b32f07e",
+          "sha256": "b48a8cb13f06edefa344efcb8c57f7bce64472f86eed5531c577bb058e58dad9",
+          "bytes": 17372,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The company operates and sells products globally.",
+          "source": "us-grade:school-us6-globally",
+          "clip": "s-c4177e2504c37901",
+          "sha256": "c3c90bac814f7896d9a8bb0282e5cfd52da565e9c7f5d8e4b7e825848836ed39",
+          "bytes": 19244,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The narrator provided the story's background.",
+          "source": "us-grade:school-us6-narrator",
+          "clip": "s-65c42da2b0bbc917",
+          "sha256": "40791765c6f4b121f2cbb11020d7a3d9f6735c4127390db16bc2521aaffe17d0",
+          "bytes": 16652,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 6
+        },
+        {
+          "text": "My sister prefers wearing pajamas downstairs.",
+          "source": "us-grade:school-us6-pajamas",
+          "clip": "s-ea54979589daa818",
+          "sha256": "cae2425f3a6a2327d7a81319b177ee50ec3e9266ca0d439c6fc3492e3c1df0b8",
+          "bytes": 18236,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "His decisive action saved the day.",
+          "source": "us-grade:school-us6-decisive",
+          "clip": "s-d4a271b9ffee2bce",
+          "sha256": "e1a8a0e1ed93dc2c1c7a8062f0ee803299679e93cb88f582cb01f7c49a9e6f8a",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The punctual employee received a bonus.",
+          "source": "us-grade:school-us6-punctual",
+          "clip": "s-dd2fa5a11ce03b6e",
+          "sha256": "01031cbeb0a2c6fbba90dbb2f4aaaf8383ed90fb35b65ac0f2477497d6a1522e",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The university lecturer specializes in science.",
+          "source": "us-grade:school-us6-lecturer",
+          "clip": "s-50df7a44914b385c",
+          "sha256": "0226d368a2b459d06549ce3f19f28c65d306de23700b90680c36280c3ddd7968",
+          "bytes": 21548,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "A considerate playmate shares toys",
+          "source": "us-grade:school-us6-playmate",
+          "clip": "s-0892566dfd5e8937",
+          "sha256": "e730d3943b5b9da3180b80730b2e891a779f31852c20fb25654dce5ca63d3b83",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The architect designed a building with a pentagon shape.",
+          "source": "us-grade:school-us6-pentagon",
+          "clip": "s-208a5625d7a73105",
+          "sha256": "9cf76071afa881f627fd88b39fb814cd6d97201d7b7e8820cf84fe8214226967",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The hikers must navigate the trail.",
+          "source": "us-grade:school-us6-navigate",
+          "clip": "s-43a87da1134e0b38",
+          "sha256": "31c0d629be011579451fb88bc7a43763748fecfe5e0e87ba8ac940ccf767d0d6",
+          "bytes": 16364,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The melodious birds outside are chirping happily together.",
+          "source": "us-grade:school-us6-chirping",
+          "clip": "s-7a8812f1e202f485",
+          "sha256": "033a989446f09b33ea1831705f9475f074b99120afefcb555442aa5a334f3404",
+          "bytes": 21836,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The southward migration is impressive.",
+          "source": "us-grade:school-us7-southward",
+          "clip": "s-52889ae74e674ef4",
+          "sha256": "4a55e43731e4d4f55a4a8a27ec360b60b9d3850518e335f28568b15927f5b3ff",
+          "bytes": 15212,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 5
+        },
+        {
+          "text": "My ambition is to become a famous scientist.",
+          "source": "us-grade:school-us7-ambition",
+          "clip": "s-ac9f28f64a860e56",
+          "sha256": "fe439af53e365be09b99a827bf39afaee4f3e4e06ed2f5fb614cd7bf6d700cc1",
+          "bytes": 18812,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The car drives down the motorway",
+          "source": "us-grade:school-us7-motorway",
+          "clip": "s-35e4a535fc7ce308",
+          "sha256": "4b758d20413b92d67cd0e20e14dead8ee3b99d43b611a6ea3a24d781cbb14207",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The teacher helps simplify lessons.",
+          "source": "us-grade:school-us7-simplify",
+          "clip": "s-3bd0b9f7143f4333",
+          "sha256": "3e160367b534e94dd8ef9b466a5fedf9e98e5b09fdc9d2d2d2eeea201cc2eb39",
+          "bytes": 14348,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The boy is delighted today.",
+          "source": "us-grade:school-us7-delighted",
+          "clip": "s-53cf013cbba30e17",
+          "sha256": "e9c3692b4e108c319f3778876d279eb9fb6e76c095a8cb05c914273c4dbd7af9",
+          "bytes": 13196,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 5
+        },
+        {
+          "text": "I was surprised to learn that penguins can't fly.",
+          "source": "us-grade:school-us7-surprised",
+          "clip": "s-34e38b6039eaa021",
+          "sha256": "2f675a376a5bb0affda8873f3d0b1d8bedad2ab6463f02766a188bc02210e9d4",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 9
+        },
+        {
+          "text": "The boy will resemble his father.",
+          "source": "us-grade:school-us7-resemble",
+          "clip": "s-04794e16893d1db7",
+          "sha256": "56a10a42031400fdfc47ee2dbcbe22ec847663ce789ed898c51b557d3e2da5a1",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The computer operator fixes problems.",
+          "source": "us-grade:school-us7-operator",
+          "clip": "s-6e7841e2923855cd",
+          "sha256": "c5be0f224c452e53c5a7a43c08e2a9b299291250ba244e69a74b1efc059b4fa6",
+          "bytes": 15356,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The architecture displays stunning elegance.",
+          "source": "us-grade:school-us7-elegance",
+          "clip": "s-f2f7f68563a82d94",
+          "sha256": "74d5c8ed07594782a61c059c6f326f703a6e8131b65d0df1e43dc70dc7584cdd",
+          "bytes": 18092,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The library has a catalogue system online.",
+          "source": "us-grade:school-us7-catalogue",
+          "clip": "s-e0e3e6140f6425d3",
+          "sha256": "265499c0c38d0c39dff6ed93110ffb007fecbc4b804f49b5fd222cbe307cd0d0",
+          "bytes": 16652,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The collector collects items for a museum.",
+          "source": "us-grade:school-us7-collector",
+          "clip": "s-6e42a4e15a0b8dcb",
+          "sha256": "e6ff561f3267a8e77def7d93e5010583621498598fcff9fa2a9e1f94ccaefae8",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 7
+        },
+        {
+          "text": "They can rearrange rooms.",
+          "source": "us-grade:school-us7-rearrange",
+          "clip": "s-2d535ef774b2ea7d",
+          "sha256": "285b5332c62ea674a1adfdafe91e1167519c629bd7d67650a5e0099f80889839",
+          "bytes": 11612,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 4
+        },
+        {
+          "text": "My brother loves to snowboard downhill.",
+          "source": "us-grade:school-us7-snowboard",
+          "clip": "s-4faf0fe36a310539",
+          "sha256": "cc4fe2843024a64418c99a45ce4cec351302219ebff9c103a6d80d3739f4b3d3",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The historian is giving a lecture on dinosaurs.",
+          "source": "us-grade:school-us7-historian",
+          "clip": "s-4200139d40aeffd7",
+          "sha256": "c17275e331116fb2e8adb75c301ca28a0d386a9d6729caedd53fb25af87b10e2",
+          "bytes": 17660,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The newcomer in our class smiled.",
+          "source": "us-grade:school-us7-newcomer",
+          "clip": "s-8968d8318db53e6b",
+          "sha256": "a55e9b8c0e809f49ec6f88706f4c968c595b5fb7fc05f484a5d91abafb7c664c",
+          "bytes": 14204,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The new ride creates a sensation.",
+          "source": "us-grade:school-us7-sensation",
+          "clip": "s-3fb4da40d05a8b56",
+          "sha256": "7f67d425e9397f674e86efadcfeeed343964342854a02ec9ce638768e20c0dd0",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The famous performer sings beautifully.",
+          "source": "us-grade:school-us7-performer",
+          "clip": "s-27e553f3e95e1895",
+          "sha256": "08786f3081b69fc5586ee248a9c3396045583900ac7106819487eee26e181c93",
+          "bytes": 17516,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The gymnast performs a graceful routine",
+          "source": "us-grade:school-us7-graceful",
+          "clip": "s-bea664ecce93a1bf",
+          "sha256": "08452675ab4d8a6144526c819423f62ecc1a6f168d51e17c86ce6cc4f15ca3ba",
+          "bytes": 17948,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The attractive painting is hanging on the wall.",
+          "source": "us-grade:school-us7-attractive",
+          "clip": "s-f1a93b6760c7c689",
+          "sha256": "1a3748644977572dfddd9e7f0ef67312e41d57d2e5f12f6e48620bc0cbf3735e",
+          "bytes": 16508,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 8
+        },
+        {
+          "text": "We waited at the crossroads for the bus.",
+          "source": "us-grade:school-us7-crossroads",
+          "clip": "s-5076244afa42afbb",
+          "sha256": "d4902aa368bfb8f7a55b50eb0541fa165f0d5610e6658b072b87517b916adedd",
+          "bytes": 15068,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 8
+        },
+        {
+          "text": "My mom is a journalist.",
+          "source": "us-grade:school-us7-journalist",
+          "clip": "s-0be3367167c86c39",
+          "sha256": "ea017ea5417d178ebfe62050ceceb2cecbbb3c52bf1e20b720200c4bb7d75203",
+          "bytes": 10316,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The artist chooses materials.",
+          "source": "us-grade:school-us7-materials",
+          "clip": "s-baeb1c522be40127",
+          "sha256": "46bec792d0cadd1a9dde908e8b5933e3aeb0c34179109f6e63772646c85b7025",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 4
+        },
+        {
+          "text": "The book is entirely about animals.",
+          "source": "us-grade:school-us7-entirely",
+          "clip": "s-ac41170f03171ed2",
+          "sha256": "a5b24fa39168f29a754c72e905903752ba31f20750dc5d2e9333c4ba30ef457e",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The students were asked to decorate the school hallway.",
+          "source": "us-grade:school-us7-decorate",
+          "clip": "s-650cb2faca29fd0c",
+          "sha256": "7b76bac9876d2de4a97bcfbdf9062fc110a635c14d3591b31469968be043d3c2",
+          "bytes": 19100,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 9
+        },
+        {
+          "text": "Oxygen is essential.",
+          "source": "us-grade:school-us7-essential",
+          "clip": "s-a738c157355fa76d",
+          "sha256": "18951fc8b58f6fdc3556bb7cb6475704c6925b0d1eaae194e152b6a4b1153f18",
+          "bytes": 10028,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 3
+        },
+        {
+          "text": "fictional stories are not based on facts.",
+          "source": "us-grade:school-us7-fictional",
+          "clip": "s-4602b51214135c36",
+          "sha256": "9ef18a30f95e00776ba7b8ce5388e652e7936abbcfa3654a6f06be4304be18b3",
+          "bytes": 17660,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The book has realistic characters.",
+          "source": "us-grade:school-us7-realistic",
+          "clip": "s-e439c053e49a7216",
+          "sha256": "75c1657e49ae6ccfb86ca3ccb7ec00f8d87f5a7aac2e1c0aeaebef782750db65",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The birdcage is a safe home.",
+          "source": "us-grade:school-us7-birdcage",
+          "clip": "s-a71879317c0b90ab",
+          "sha256": "c0842a9c4e44aa296f469fe363b74fbaedfd8eccdc2e231b2b7f9cbd0cb75884",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The city hosts a big convention.",
+          "source": "us-grade:school-us7-convention",
+          "clip": "s-47ed77134202fce0",
+          "sha256": "e0902194609946eca33dd95fc5b56964b53576a070e49e2fd5d97e3dd5da52de",
+          "bytes": 14492,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The teacher explains ecology.",
+          "source": "us-grade:school-us7-ecology",
+          "clip": "s-7e75261aab316872",
+          "sha256": "96ddf415e9af63ace82ba1d7e7254022d0e8ad092adde7a66175e7ddf9cf83c0",
+          "bytes": 12332,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 4
+        },
+        {
+          "text": "She takes on new challenges every day.",
+          "source": "us-grade:school-us7-challenges",
+          "clip": "s-3b15f8eb628457c7",
+          "sha256": "a486471d380d91cdf68903314508105ecaabdd24660af97c9731b419c26a1120",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The teacher thought the assignment was pointless.",
+          "source": "us-grade:school-us6-pointless",
+          "clip": "s-bb3332588805e46f",
+          "sha256": "f1e7daa8bb623040ced91c2906fa8577e9ce487810ce0f840e7f11b067942035",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 7
+        },
+        {
+          "text": "I attended a seminar on climate change.",
+          "source": "us-grade:school-us6-seminar",
+          "clip": "s-2695405da778a906",
+          "sha256": "ef4175de080b42cd0fae2d3e10d8a96b28dff9e49de51f56961bcac1b14b1197",
+          "bytes": 15932,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 7
+        },
+        {
+          "text": "Some books outlive their authors.",
+          "source": "us-grade:school-us6-outlive",
+          "clip": "s-fcde5aedadf281fd",
+          "sha256": "0727aa4ed0fa22b2f665786f66f15795d70d960107da97822e0f5f43113622ec",
+          "bytes": 12476,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The community recognized her bravery publicly.",
+          "source": "us-grade:school-us6-bravery",
+          "clip": "s-dd343b18d7758a37",
+          "sha256": "71ade4da8a40c11df61c28e27eb16aa7aeab15403b83f1057f028734b8f446f5",
+          "bytes": 18380,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The author wrote a complex subplot.",
+          "source": "us-grade:school-us6-subplot",
+          "clip": "s-f000725797fbcc87",
+          "sha256": "f7bddae2b0c075e41cefcd54aea829d575daa7fad9cad6474001ecf08653d627",
+          "bytes": 14924,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The game was thrilling.",
+          "source": "us-grade:school-us6-thrilling",
+          "clip": "s-9bb9bed0ced5fdfe",
+          "sha256": "8ddd56802cdaaed77df5f7e1eb65cdf5a0a538a7db4ad4e5ea5346ccb1f3327d",
+          "bytes": 10316,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 4
+        },
+        {
+          "text": "The architect chose sandstone for walls.",
+          "source": "us-grade:school-us6-sandstone",
+          "clip": "s-c17f8e97a93ef649",
+          "sha256": "69a52bb1a1cef2577efadaae8d5ab5ca3b24f00f928ea4109181253eb3afce0d",
+          "bytes": 20828,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 6
+        },
+        {
+          "text": "The forestry department plants trees",
+          "source": "us-grade:school-us6-forestry",
+          "clip": "s-848bb4c8d6b2b7e2",
+          "sha256": "4c385211e97d5a2ee87e16a213cb10fe903dd4f83be8e571c1f5600ed52157d1",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The new student seems doubtful about joining.",
+          "source": "us-grade:school-us6-doubtful",
+          "clip": "s-0d6b0b78748adad2",
+          "sha256": "8ee1195f1bb86f895fddb8908f632d3a0c89c1f5414d8c594ca594caef61c6b6",
+          "bytes": 16364,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "prefix",
+          "index": 0,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The audience was thrilled with the performances",
+          "source": "us-grade:school-us6-thrilled",
+          "clip": "s-89cdea836df87404",
+          "sha256": "0338912d4448af756c39efc31c1edb4324786416d976416f3707a94156da6379",
+          "bytes": 18380,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "prefix",
+          "index": 1,
+          "alignedTokens": 7
+        },
+        {
+          "text": "I am happiest when I learn",
+          "source": "us-grade:school-us7-happiest",
+          "clip": "s-96c090666c824810",
+          "sha256": "61bbf90ef390bdc637afde6a0601a7c9065e1a0f7a0c9589931ebb2ecc7cb1ca",
+          "bytes": 12476,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "prefix",
+          "index": 2,
+          "alignedTokens": 6
+        },
+        {
+          "text": "I'm helping to raise money for leopard conservation.",
+          "source": "us-grade:school-us6-leopard",
+          "clip": "s-c1d53c4cbc9019aa",
+          "sha256": "3e0f13f405ce0765ba0ff5a35d229863eb4d10c67e3e93982cff0bc36cdc2448",
+          "bytes": 17516,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 8,
+          "sourceFile": "b6-isolated-03.mp3",
+          "sourcePart": "independently synthesized",
+          "index": 3,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The artist's worldly experiences inspired her art.",
+          "source": "us-grade:school-us6-worldly",
+          "clip": "s-bb862748eb7190a6",
+          "sha256": "125e59493f0e6cda0a03e4fb38f177654bff727299d4b435a22c580692243bc7",
+          "bytes": 23132,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 9,
+          "sourceFile": "b6-isolated-04.mp3",
+          "sourcePart": "independently synthesized",
+          "index": 4,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The scientist proved the chemical is harmless.",
+          "source": "us-grade:school-us6-harmless",
+          "clip": "s-531af5c96649faf9",
+          "sha256": "be00bb3f175a1562dcaa1b7621f1ee9ada4a36a7e47e731542b3daae442ef193",
+          "bytes": 16796,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "tail",
+          "index": 5,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The comedian's childish humor was entertaining.",
+          "source": "us-grade:school-us6-childish",
+          "clip": "s-4808609329447d71",
+          "sha256": "54670105b36db009531852fb667107dd8faedb61f8b26c3b689856883bd81f0c",
+          "bytes": 17948,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "tail",
+          "index": 6,
+          "alignedTokens": 6
+        },
+        {
+          "text": "My backyard is where I ride my bike.",
+          "source": "us-grade:school-us6-backyard",
+          "clip": "s-e43faae1bfa985de",
+          "sha256": "f6f1b6db6abd757e1d552288c9e928c4520e63162e46be6523c52f481443d33c",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "tail",
+          "index": 7,
+          "alignedTokens": 8
+        },
+        {
+          "text": "It's needless to repeat the same mistake.",
+          "source": "us-grade:school-us6-needless",
+          "clip": "s-b9c459f54c8ca4e2",
+          "sha256": "9ae173dae3c42f438bc62cd7fd8abbf685a094d63a7ebe23b1eab83ede2b4a79",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "tail",
+          "index": 8,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The kids are chatting happily outside today",
+          "source": "us-grade:school-us6-chatting",
+          "clip": "s-e39d1e2be549ad6e",
+          "sha256": "5dd6d8d8104252cf68021d5a93e820acbe92f12edfa0833a5a69ef6148d58c1b",
+          "bytes": 15932,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "sourcePart": "tail",
+          "index": 9,
+          "alignedTokens": 7
+        },
+        {
+          "text": "I read the leaflet about the new museum",
+          "source": "us-grade:school-us6-leaflet",
+          "clip": "s-4f53885608d79348",
+          "sha256": "6e0a18df9dc643b1923147ba5ed5660af7c13785077649c208e70de8142963c4",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 0,
+          "alignedTokens": 8
+        },
+        {
+          "text": "The scientist shares discoveries readily",
+          "source": "us-grade:school-us6-readily",
+          "clip": "s-a83f97f7d77d01e0",
+          "sha256": "3356a35f23e0fcfaf8ec5cd465d90d9c3e8ae3a54d373e34b097dc3cf21d5ccc",
+          "bytes": 16652,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 1,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The student demonstrated great fluency",
+          "source": "us-grade:school-us6-fluency",
+          "clip": "s-70f150c98e10822a",
+          "sha256": "a5ec1f561b59470673799e0ea92035c28a1a0e72b058147c1ea886c1a8d5cb54",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 2,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The girl carefully removed the loose eyelash.",
+          "source": "us-grade:school-us6-eyelash",
+          "clip": "s-d2fd9910fdb02fe9",
+          "sha256": "a3047125cc112a531ecfc795e92600ebbf2c1ce58fb8004da19208fe397307ad",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 3,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The recipe needs vinegar.",
+          "source": "us-grade:school-us6-vinegar",
+          "clip": "s-0782a7195e871d54",
+          "sha256": "469268fa63f046382e4611750347c7c250d339bac294622e44bb825c1c2ab49f",
+          "bytes": 10316,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 4,
+          "alignedTokens": 4
+        },
+        {
+          "text": "We bought a souvenir yesterday.",
+          "source": "us-grade:school-us7-souvenir",
+          "clip": "s-e627c6688ddf5d8e",
+          "sha256": "3e9f679c126ae15522be9a381f9d3489fbfa268401ee030bbdf78eb6aa36497e",
+          "bytes": 12476,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 5,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The student showed great mastery",
+          "source": "us-grade:school-us6-mastery",
+          "clip": "s-7ee9d951cd742ed9",
+          "sha256": "719ef6ac42160d6bc036128b4bc85735614042bfb0aa6a5264d33bf6e1358def",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 6,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The bustling streets of Tokyo are famous.",
+          "source": "us-grade:school-us6-bustling",
+          "clip": "s-63d3b9b72f666214",
+          "sha256": "ead0da45bdf281ca1a270835f3bd419cf5151d7161fa1b3fea2ed0b944fe513a",
+          "bytes": 18812,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 7,
+          "alignedTokens": 7
+        },
+        {
+          "text": "The presenter led the discussion.",
+          "source": "us-grade:school-us7-presenter",
+          "clip": "s-38d3481e89a800ea",
+          "sha256": "8ec094cac604058aef6b95fff7ffd52f4eb0d09afefc58bfaa1e7f05024ab5b1",
+          "bytes": 12188,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 8,
+          "alignedTokens": 5
+        },
+        {
+          "text": "The daughter will inherit her mother's company.",
+          "source": "us-grade:school-us6-inherit",
+          "clip": "s-305e7c48e5c1692c",
+          "sha256": "cfeca35b06ccfab4335917c31ff8ed89b09edc162bb21e4f6e8ad670b8d293a9",
+          "bytes": 14924,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "sourcePart": "group",
+          "index": 9,
+          "alignedTokens": 7
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [
+        {
+          "group": 6,
+          "boundaryAfterRow": 4,
+          "minimum20msRms": 180.86736334949984,
+          "thresholdRms": 160,
+          "resolution": "two adjacent sentences synthesized independently; no forced cut",
+          "isolatedSourceTrackIndices": [
+            8,
+            9
+          ]
+        }
+      ],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "alignmentPronunciationWithheldWordIds": [],
+      "sourceReviewNote": "80 exact currently-pending US-grade example rows were individually reviewed as neutral classroom, household, nature, science, arts, travel, and everyday-life content. All historical content-screen exclusions, held rows, and unsafe/ambiguous skipped rows were withheld. All 80 exact-token alignments and output decodes passed. One >160 RMS boundary was rejected and the adjacent sentences were independently synthesized; no boundary was forced. No item was individually human-listened."
     }
   ]
 }
