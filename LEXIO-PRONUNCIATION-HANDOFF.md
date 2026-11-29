@@ -6,7 +6,7 @@
 
 - 仓库：`lyu888us-beep/struggle`。
 - 固定分支：`arena/749eb136-struggle`（active；不得切换、改名或推送到别的分支），分支基点 `acf72ed4b80c34f0ec92ef462f02155557fc8fe4`。
-- 上一项已核实部署（批次 016 之前）：提交 `543323589f6c50e8dffaea4abfbd3937d2654828`，Pages run `46282095067` **成功**（https://github.com/lyu888us-beep/struggle/actions/runs/46282095067）。该版本含 454 条美国年级例句精确录音；随后在本分支集成的批次 016 尚需由本次 push 触发并核实部署。较早的 run `45648359898` 曾失败，已被后续成功部署取代。每次推送都必须核实 Pages workflow 结果和实际部署 SHA，不能把 Git push 成功当成部署成功。
+- 批次 016 的当前 Pages 部署已核实：**实际部署提交 `007481f20c4d19b9d8131c8f6e16291c9e8df240`**，Pages run `46285775694` **成功**（https://github.com/lyu888us-beep/struggle/actions/runs/46285775694），GitHub deployment `8148180116` 的最新状态为 `success`，站点为 https://lyu888us-beep.github.io/struggle/。workflow run 的 `head_sha` 与 Pages deployment API 返回的 SHA 一致。该部署发布了批次 016 的 356 条安全例句精确录音及离线资源；美国年级审计为词头 `2,253 / 2,300`、例句 `812 / 1,942`。批次 016 前的上一成功部署是 `543323589f6c50e8dffaea4abfbd3937d2654828`（run `46282095067`）。较早的 run `45648359898` 曾失败，已被后续成功部署取代。每次推送都必须核实 Pages workflow 结果和实际部署 SHA，不能把 Git push 成功当成部署成功。
 - 自动部署工作流：`.github/workflows/deploy-lexio-pages.yml`。推送本分支中 `lexio-pwa-full/**` 的改动会触发 GitHub Pages 部署。
 - 批次 016 集成后的最近一次 `cd lexio-pwa-full && npm test` 已通过导航、语音、Service Worker 与美国年级语音审计；`git diff --check` 通过。
 
@@ -39,7 +39,7 @@
 
 ## 现有语音资产与历史注意事项
 
-- 生产源文件以 `lexio-pwa-full/media/voice/`、`media/voice/word-audio-manifest.json`、`media/voice/sentence-audio-manifest.json` 和 HTML 精确映射为准。当前音频目录共 **29,802 个 MP3**。此前词头批次新增 609 个安全切片且 FFmpeg 解码 609/609 通过。例句批次 015 生成并解码 10/10 个临时 voice-00/en-US 源轨，发布 454 条；22 条内容筛查排除，另有 12 条因 6 个不安全边界暂缓。批次 016 另生成并解码 10/10 个源轨，从 390 条候选中发布 356 条，56 条内容排除、34 条因安全/歧义未发布；批次 015 中 7 条仅因旧切点不安全暂缓的例句，在批次 016 的新源窗口重新精确对齐并独立通过安全切点后恢复，剩余不安全项仍未强切。批次 016 的 g9 组 26 条未通过整组序列对齐，全部跳过；另有 29 条合格候选递延。发布片段的 manifest 字节数/SHA-256、精确映射、离线资源和解码检查已通过，**无逐条人工听检**。批次 002 暂存目录下的 WAV、切片及 `safe-cut-report.json` 属于本机 `.tmp-voice/` 忽略目录；Git manifest 保存发布/跳过的审计元数据，暂存内容不等于已部署。部署提交 `54332358` 及 Pages run `46282095067` 是批次 016 前的上一项已核实成功部署。
+- 生产源文件以 `lexio-pwa-full/media/voice/`、`media/voice/word-audio-manifest.json`、`media/voice/sentence-audio-manifest.json` 和 HTML 精确映射为准。当前音频目录共 **29,802 个 MP3**。此前词头批次新增 609 个安全切片且 FFmpeg 解码 609/609 通过。例句批次 015 生成并解码 10/10 个临时 voice-00/en-US 源轨，发布 454 条；22 条内容筛查排除，另有 12 条因 6 个不安全边界暂缓。批次 016 另生成并解码 10/10 个源轨，从 390 条候选中发布 356 条，56 条内容排除、34 条因安全/歧义未发布；批次 015 中 7 条仅因旧切点不安全暂缓的例句，在批次 016 的新源窗口重新精确对齐并独立通过安全切点后恢复，剩余不安全项仍未强切。批次 016 的 g9 组 26 条未通过整组序列对齐，全部跳过；另有 29 条合格候选递延。发布片段的 manifest 字节数/SHA-256、精确映射、离线资源和解码检查已通过，**无逐条人工听检**。批次 002 暂存目录下的 WAV、切片及 `safe-cut-report.json` 属于本机 `.tmp-voice/` 忽略目录；Git manifest 保存发布/跳过的审计元数据，暂存内容不等于已部署。批次 016 前的部署 `543323589f6c50e8dffaea4abfbd3937d2654828`（run `46282095067`）已被当前批次 016 部署 `007481f20c4d19b9d8131c8f6e16291c9e8df240`（run `46285775694`，Pages deployment `8148180116`）取代。
 - 根目录 `LEXIO-PRONUNCIATION-BUNDLE-2026-11.zip` 是旧归档快照（约 56.9 MB、7,919 个 MP3），不包含当前生产目录的全部资产；不要据此判断当前录音覆盖率，也不要无必要地重打包/推送这个大 ZIP。
 - `.tmp-voice/` 是忽略/本机暂存目录；里面即使有原始 WAV、切片或报告，也不能默认已提交或已部署。先与 Git 中 manifest、HTML 映射及生产 MP3 逐项核验。批次 008 的 1,240 个安全词音频属于通用词队列 9,830 个映射的一部分，不要重复发布。
 - 根目录 `VOICE-00-WORD-REVIEW.mp3` 是已确认音色的试听样本，不是任何词条的生产录音；不要加入应用音频清单或提交。
