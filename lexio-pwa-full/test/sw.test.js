@@ -145,6 +145,17 @@ vm.runInNewContext(source, ctx);
     assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-026 offline asset is missing: ${url}`);
   }
 
+  const batch027 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-027-us-grade-examples');
+  assert.ok(batch027, 'batch 027 has a published offline manifest');
+  assert.equal(batch027.items.length, 32);
+  const batch027Paths = Array.from(vm.runInNewContext('usGradeSentenceBatch027Assets', ctx));
+  assert.equal(batch027Paths.length, 32, 'all 32 batch-027 MP3s are allowlisted for offline warming');
+  assert.deepEqual(batch027Paths.slice().sort(), batch027.items.map(item => `./media/voice/${item.clip}.mp3`).sort());
+  for (const url of batch027Paths) {
+    assert.ok(bulk.includes(url), `batch-027 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-027 offline asset is missing: ${url}`);
+  }
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');

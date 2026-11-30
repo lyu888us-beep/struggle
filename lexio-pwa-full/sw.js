@@ -1250,6 +1250,41 @@ const usGradeSentenceBatch026Assets=[
   "s-12c0729201ff219f"
 ].map(n=>'./media/voice/'+n+'.mp3');
 bulkAssets.push(...usGradeSentenceBatch026Assets);
+const usGradeSentenceBatch027Assets=[
+  "s-ba1514c5f4192909",
+  "s-88e88caa67173bcd",
+  "s-c3d38bb7b13534f8",
+  "s-8238bfb269caa967",
+  "s-3ee53dffc55ad1ac",
+  "s-543a83b715dbf300",
+  "s-8310c044314e0ddb",
+  "s-747b36a0d11efeb6",
+  "s-978488b66492e959",
+  "s-d1c65d5d9081e054",
+  "s-5753d9850fce8255",
+  "s-6f00f420bdb8e384",
+  "s-419c76dc38af039d",
+  "s-ec6399ec174c9eac",
+  "s-e1c0584faf04a1eb",
+  "s-920378fab3b56b1a",
+  "s-d8480972608cab75",
+  "s-2c16d4f3915f19dc",
+  "s-bf4a0a1ac4c1cf6a",
+  "s-bd593ecd69064ca2",
+  "s-02248c2b36866748",
+  "s-90465e0c62ed3f1e",
+  "s-690fd8943f265e2e",
+  "s-6c9539c4b049bb5e",
+  "s-cc3f8319cd06be76",
+  "s-e36b6229ff5c775d",
+  "s-d4050530dc41dd7b",
+  "s-7ed3b412bbbc9354",
+  "s-a5c92914b986501a",
+  "s-6114b499b7eb5802",
+  "s-2a5ba51bb3e3abf9",
+  "s-b184cebe5a5bf7bc"
+].map(n=>'./media/voice/'+n+'.mp3');
+bulkAssets.push(...usGradeSentenceBatch027Assets);
 const allowedBulkAssets=new Set(bulkAssets);
 const inFlightAssets=new Map();
 async function localAsset(path){
