@@ -68,6 +68,17 @@ vm.runInNewContext(source, ctx);
   assert.ok(shell.includes('./data/daily-conversation.json'));
   assert.ok(!shell.includes('./media/install-guide.mp4'), 'install guide video is lazy-loaded, not part of the shell');
   assert.ok(bulk.length > 25000, 'full offline pack remains available as an opt-in');
+  const sentenceManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'sentence-audio-manifest.json'), 'utf8'));
+  const batch020 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-020-us-grade-examples');
+  assert.ok(batch020, 'batch 020 has a published offline manifest');
+  assert.equal(batch020.items.length, 80);
+  const batch020Paths = Array.from(vm.runInNewContext('usGradeSentenceBatch020Assets', ctx));
+  assert.equal(batch020Paths.length, 80, 'all 80 batch-020 MP3s are allowlisted for offline warming');
+  assert.deepEqual(batch020Paths.slice().sort(), batch020.items.map(item => `./media/voice/${item.clip}.mp3`).sort());
+  for (const url of batch020Paths) {
+    assert.ok(bulk.includes(url), `batch-020 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-020 offline asset is missing: ${url}`);
+  }
 
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const wordPaths = [...new Set(Object.values(wordManifest.clips).map(id => `./media/voice/${id}.mp3`))];
