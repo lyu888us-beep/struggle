@@ -26005,6 +26005,3317 @@
       },
       "alignmentPronunciationWithheldWordIds": [],
       "sourceReviewNote": "80 exact currently-pending US-grade example rows were individually reviewed as neutral classroom, household, nature, science, arts, travel, and everyday-life content. All historical content-screen exclusions, held rows, and unsafe/ambiguous skipped rows were withheld. All 80 exact-token alignments and output decodes passed. One >160 RMS boundary was rejected and the adjacent sentences were independently synthesized; no boundary was forced. No item was individually human-listened."
+    },
+    {
+      "id": "sentence-batch-019-us-grade-examples",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 80,
+      "eligibleRows": 80,
+      "clipsPublished": 80,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 10,
+      "decodedSourceClips": 10,
+      "individuallyHumanListened": false,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "voice-00/en-US generated source tracks; two adjacent sentences were independently synthesized for an extra conservative separation after review of a near-threshold candidate boundary.",
+      "groupCutMethod": "Every boundary used for a published cut had a 20 ms RMS <=160. A boundary after row 9 of group 1 measured RMS 148.09 (<160) but was intentionally not used; both adjacent sentences were independently synthesized instead. All 80 release MP3s passed FFmpeg decoding and per-clip exact-token order alignment.",
+      "sourceAudioGroups": [
+        "us-grade-sentence-batch-005-track-00",
+        "us-grade-sentence-batch-005-track-01",
+        "us-grade-sentence-batch-005-track-02",
+        "us-grade-sentence-batch-005-track-03",
+        "us-grade-sentence-batch-005-track-04",
+        "us-grade-sentence-batch-005-track-05",
+        "us-grade-sentence-batch-005-track-06",
+        "us-grade-sentence-batch-005-track-07",
+        "us-grade-sentence-batch-005-group1-isolated-row-09",
+        "us-grade-sentence-batch-005-group1-isolated-row-10"
+      ],
+      "sourceTrackReports": [
+        {
+          "index": 0,
+          "group": 0,
+          "sourceFile": "b0.mp3",
+          "bytes": 189353,
+          "sha256": "9f26e030fd1d3d33519bf985378b26dc81793624360b4e82e35a272c901c42ba",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 63,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.208,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.169999999999975,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.373999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.24800000000007,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.650000000000064,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.196000000000069,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.367999999999856,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.6019999999999,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.97799999999986,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 1,
+          "group": 1,
+          "sourceFile": "b1.mp3",
+          "bytes": 195204,
+          "sha256": "da1a4df6fdacbad8c4e10a1a5c5d6d3666661e7945252fba4b726e2c1e29f611",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 61,
+          "exactTokenSequenceMatched": true,
+          "published": 8,
+          "safeCutsVerified": true,
+          "safeBoundaries": 8,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.082,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.2479999999999745,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.98799999999997,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.390000000000095,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.486000000000079,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.440000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.701999999999867,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.845999999999894,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 148.08965823108647,
+              "thresholdRms": 160,
+              "cutSeconds": 20.345999999999968,
+              "safe": true,
+              "usedForPublishedCut": false
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group-rows-0-7"
+          ]
+        },
+        {
+          "index": 2,
+          "group": 2,
+          "sourceFile": "b2.mp3",
+          "bytes": 202101,
+          "sha256": "fb8dd76f4b041a027fefa58a469e537d96c6f2a1e205f37a2e11e2abbc28616d",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 59,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 1.9360000000000002,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.507999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.597999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.026000000000083,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.296000000000083,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.366000000000072,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.30599999999989,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.019999999999886,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.25399999999988,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 3,
+          "group": 3,
+          "sourceFile": "b3.mp3",
+          "bytes": 204191,
+          "sha256": "eeb5e33546cb35ca35aaa0dbcad8321293208c6a8279441ed571e2ac35d09318",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 60,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 3.603999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.077999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.84400000000006,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.168000000000081,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.512000000000064,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.62199999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.373999999999878,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.847999999999864,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.935999999999883,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 4,
+          "group": 4,
+          "sourceFile": "b4.mp3",
+          "bytes": 218192,
+          "sha256": "fc5f652f95aebb88a95e067fbdf30aa8dd6e0ec5dd94e8b6337720f03e3939a3",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 62,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.671999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.767999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.610000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.598000000000077,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.014000000000088,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.984000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.45999999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.635999999999875,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 24.987999999999857,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 5,
+          "group": 5,
+          "sourceFile": "b5.mp3",
+          "bytes": 187890,
+          "sha256": "95f1d78c03a1db07d13281d3549231090a1b3792f35625cec64b83d4de469a36",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 55,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.3359999999999728,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.161999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.105999999999974,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.93600000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.246000000000082,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.47800000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.29600000000007,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.799999999999873,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 18.501604660136916,
+              "thresholdRms": 160,
+              "cutSeconds": 20.48399999999981,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 6,
+          "group": 6,
+          "sourceFile": "b6.mp3",
+          "bytes": 201474,
+          "sha256": "86aec8e34a919ffe045c58785c7a9cb625dfc2e796a725194fe399df0c9267e4",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 59,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.767999999999975,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.761999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.170000000000078,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.300000000000077,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.518000000000063,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.814000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.275999999999875,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.29599999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.881999999999863,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 7,
+          "group": 7,
+          "sourceFile": "b7.mp3",
+          "bytes": 205653,
+          "sha256": "a6685898e319d414052a2416a44dbea30670855fa6ade744e91de872eea81488",
+          "decoded": true,
+          "expectedRows": 10,
+          "exactSequenceRows": 10,
+          "alignedTokens": 68,
+          "exactTokenSequenceMatched": true,
+          "published": 10,
+          "safeCutsVerified": true,
+          "safeBoundaries": 9,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.5499999999999745,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.579999999999977,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.793999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.05800000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.58800000000006,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.488000000000063,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.259999999999867,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.11599999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 23.263999999999893,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ],
+          "sourceRole": "full-group-source",
+          "usedParts": [
+            "full-group"
+          ]
+        },
+        {
+          "index": 8,
+          "group": 1,
+          "sourceFile": "b1-isolated-09.mp3",
+          "bytes": 15273,
+          "sha256": "d72a09127e7f489de6ea592ed0b7ca6748ed4e3f407f022e1620038d5cb7104c",
+          "decoded": true,
+          "expectedRows": 1,
+          "exactSequenceRows": 1,
+          "alignedTokens": 5,
+          "exactTokenSequenceMatched": true,
+          "published": 1,
+          "safeCutsVerified": true,
+          "safeBoundaries": 0,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [],
+          "sourceRole": "independent-recovery-utterance",
+          "recoveredRowIndex": 8
+        },
+        {
+          "index": 9,
+          "group": 1,
+          "sourceFile": "b1-isolated-10.mp3",
+          "bytes": 29902,
+          "sha256": "aff55e15d1cd7970151a3d24ee8c09cfdf1332bc69225f37797f4aacaba73ba4",
+          "decoded": true,
+          "expectedRows": 1,
+          "exactSequenceRows": 1,
+          "alignedTokens": 9,
+          "exactTokenSequenceMatched": true,
+          "published": 1,
+          "safeCutsVerified": true,
+          "safeBoundaries": 0,
+          "unsafeBoundaries": 0,
+          "boundaryAudit": [],
+          "sourceRole": "independent-recovery-utterance",
+          "recoveredRowIndex": 9
+        }
+      ],
+      "groupReports": [
+        {
+          "group": 0,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            0
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.208,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.169999999999975,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.373999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.24800000000007,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.650000000000064,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.196000000000069,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.367999999999856,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.6019999999999,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.97799999999986,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 1,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            1,
+            8,
+            9
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.082,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.2479999999999745,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.98799999999997,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.390000000000095,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.486000000000079,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.440000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.701999999999867,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.845999999999894,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 148.08965823108647,
+              "thresholdRms": 160,
+              "cutSeconds": 20.345999999999968,
+              "safe": true,
+              "usedForPublishedCut": false
+            }
+          ]
+        },
+        {
+          "group": 2,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            2
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 1.9360000000000002,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.507999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.597999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.026000000000083,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.296000000000083,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.366000000000072,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.30599999999989,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.019999999999886,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.25399999999988,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 3,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            3
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 3.603999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.077999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.84400000000006,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.168000000000081,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.512000000000064,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 16.62199999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.373999999999878,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.847999999999864,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.935999999999883,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 4,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            4
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.671999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 6.767999999999972,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.610000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.598000000000077,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.014000000000088,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.984000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.45999999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.635999999999875,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 24.987999999999857,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 5,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            5
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.3359999999999728,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.161999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.105999999999974,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 8.93600000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.246000000000082,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.47800000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.29600000000007,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.799999999999873,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 18.501604660136916,
+              "thresholdRms": 160,
+              "cutSeconds": 20.48399999999981,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 6,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            6
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.767999999999975,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 5.761999999999973,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 9.170000000000078,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 11.300000000000077,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 13.518000000000063,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 15.814000000000085,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 18.275999999999875,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.29599999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 22.881999999999863,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        },
+        {
+          "group": 7,
+          "rows": 10,
+          "alignedRows": 10,
+          "published": 10,
+          "skipped": 0,
+          "unsafeBoundaries": 0,
+          "aligned": true,
+          "exactTokenSequenceMatched": true,
+          "safeCutsVerified": true,
+          "sourceTrackIndices": [
+            7
+          ],
+          "sourceTrackBoundaryAudit": [
+            {
+              "boundaryAfterRow": 1,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 2.5499999999999745,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 2,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 4.579999999999977,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 3,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 7.793999999999971,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 4,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 10.05800000000008,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 5,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 12.58800000000006,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 6,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 14.488000000000063,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 7,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 17.259999999999867,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 8,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 20.11599999999987,
+              "safe": true,
+              "usedForPublishedCut": true
+            },
+            {
+              "boundaryAfterRow": 9,
+              "minimum20msRms": 0.0,
+              "thresholdRms": 160,
+              "cutSeconds": 23.263999999999893,
+              "safe": true,
+              "usedForPublishedCut": true
+            }
+          ]
+        }
+      ],
+      "contentSafetyReview": {
+        "reviewMethod": "Individual line-by-line content review of all 80 exact pending sentences; selected neutral school, science, arts, nature, travel, food, family, and everyday-life examples. Explicitly avoided crime, weapons, alcohol, sexual content, injury, death/distress, coercion, and graphic body references.",
+        "candidateSentencesReviewed": 80,
+        "newCandidatesCleared": 80,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "individualTextDecisions": [
+          {
+            "textSha256": "5f822be6ddbe6f326fe3a9308fbe58be80fd3900d95dd5b8ebfd97cc7c68ffb2",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6ec0ea528ca290e37cea1baee2082419b8a6d1604944c7d77cd34f56ba6f0e3b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0389f68380fcf04efc09f0a6967a6c40b14eaf8b52980f94e13ea16350044b3e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "48a49f59eb59cf4e54ca388245a7bfdf44a88594e2ef8a83ceb2183a0ae19ad1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "080662c50c86e38ca82441a1fce7fb08094793a4a73f6b6c6c99833f1a25c706",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "cfe00580ac8f12d1dccdb0276f2e0093667336f0b04fac605b59e31355a4bd7c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6bcf851f11e165707dc4319dba8db0716ebc9987f53bca1d87d31813e3240e6e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "22a8c248671a8d512c8e9b987307422b3d2c46b12d668b6c73adf65354a710fd",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "4ab08bb6a718227a573ecb246dd9f403609e55f77757ff85665ef3308cf9a90f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ca9e3db4ff999e6ad774dc74874975e30bcca5859ccaf34f4105ab24099a1a18",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8eae0b81c2cf9b1ab54ec510225f478bc2e957c27314c30e5225e48c7bf1d160",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "10e59b35329db5bc24d97d5e2db6cade96baf1b35c7e2090a410cdd23ddcf59f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d128b7b759a53e94ff49a81eec6a2cee08004d754dc8161e8b62e04915506f4e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "047ee4f248e8567db236401d3389aa712f9278a5071cc94aa4da1dc40d19bc74",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0311ff1098b348e7126ca004516cee458ce253d0cca33078d257f84ea90758ca",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3e27c6f4c54e2f5d225ebffedebfe70051789601038526f95cd2be61a64e001f",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5cc6d2d4295bf83dab573dc93babaf03676492b63c2bfc690652a6accdaaebd3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7ae6ccfc99a3c8ae9e12f4f4368f6748812c70babd1463dbee53f2137beb3079",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5ae2d9f470af938d3b63dc57be9f520d690d943eac002a230c045050b32ff25c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "df3c9488ef14260fe76ae7ffdb7ff90b4482c0fa4ca5469de44e6eac149ed7f8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "6c81dfd6e60a36af18278eedfa789c8f8aca88ae55b09b6a9d761b838377dea5",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f35496f5df3fb3040cefa4a3288ad43d3d95e4994c2029ea1a94376ecfdfb87c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "88f6ff8f1fd611ec7ec70e7df1e3843c78da150a9113122f8581f958c43c55aa",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "493c507bce5ccfab153c640be84198e0da940eb0368f72bca50674d6d5f29a7c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f0612c33c672eb7208a58a068949bf17a8f0deee52a53e3088e2d19eb432b515",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "be15798282efe1f84c2d058217e0933e695a0d160282f32679cc861d2831bfb9",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "72761f6bd318f4f99a73252cd317b63cf81bd6485df17b81ef8f17781c33853c",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "41890be8c78e2afa75996ed93db26cb0039cb7ae614ba26262d25b424cfe8e09",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5a66026c049b3c3a9b1365badc5f0432c11bb834dae1557d7b7c6895bf6a5cae",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "102d3ebc6bff26ef0a1ab45e10af4d4afe9a49147db23448f7698822632b5eab",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "144914f0d685ff346d87a98c7da4880b96876108cdbffde1b54e1fff6d056651",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7555d96080f42758a3e28b2e7549f2b4bceffd54c7b2e44c7eb75b8a475db160",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "208afc4db3f32d08be227be71f6a2bdcdb75b5f9249bc1daa635b9792fd784c6",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f2433189365dde0f126819958e9b21ad862fadcd67684bebb3b36fe5ef9f0d05",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "42031065ba4951062c5e78be3debc849e92fba7526d1dd86f7c388be9d71c768",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5d011c2b5d9f9888e6ea56cb7515f297e36a8f21d89a244ac9b2a84e54c3a726",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "330159a96af83aa4f110a6343ec8941ed0608dfffc6cab370efe4344f4e75dc8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "0cee57144b2bd27c05d8dffcffce1b5464f9f0f24ce91f6d1c45de08504fb02d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "c1ef7739fda4e2f7aac47eb7134fe99f42508ba26a807ad557ccd20da489fc92",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "cc3bcfa8882f7f629e949db0290b91fd77d94c78181053a8dfac00e5cdf7f949",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "11d39ac05ddded16a0c04da3a3c424bc65556db381e6032187e4b29f386592c8",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "cca2fd6734aeabe3afe1aa328e2482c675f7cdbb8e988151ba2583f2aed65429",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f18a862f8dee62d8d196c29fa4a1108ef30dd0a24411d1b60f75d80a1967d10d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "43aac9d55733a0dc0296d4962498e3318abf512869b6e8e70b836b2eb41109f7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "dc2596079e6e43d17c4b39e12719d50b1c199720407401081d0f6155152c4168",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "392b7d5931995a983b3e270698086b62724230475f390be7a150df4d1ab2700b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "a4137a0abbeba87c9c984bb9ec5ac06081cd8bc41c12fb6dc97f406624777261",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7dac817f6e0fc1b820d4b53377586ccdb3a08d8dc98aa0262f9424bb2113e4dd",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3885e0e7272e6c4e0e9cb0bc498a3ec11a75fb455def2e8b9e652f58820a4271",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e16bbaf60464e021f3a12d0a1af6df8d50b7ba4ea9f31f53f19afbb4fa46a01d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "66112609b4935d52c52c17add6c25ce7fa830bb9e7912f295616c69d770ffa35",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "8240af089205c6c84dc2f161b381eafddf7dfaa7cbb93786589a07350f476a6e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "78a31203beb466dae45bb44db034f5faa1c03943dbfef02cc0a15afdaec5b811",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "85f401a7fa6082c16249c8f9aa8bd5a50e592e42be0da87b1ccb00153363bae1",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "2892da2a276141e5a1f9321c28d24def3fa00925a96a383d3fadefdf62596edc",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "097a4d7c63bbadfdcaa3da5dfa1d4d4bc1d5f692120dc61ed3e73d0f41833b35",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "7689f087d773c666766799f780375acc11a691a10dcc1592bdbfbc808a6e821a",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "980f3637e49b21f7b44c631ba8a2fe0723e12d2ec7f29509d07b5c874b7385ea",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "090d6d9805a53725fd3130c8aa3ce5f546e543df6eb0d83683a89389f853e584",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "3812a013df0925207c48cd73c95ee4dab4be578fcad0794ed4f9c8ed4bd2d292",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d215f91736832ddec908c8b1c65318706b32637e38a170d97dda71aa01577849",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "bc6f57bc40a6c55de0ed8e3b652ebfecc5b4e09e915bdea905ef2fcf6d97bac2",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "276b20a6dcfce82a7a472cdaf48ff9f39628b07a6e4412b733063a1aed2158ce",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ddcbbf4c024e36ba122eb353ba138b560809e632db5be1d3380c904df9a763e7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "ea5cb0934801f7dce4f4c6f45477012e2720dadd64bc9bde98ca63f0bee21582",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "f283f45bb24c0089f474be002538bedf276d781fb42fb6d440b057215ea5e576",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "490f1666c6d25937407c4ab4256639bc5c8ac65b4bcf63dfc94648e147b41f42",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e4fa2dd599a991d1ba44f60a66bc2c7fe6005c7d537ff1fbfa2a4b0990d361f7",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "16ed97e11d3b33a70a8a6578ff698a73c3e78b5fff889fd017d34801085e161d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d990fbecbf4a51783ffc539430faf5fb136763f6b1c2d54f52ae8c97de0db17d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "eefedcbdcd6956322f3d6be46073faf63fa4195b91ace150d27bd2a6c9259b4b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "9c87fd80ac012735857f2787e643d3f73587cd561eaf2bb737a5fdf637c2860b",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "099a9d0e9de703e3498bf73476d2ddf9b7ea7dbfecfcdb78dfe08e3208f158a0",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "e7c960d9bf3fcd3dc691493b7668cf80520ece1cbf6acfa5d91c1f34b9d1036e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "1d2d41c2bef7125d68d70457deceb245b4273d845f563a05596c158a56e3d698",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "064e66f5ce834a7ad018370f3e485985fb1c032ea56a9b9887ecce210e588503",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "d33ec154948c030008d5f651c6667c04bd6aa5a8b79b19679726a9a2febcfe2d",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "697d7cb52640e0bd2eb9fa0d4a0378635e68c9af4590a0e66293efe6846910d3",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "375773f6bbc1b1c8f63f895d1f28eaddfcf79a7d87dd162cfefa80b606c3c33e",
+            "decision": "cleared"
+          },
+          {
+            "textSha256": "5dd6094c9b9649d1ec55de600df97713d7babda8066404e949fdf99d13f41cb8",
+            "decision": "cleared"
+          }
+        ],
+        "protectedPriorExclusionsRetried": 0,
+        "protectedPriorSkipsRetried": 0,
+        "priorHeldRowsRetried": 0
+      },
+      "items": [
+        {
+          "text": "The house has a tall chimney outside.",
+          "source": "us-grade:school-us7-chimney",
+          "clip": "s-5f822be6ddbe6f32",
+          "sha256": "dff340d984c8a11262a06c3e4b0b428a43ea5a9eb628eded2a0cae96c6810bcb",
+          "bytes": 13772,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 0,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.208,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The movie gets a high rating",
+          "source": "us-grade:school-us7-rating",
+          "clip": "s-6ec0ea528ca290e3",
+          "sha256": "9e52a0b736aacaee27de8bd5cc5838483f774da9190353011a762bdc382f1d83",
+          "bytes": 12332,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 1,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 2.208,
+          "sourceEndSeconds": 4.169999999999975,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The map shows our country's territory.",
+          "source": "us-grade:school-us7-territory",
+          "clip": "s-0389f68380fcf04e",
+          "sha256": "3abf287c1d1d8335806edcfe66eef4aa23ea82f996dcb0ab6ba0a33b95baa8ab",
+          "bytes": 13772,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 2,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 4.169999999999975,
+          "sourceEndSeconds": 6.373999999999973,
+          "sourcePart": "group"
+        },
+        {
+          "text": "He is unwilling to compromise on his ideas.",
+          "source": "us-grade:school-us7-unwilling",
+          "clip": "s-48a49f59eb59cf4e",
+          "sha256": "bd72504bbe4077120c8c1f0363dd6291bea5c1b12d87362e12d4eacb354edf8c",
+          "bytes": 17804,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 3,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 6.373999999999973,
+          "sourceEndSeconds": 9.24800000000007,
+          "sourcePart": "group"
+        },
+        {
+          "text": "whichever team wins gets trophies.",
+          "source": "us-grade:school-us7-whichever",
+          "clip": "s-080662c50c86e38c",
+          "sha256": "54cb8395382d6254a8a1a8d80abfd326856b61c38d341f5c0e8555acc04423a7",
+          "bytes": 15068,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 4,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 9.24800000000007,
+          "sourceEndSeconds": 11.650000000000064,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The scientist seeks high accuracy.",
+          "source": "us-grade:school-us7-accuracy",
+          "clip": "s-cfe00580ac8f12d1",
+          "sha256": "d76b4782b938c4dd0d3dac917213f403db430bf4b3f04b7d83717c173dd7f013",
+          "bytes": 15932,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 5,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 11.650000000000064,
+          "sourceEndSeconds": 14.196000000000069,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The wedding was a joyful occasion.",
+          "source": "us-grade:school-us7-occasion",
+          "clip": "s-6bcf851f11e16570",
+          "sha256": "9c8b610bd62f553be1279de58b5fe191187c97d42a06ac1121c018852efcbf04",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 6,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 14.196000000000069,
+          "sourceEndSeconds": 16.367999999999856,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The movie has animated characters too.",
+          "source": "us-grade:school-us7-animated",
+          "clip": "s-22a8c248671a8d51",
+          "sha256": "0412b70adf040347fcf4399c85217bf0ad8bea7694fc126017c1eed2ab5ec749",
+          "bytes": 14060,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 7,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 16.367999999999856,
+          "sourceEndSeconds": 18.6019999999999,
+          "sourcePart": "group"
+        },
+        {
+          "text": "I have to straighten the messy room now.",
+          "source": "us-grade:school-us7-straighten",
+          "clip": "s-4ab08bb6a718227a",
+          "sha256": "eed42708a613009c070eeb92c4e8129d1a7959cfb60124d3c76d3d517da61ab6",
+          "bytes": 14780,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 8,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 18.6019999999999,
+          "sourceEndSeconds": 20.97799999999986,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The company aims to stimulate innovation.",
+          "source": "us-grade:school-us7-stimulate",
+          "clip": "s-ca9e3db4ff999e6a",
+          "sha256": "978156b10d98c01bbcfdbc4e56b3b4e2b10f8462a95a2e41165276b1b5eb01d2",
+          "bytes": 16220,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 0,
+          "sourceTrack": 0,
+          "sourceFile": "b0.mp3",
+          "index": 9,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 20.97799999999986,
+          "sourceEndSeconds": 23.5915,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The little dog is adorable.",
+          "source": "us-grade:school-us7-adorable",
+          "clip": "s-8eae0b81c2cf9b1a",
+          "sha256": "09c34f201028ec2fdc410271fc25b535eecc3e147ec2af332c61bde6f9353182",
+          "bytes": 13052,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 0,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.082,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The carpenter creates designs.",
+          "source": "us-grade:school-us7-carpenter",
+          "clip": "s-10e59b35329db5bc",
+          "sha256": "ca8aac17f341accfe1899d1a6394dae2afb44e704b219a05e25ce67a53598aa8",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 1,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 2.082,
+          "sourceEndSeconds": 4.2479999999999745,
+          "sourcePart": "group"
+        },
+        {
+          "text": "admitting my errors allows me to improve.",
+          "source": "us-grade:school-us7-admitting",
+          "clip": "s-d128b7b759a53e94",
+          "sha256": "7d50127c15ea78a5d6b13d36563ed7860e29366b8b84fbf3cef38018f33a5659",
+          "bytes": 17084,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 2,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 4.2479999999999745,
+          "sourceEndSeconds": 6.98799999999997,
+          "sourcePart": "group"
+        },
+        {
+          "text": "chocolates are often given as gifts on special occasions.",
+          "source": "us-grade:school-us7-chocolates",
+          "clip": "s-047ee4f248e8567d",
+          "sha256": "3b6a0e68d11c92a151c73b7c0be9c2cfb11e652e302c86fe144ce8a9c0f5c56b",
+          "bytes": 20972,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 3,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 6.98799999999997,
+          "sourceEndSeconds": 10.390000000000095,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The orchestra conductor speaks.",
+          "source": "us-grade:school-us7-conductor",
+          "clip": "s-0311ff1098b348e7",
+          "sha256": "93d174e43a0bfb86b077604b1ede87873b1c02fa14399777288a0c989ca28d6a",
+          "bytes": 13196,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 4,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 10.390000000000095,
+          "sourceEndSeconds": 12.486000000000079,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The bike gives me mobility.",
+          "source": "us-grade:school-us7-mobility",
+          "clip": "s-3e27c6f4c54e2f5d",
+          "sha256": "6b82d790c016e5446c123aa5358de23310c3ba97d5385db661eeef56c4ceba47",
+          "bytes": 12332,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 5,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 12.486000000000079,
+          "sourceEndSeconds": 14.440000000000085,
+          "sourcePart": "group"
+        },
+        {
+          "text": "spaghetti is a type of pasta.",
+          "source": "us-grade:school-us7-spaghetti",
+          "clip": "s-5cc6d2d4295bf83d",
+          "sha256": "1c988d7c274c9753dabec78281bc63ecfb1c10a1efec207d026d8df18a447c16",
+          "bytes": 14204,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 6,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 14.440000000000085,
+          "sourceEndSeconds": 16.701999999999867,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The story was fun throughout the book.",
+          "source": "us-grade:school-us7-throughout",
+          "clip": "s-7ae6ccfc99a3c8ae",
+          "sha256": "ebbef4810f4bebe69be144e72252b96de26bb6e583016f9919bfd7e387504bf6",
+          "bytes": 13484,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 1,
+          "sourceFile": "b1.mp3",
+          "index": 7,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 16.701999999999867,
+          "sourceEndSeconds": 18.845999999999894,
+          "sourcePart": "group"
+        },
+        {
+          "text": "I added sugar to lemonade.",
+          "source": "us-grade:school-us7-lemonade",
+          "clip": "s-5ae2d9f470af938d",
+          "sha256": "f68aebc7f23c7aab50fd7c7658fed03ce312558602a48660b8ed0cc50d733573",
+          "bytes": 11612,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 8,
+          "sourceFile": "b1-isolated-09.mp3",
+          "index": 8,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 1.834375,
+          "sourcePart": "independently synthesized"
+        },
+        {
+          "text": "The artist painted the landscape lovingly with vibrant colors.",
+          "source": "us-grade:school-us7-lovingly",
+          "clip": "s-df3c9488ef14260f",
+          "sha256": "4cd262900d52f2f5d966063767fac5d03723e21ff0d7c7fa2b0360663d0e2ff3",
+          "bytes": 22556,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 1,
+          "sourceTrack": 9,
+          "sourceFile": "b1-isolated-10.mp3",
+          "index": 9,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 3.66875,
+          "sourcePart": "independently synthesized"
+        },
+        {
+          "text": "The majority agreed on the plan.",
+          "source": "us-grade:school-us7-majority",
+          "clip": "s-6c81dfd6e60a36af",
+          "sha256": "222740605f888572297c501dcaf2c45b39ff28284637ab7fc1805154528bed80",
+          "bytes": 12188,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 0,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 1.9360000000000002,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The award was very meaningful to her.",
+          "source": "us-grade:school-us7-meaningful",
+          "clip": "s-f35496f5df3fb304",
+          "sha256": "5196838da5f3b8f2eeabf2dd5b59b7215d083e697d3dfb058c89a156e3b170c1",
+          "bytes": 16076,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 1,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 1.9360000000000002,
+          "sourceEndSeconds": 4.507999999999971,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The story has many characters.",
+          "source": "us-grade:school-us7-characters",
+          "clip": "s-88f6ff8f1fd611ec",
+          "sha256": "f8478d55a1023f5b4932949fc42f840689d05bcd74e5c813cafb5286350baee0",
+          "bytes": 13196,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 2,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 4.507999999999971,
+          "sourceEndSeconds": 6.597999999999972,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The famous guitarist sings songs.",
+          "source": "us-grade:school-us7-guitarist",
+          "clip": "s-493c507bce5ccfab",
+          "sha256": "24fa799c3a3b7f069467babb09d1f871fc85a188d2ce8a2b220abcbd5eb13f69",
+          "bytes": 15212,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 6.597999999999972,
+          "sourceEndSeconds": 9.026000000000083,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The bike has protective safety pads.",
+          "source": "us-grade:school-us7-protective",
+          "clip": "s-f0612c33c672eb72",
+          "sha256": "9371f76509a9bf5e70ec5992eebf807eab207e3dab2fd67b23efaf25c6717378",
+          "bytes": 14204,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 4,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 9.026000000000083,
+          "sourceEndSeconds": 11.296000000000083,
+          "sourcePart": "group"
+        },
+        {
+          "text": "Certain plants reproduce slowly.",
+          "source": "us-grade:school-us7-reproduce",
+          "clip": "s-be15798282efe1f8",
+          "sha256": "95666f3ec590a019aa90e4b43ef8826bfbf5f86ab80929ab106a36ced0eef68d",
+          "bytes": 13052,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 5,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 11.296000000000083,
+          "sourceEndSeconds": 13.366000000000072,
+          "sourcePart": "group"
+        },
+        {
+          "text": "secondary colors are made by mixing two primary colors.",
+          "source": "us-grade:school-us7-secondary",
+          "clip": "s-72761f6bd318f4f9",
+          "sha256": "7e8b3ef533cb8c9321c1db7566556b9dc6a9b1849e85f2bc36f692f909c52658",
+          "bytes": 24284,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 6,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 13.366000000000072,
+          "sourceEndSeconds": 17.30599999999989,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The statewide math competition was tough.",
+          "source": "us-grade:school-us7-statewide",
+          "clip": "s-41890be8c78e2afa",
+          "sha256": "f88f10d23602f21c8a6f80d34288ff4782437a54f1b83e2f210446b24f27c994",
+          "bytes": 16940,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 7,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 17.30599999999989,
+          "sourceEndSeconds": 20.019999999999886,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The teacher is answering questions now.",
+          "source": "us-grade:school-us7-answering",
+          "clip": "s-5a66026c049b3c3a",
+          "sha256": "3e25a04e93d1f3e73c46808e75943b1253c122644196842c6cd9f4e33738dd86",
+          "bytes": 14060,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 8,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 20.019999999999886,
+          "sourceEndSeconds": 22.25399999999988,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The musician's artistry impressed everyone.",
+          "source": "us-grade:school-us7-artistry",
+          "clip": "s-102d3ebc6bff26ef",
+          "sha256": "cf579673c6cb3bf7acf0bb797097544ba4070abd8a90af634da028f41d9846f5",
+          "bytes": 18236,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 2,
+          "sourceTrack": 2,
+          "sourceFile": "b2.mp3",
+          "index": 9,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 22.25399999999988,
+          "sourceEndSeconds": 25.2008125,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The interior designer chose elegant drapery for the bedroom",
+          "source": "us-grade:school-us7-drapery",
+          "clip": "s-144914f0d685ff34",
+          "sha256": "a062b2b589b1c51058342d3cee885f898a03b4b71e4d5adf97b8fd5771637919",
+          "bytes": 22268,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 0,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 3.603999999999972,
+          "sourcePart": "group"
+        },
+        {
+          "text": "seawater has many creatures inside.",
+          "source": "us-grade:school-us7-seawater",
+          "clip": "s-7555d96080f42758",
+          "sha256": "85ce23072b30ccbde44f24b89a58c0bc42b58b17aa70887ab8c28e27365baaf3",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 1,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 3.603999999999972,
+          "sourceEndSeconds": 6.077999999999973,
+          "sourcePart": "group"
+        },
+        {
+          "text": "aluminum cans are recyclable materials.",
+          "source": "us-grade:school-us7-aluminum",
+          "clip": "s-208afc4db3f32d08",
+          "sha256": "32525e6acdaafd61d0aa2ae137dd04d71b25616e8c4ce86de5462045b356df19",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 2,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 6.077999999999973,
+          "sourceEndSeconds": 8.84400000000006,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The teacher kept files organized.",
+          "source": "us-grade:school-us7-organized",
+          "clip": "s-f2433189365dde0f",
+          "sha256": "b80a6c6d337e6ad79dc11093f39a0acf83e9e19a36d01f4a329c3d38a3e233f2",
+          "bytes": 14492,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 8.84400000000006,
+          "sourceEndSeconds": 11.168000000000081,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The picture shows good proportion.",
+          "source": "us-grade:school-us7-proportion",
+          "clip": "s-42031065ba495106",
+          "sha256": "450f2e33605e6f5ab0f32faf8669366a904dbbd6a71f81dc9bf9289e6edc25cb",
+          "bytes": 14636,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 4,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 11.168000000000081,
+          "sourceEndSeconds": 13.512000000000064,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The natural wonder is a breathtaking spectacle",
+          "source": "us-grade:school-us7-spectacle",
+          "clip": "s-5d011c2b5d9f9888",
+          "sha256": "05d8c6c8ce1acf2dc7d75849dfbaf7534b938b7175fc040fc1bb3efe3de92e6e",
+          "bytes": 19244,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 5,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 13.512000000000064,
+          "sourceEndSeconds": 16.62199999999987,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The hiker approaches the peak.",
+          "source": "us-grade:school-us7-approaches",
+          "clip": "s-330159a96af83aa4",
+          "sha256": "489b79f9834fd0d1c4a7837afcef00e885618ca5fcb70e4dca167a263c04c958",
+          "bytes": 11036,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 6,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 16.62199999999987,
+          "sourceEndSeconds": 18.373999999999878,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The astronaut travels through outer space.",
+          "source": "us-grade:school-us7-astronaut",
+          "clip": "s-0cee57144b2bd27c",
+          "sha256": "18a057ccf653a5f08cbadc946190bae735a1dd037fc1106721084ff2ae0337c1",
+          "bytes": 15500,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 7,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 18.373999999999878,
+          "sourceEndSeconds": 20.847999999999864,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The writer needs to inscribe a date.",
+          "source": "us-grade:school-us7-inscribe",
+          "clip": "s-c1ef7739fda4e2f7",
+          "sha256": "15bc53d0ec94c34f16312b576c34c977fdca238429586c2ef8c5fceacd7d1af3",
+          "bytes": 13052,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 8,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 20.847999999999864,
+          "sourceEndSeconds": 22.935999999999883,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The school librarian assists the kids.",
+          "source": "us-grade:school-us7-librarian",
+          "clip": "s-cc3bcfa8882f7f62",
+          "sha256": "4c257cc5f08a0c99a6d26350b25873ce4484b3f1b7c0093c0c9d4c3f2a192e8c",
+          "bytes": 15788,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 3,
+          "sourceTrack": 3,
+          "sourceFile": "b3.mp3",
+          "index": 9,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 22.935999999999883,
+          "sourceEndSeconds": 25.4606875,
+          "sourcePart": "group"
+        },
+        {
+          "text": "He is passionate about playing video games.",
+          "source": "us-grade:school-us7-passionate",
+          "clip": "s-11d39ac05ddded16",
+          "sha256": "53f2779b93a7414543e0a1e27c0b1488a0e6a034f59f13e303f3d92c0deb113e",
+          "bytes": 16652,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 0,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.671999999999972,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The engineer designed a system to avoid redundant calculations.",
+          "source": "us-grade:school-us7-redundant",
+          "clip": "s-cca2fd6734aeabe3",
+          "sha256": "34708a50d3c049dbe9987b14dc18fd6f21865a18f5eebc1825df3d7b906eb478",
+          "bytes": 25148,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 1,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 2.671999999999972,
+          "sourceEndSeconds": 6.767999999999972,
+          "sourcePart": "group"
+        },
+        {
+          "text": "She gave him a nice sweatshirt.",
+          "source": "us-grade:school-us7-sweatshirt",
+          "clip": "s-f18a862f8dee62d8",
+          "sha256": "edfd77f93f7eb97b0984dd24731b4d37f366be9cbd4ec8f5b6dc40394916e9a1",
+          "bytes": 11612,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 2,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 6.767999999999972,
+          "sourceEndSeconds": 8.610000000000085,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The scientist studies sound vibration.",
+          "source": "us-grade:school-us7-vibration",
+          "clip": "s-43aac9d55733a0dc",
+          "sha256": "86409291a433dd1c97aeb0e79b63ab70f4cb50750514d922e383b875c3fee6ec",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 8.610000000000085,
+          "sourceEndSeconds": 11.598000000000077,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The students are discussing science.",
+          "source": "us-grade:school-us7-discussing",
+          "clip": "s-dc2596079e6e43d1",
+          "sha256": "ded0ac3dbfa92fb6d8994cdad53edc2237babee85c1153ead55240b09ed83585",
+          "bytes": 15068,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 4,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 11.598000000000077,
+          "sourceEndSeconds": 14.014000000000088,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The advice was practical.",
+          "source": "us-grade:school-us7-practical",
+          "clip": "s-392b7d5931995a98",
+          "sha256": "829f5be9099d4adaa61e0f1c1d451a34c1eb3a68fc81f909cb1fe7bdc730a725",
+          "bytes": 12476,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 5,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 14.014000000000088,
+          "sourceEndSeconds": 15.984000000000085,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The historical document is absolutely priceless to historians.",
+          "source": "us-grade:school-us7-priceless",
+          "clip": "s-a4137a0abbeba87c",
+          "sha256": "cfe642465e758cfb8db8978f6aee7d6e54609b3bdbcf4affebd45a5559a38d1f",
+          "bytes": 27452,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 6,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 15.984000000000085,
+          "sourceEndSeconds": 20.45999999999987,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The toy car is underneath the bed.",
+          "source": "us-grade:school-us7-underneath",
+          "clip": "s-7dac817f6e0fc1b8",
+          "sha256": "f2e995f43f76702e49c23165c7aa1957f419a6a6425f22943767293bba827b1b",
+          "bytes": 13628,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 7,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 20.45999999999987,
+          "sourceEndSeconds": 22.635999999999875,
+          "sourcePart": "group"
+        },
+        {
+          "text": "I willingly tried the new food.",
+          "source": "us-grade:school-us7-willingly",
+          "clip": "s-3885e0e7272e6c4e",
+          "sha256": "85722fb5d626d7e0a769329275d2d9cf4d00004e0f920a455724c84ada124729",
+          "bytes": 14636,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 8,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 22.635999999999875,
+          "sourceEndSeconds": 24.987999999999857,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The award ceremony was exciting.",
+          "source": "us-grade:school-us7-ceremony",
+          "clip": "s-e16bbaf60464e021",
+          "sha256": "de897ceb56a4c8db6f53b5b3e29f16740a38014e6f4448559fc517de6f13702c",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 4,
+          "sourceTrack": 4,
+          "sourceFile": "b4.mp3",
+          "index": 9,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 24.987999999999857,
+          "sourceEndSeconds": 27.2138125,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The store has sales nationwide.",
+          "source": "us-grade:school-us7-nationwide",
+          "clip": "s-66112609b4935d52",
+          "sha256": "92631e4bbcfedadd13368ef92609c51189fe16677c79b0177710c89f74a79f75",
+          "bytes": 14636,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 0,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.3359999999999728,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The miniature is detailed.",
+          "source": "us-grade:school-us8-miniature",
+          "clip": "s-8240af089205c6c8",
+          "sha256": "f62016bf5c9c01bb85481db414f69fc250b0848ca8c369efdad0a723ba8d5e2f",
+          "bytes": 11612,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 1,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 2.3359999999999728,
+          "sourceEndSeconds": 4.161999999999971,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The motorist should always follow traffic signs.",
+          "source": "us-grade:school-us8-motorist",
+          "clip": "s-78a31203beb466da",
+          "sha256": "e151ff3a7324c43aaa3a18bed42cde67cfbf16286693ebdd02a18ac5d0e44dd7",
+          "bytes": 18236,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 2,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 4.161999999999971,
+          "sourceEndSeconds": 7.105999999999974,
+          "sourcePart": "group"
+        },
+        {
+          "text": "I typically eat a sandwich.",
+          "source": "us-grade:school-us8-typically",
+          "clip": "s-85f401a7fa6082c1",
+          "sha256": "4b12e8783167dfcef2be94bb9ea160471d48057b306fd6740f0b6c7eb64134c7",
+          "bytes": 11612,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 7.105999999999974,
+          "sourceEndSeconds": 8.93600000000008,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The farmer enjoyed the abundance.",
+          "source": "us-grade:school-us8-abundance",
+          "clip": "s-2892da2a276141e5",
+          "sha256": "cfff428202e16c1ff0e6baf202c17c330240a41f5c253de2363b53c38e03e206",
+          "bytes": 14492,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 4,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 8.93600000000008,
+          "sourceEndSeconds": 11.246000000000082,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The islander enjoys sailing.",
+          "source": "us-grade:school-us8-islander",
+          "clip": "s-097a4d7c63bbadfd",
+          "sha256": "6892f1733cb99456fa59c11cf9c0b0596ceca488679c3ebb923008bdf9ee73d8",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 5,
+          "alignedTokens": 4,
+          "sourceStartSeconds": 11.246000000000082,
+          "sourceEndSeconds": 13.47800000000008,
+          "sourcePart": "group"
+        },
+        {
+          "text": "We need permission to play.",
+          "source": "us-grade:school-us8-permission",
+          "clip": "s-7689f087d773c666",
+          "sha256": "c2f70df627a303a272a5d026ac9d1384acfcb7db861f88af0b3e3cc22bc0dd0a",
+          "bytes": 11468,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 6,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 13.47800000000008,
+          "sourceEndSeconds": 15.29600000000007,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The colourful flowers are very pretty.",
+          "source": "us-grade:school-us8-colourful",
+          "clip": "s-980f3637e49b21f7",
+          "sha256": "849be4c3508f9797d406907bd207f08abb2427cbe7f39784585b067817951613",
+          "bytes": 15644,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 7,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 15.29600000000007,
+          "sourceEndSeconds": 17.799999999999873,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The teacher's encouraging words are supportive.",
+          "source": "us-grade:school-us8-supportive",
+          "clip": "s-090d6d9805a53725",
+          "sha256": "1c02ea7ffe710822c0e5c5bccf2a0ab6a858da3d6a237c64801dc33d1f499af4",
+          "bytes": 16652,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 8,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 17.799999999999873,
+          "sourceEndSeconds": 20.48399999999981,
+          "sourcePart": "group"
+        },
+        {
+          "text": "Let's raise awareness about recycling in our school.",
+          "source": "us-grade:school-us8-awareness",
+          "clip": "s-3812a013df092520",
+          "sha256": "3ce6d7c2a9bfd11c5120c8165337611781fc811e2681dfde90ed46abc8911e4d",
+          "bytes": 18236,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 5,
+          "sourceTrack": 5,
+          "sourceFile": "b5.mp3",
+          "index": 9,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 20.48399999999981,
+          "sourceEndSeconds": 23.4173125,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The principal puts emphasis on safety rules.",
+          "source": "us-grade:school-us8-emphasis",
+          "clip": "s-d215f91736832dde",
+          "sha256": "17349d0353b99da56bb09bbf7480a84db999588dadbbf51f130c9695a6f6d344",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 0,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.767999999999975,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The fireplace is a great place to gather with friends.",
+          "source": "us-grade:school-us8-fireplace",
+          "clip": "s-bc6f57bc40a6c55d",
+          "sha256": "cd3924dcf6438b2c7a75a545706e72e4e329590c1d8dcd0d957782e12c33bcf1",
+          "bytes": 18524,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 1,
+          "alignedTokens": 10,
+          "sourceStartSeconds": 2.767999999999975,
+          "sourceEndSeconds": 5.761999999999973,
+          "sourcePart": "group"
+        },
+        {
+          "text": "My family enjoys outdoor recreation like hiking.",
+          "source": "us-grade:school-us8-recreation",
+          "clip": "s-276b20a6dcfce82a",
+          "sha256": "5c6c251914bc08e9a523926d895abd9d454be748cf157ad80466fa68aa526601",
+          "bytes": 20972,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 2,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 5.761999999999973,
+          "sourceEndSeconds": 9.170000000000078,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The waterfall is really beautiful.",
+          "source": "us-grade:school-us8-waterfall",
+          "clip": "s-ddcbbf4c024e36ba",
+          "sha256": "4ce3903d53fae5af716bf5d7fd06e4bd4453e2f0a004be17c79ba2b61a06e80c",
+          "bytes": 13340,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 9.170000000000078,
+          "sourceEndSeconds": 11.300000000000077,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The kids enjoy collecting seashells.",
+          "source": "us-grade:school-us8-collecting",
+          "clip": "s-ea5cb0934801f7dc",
+          "sha256": "c67ddaaba26e0502f7c78a64602b8895a26551dde588a4a866217038f18a49ab",
+          "bytes": 13916,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 4,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 11.300000000000077,
+          "sourceEndSeconds": 13.518000000000063,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The teacher is very dedicated.",
+          "source": "us-grade:school-us8-dedicated",
+          "clip": "s-f283f45bb24c0089",
+          "sha256": "2766b4ebb8611948364a2ba22a02a7e9464318c22b1a55326783d7a1e57c5361",
+          "bytes": 14348,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 5,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 13.518000000000063,
+          "sourceEndSeconds": 15.814000000000085,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The grandchild loves playing outside.",
+          "source": "us-grade:school-us8-grandchild",
+          "clip": "s-490f1666c6d25937",
+          "sha256": "edb85a9698c895def50f730fcd4c5cc306caf78d04ca182b88658ee3958692e8",
+          "bytes": 15356,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 6,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 15.814000000000085,
+          "sourceEndSeconds": 18.275999999999875,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The choir rehearsal starts soon.",
+          "source": "us-grade:school-us8-rehearsal",
+          "clip": "s-e4fa2dd599a991d1",
+          "sha256": "6a0bc946358ab41bcba345cea94831e260cfd50fb19123b013aead013fed3c78",
+          "bytes": 12764,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 7,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 18.275999999999875,
+          "sourceEndSeconds": 20.29599999999987,
+          "sourcePart": "group"
+        },
+        {
+          "text": "bilingual people speak two languages.",
+          "source": "us-grade:school-us8-bilingual",
+          "clip": "s-16ed97e11d3b33a7",
+          "sha256": "01715d5a2a1e8ec66467b8e08716e6c21ac8f95715035f06fa5efb587c4f615e",
+          "bytes": 16076,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 8,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 20.29599999999987,
+          "sourceEndSeconds": 22.881999999999863,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The instructor explains the lesson.",
+          "source": "us-grade:school-us8-instructor",
+          "clip": "s-d990fbecbf4a5178",
+          "sha256": "f0dd880cdb2e39e293db25da04e274cb50941d45b9c5922f7406784383424310",
+          "bytes": 14060,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 6,
+          "sourceTrack": 6,
+          "sourceFile": "b6.mp3",
+          "index": 9,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 22.881999999999863,
+          "sourceEndSeconds": 25.124,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The famous speaker was a strong optimist.",
+          "source": "us-grade:school-us8-optimist",
+          "clip": "s-eefedcbdcd695632",
+          "sha256": "872d387d137f6b0bfa11fc1ef19b0566c0e83c600e92e654642214dd32ed9d61",
+          "bytes": 15932,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 0,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 0.0,
+          "sourceEndSeconds": 2.5499999999999745,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The teacher checks attendance daily.",
+          "source": "us-grade:school-us8-attendance",
+          "clip": "s-9c87fd80ac012735",
+          "sha256": "2566780bb0a5fbd6a5bb4ad651eb7f58ffc4ba2b0086f3d449bf747746e023d8",
+          "bytes": 12764,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 1,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 2.5499999999999745,
+          "sourceEndSeconds": 4.579999999999977,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The shopping cart has many fresh healthy groceries.",
+          "source": "us-grade:school-us8-groceries",
+          "clip": "s-099a9d0e9de703e3",
+          "sha256": "13672f426b3e95eccd8a2c82db7fe609e34daa17b4479ef215e3237f378e61ef",
+          "bytes": 19820,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 2,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 4.579999999999977,
+          "sourceEndSeconds": 7.793999999999971,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The evolution process is slow.",
+          "source": "us-grade:school-us8-evolution",
+          "clip": "s-e7c960d9bf3fcd3d",
+          "sha256": "f4fd7c0d1c48861ee2a204e983fb3f3a6dadd45f10b5b369f3e1c50387d06c53",
+          "bytes": 14204,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 3,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 7.793999999999971,
+          "sourceEndSeconds": 10.05800000000008,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The museum was an educational diversion.",
+          "source": "us-grade:school-us8-diversion",
+          "clip": "s-1d2d41c2bef7125d",
+          "sha256": "c18356e9ef813af0f47db774d618974316d164d3d8029b130290bdc7262d74f8",
+          "bytes": 15788,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 4,
+          "alignedTokens": 6,
+          "sourceStartSeconds": 10.05800000000008,
+          "sourceEndSeconds": 12.58800000000006,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The spectator watched the game.",
+          "source": "us-grade:school-us8-spectator",
+          "clip": "s-064e66f5ce834a7a",
+          "sha256": "afdff295888bc8794859723c2c1d9d13ca19055821c664c21986b024de50028f",
+          "bytes": 12044,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 5,
+          "alignedTokens": 5,
+          "sourceStartSeconds": 12.58800000000006,
+          "sourceEndSeconds": 14.488000000000063,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The schoolgirl is participating in a science fair.",
+          "source": "us-grade:school-us8-schoolgirl",
+          "clip": "s-d33ec154948c0300",
+          "sha256": "c7cc0bfd44dff6d983c6bbc7a6efe5d84c03af9675c55bcf294afc9232b0fd6f",
+          "bytes": 17228,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 6,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 14.488000000000063,
+          "sourceEndSeconds": 17.259999999999867,
+          "sourcePart": "group"
+        },
+        {
+          "text": "The counselor at our school is really helpful.",
+          "source": "us-grade:school-us8-counselor",
+          "clip": "s-697d7cb52640e0bd",
+          "sha256": "03b04c1d4de655c0a7b81d7b1a40b9cf396ac97a913c6182e98c44b00f0ccd8b",
+          "bytes": 17660,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 7,
+          "alignedTokens": 8,
+          "sourceStartSeconds": 17.259999999999867,
+          "sourceEndSeconds": 20.11599999999987,
+          "sourcePart": "group"
+        },
+        {
+          "text": "A good partnership is important for a successful team.",
+          "source": "us-grade:school-us8-partnership",
+          "clip": "s-375773f6bbc1b1c8",
+          "sha256": "16a76dcd589a828564b49ca2fc36eea52762085291b84a8241c9260aa0d7611f",
+          "bytes": 19532,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 8,
+          "alignedTokens": 9,
+          "sourceStartSeconds": 20.11599999999987,
+          "sourceEndSeconds": 23.263999999999893,
+          "sourcePart": "group"
+        },
+        {
+          "text": "He is studying to become an architect.",
+          "source": "us-grade:school-us8-architect",
+          "clip": "s-5dd6094c9b9649d1",
+          "sha256": "f8c51dd42ee466430e4fc5d62b159e3cd8afe8fca6d8a9511ff29f36eb4ce782",
+          "bytes": 14780,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "group": 7,
+          "sourceTrack": 7,
+          "sourceFile": "b7.mp3",
+          "index": 9,
+          "alignedTokens": 7,
+          "sourceStartSeconds": 23.263999999999893,
+          "sourceEndSeconds": 25.6348125,
+          "sourcePart": "group"
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "alignmentPronunciationWithheldWordIds": [],
+      "sourceReviewNote": "80 exact currently-pending US-grade example rows were individually reviewed as neutral school, household, nature, science, arts, travel, food, and everyday-life content. Historical content-screen exclusions (78), prior skipped rows, and held rows were withheld; none were retried. All 80 source-aligned sentences and final clips passed exact word-order checks and FFmpeg decode. One candidate group boundary measured RMS 148.09 under the 160 threshold, but it was not used; its adjacent sentences were independently synthesized for additional separation. No item was individually human-listened."
     }
   ]
 }
