@@ -1133,6 +1133,56 @@ const usGradeSentenceBatch025Assets=[
   "s-d118f3c72b001d56"
 ].map(n=>'./media/voice/'+n+'.mp3');
 bulkAssets.push(...usGradeSentenceBatch025Assets);
+const usGradeWordBatch003Assets=[
+  "w-3d7db37d08f9140f",
+  "w-ad8fdaf22c809ba3",
+  "w-e622da235a569773",
+  "w-2870b96cfef35429",
+  "w-8b6df8c11847ada8",
+  "w-92ca7d1adfaa67e9",
+  "w-f9d35d43770d3909",
+  "w-71fc65e90fbc7e30",
+  "w-5d28a90f4498a814",
+  "w-7f5a9ba14cb89dc2",
+  "w-6b963cc1c2d7d3a4",
+  "w-e1b6072c029f8969",
+  "w-8a2f8bcb5572a89a",
+  "w-7dfb4cf67742cb06",
+  "w-3598ce6f965b2481",
+  "w-0b02488a99bd12c9",
+  "w-c52c4fb88926f84b",
+  "w-fba2eac3ee47ff78",
+  "w-619fd9c3e9b18b53",
+  "w-b18ccb030f761c03",
+  "w-1b86a7b376b02f28",
+  "w-4ca9f624ce928400",
+  "w-180a26f2655f92f6",
+  "w-44ae8f26b0979a8a",
+  "w-78842af90e24eebf",
+  "w-1d506fa462bf4111",
+  "w-0c56a4742a5d5e53",
+  "w-43509664fd7744e0",
+  "w-94fe812e9549a33e",
+  "w-4efcdc489a4ad6cb",
+  "w-b35eda62b0ac11e1",
+  "w-45709d5c43bb81dc",
+  "w-a495e837faa6ef83",
+  "w-2d0f90334dabfd98",
+  "w-5d0025d14fc2c92c",
+  "w-75ee477d47795384",
+  "w-cde1c9386d2ad701",
+  "w-3f7eebf0db78251c",
+  "w-591a1c804dc45922",
+  "w-849df67a8494b9c2",
+  "w-a368a01432f0a529",
+  "w-1a0f9f8fb6834ba5",
+  "w-18cee5777a29d968",
+  "w-c4963eb8f4652adb",
+  "w-247aa154c53079d9",
+  "w-dc42a9dd6e5d8f97",
+  "w-fa25837c14938ced"
+].map(n=>'./media/voice/'+n+'.mp3');
+bulkAssets.push(...usGradeWordBatch003Assets);
 const allowedBulkAssets=new Set(bulkAssets);
 const inFlightAssets=new Map();
 async function localAsset(path){

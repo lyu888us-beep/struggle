@@ -135,6 +135,16 @@ vm.runInNewContext(source, ctx);
   }
 
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
+  const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
+  assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');
+  assert.equal(usGradeWordBatch003.items.length, 47);
+  const usGradeWordBatch003Paths = Array.from(vm.runInNewContext('usGradeWordBatch003Assets', ctx));
+  assert.equal(usGradeWordBatch003Paths.length, 47, 'all 47 new headword MP3s are allowlisted for offline warming');
+  assert.deepEqual(usGradeWordBatch003Paths.slice().sort(), usGradeWordBatch003.items.map(item => `./media/voice/${item.clip}.mp3`).sort());
+  for (const url of usGradeWordBatch003Paths) {
+    assert.ok(bulk.includes(url), `batch-003 headword clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-003 headword offline asset is missing: ${url}`);
+  }
   const wordPaths = [...new Set(Object.values(wordManifest.clips).map(id => `./media/voice/${id}.mp3`))];
   const firstPath = wordPaths[0];
   const secondPath = wordPaths[1];

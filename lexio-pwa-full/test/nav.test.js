@@ -751,6 +751,11 @@ function animClean() {
   const usGradeWords = usGradeBooks.flatMap((book) => book.words || []);
   const expectedUSCounts = [175,175,250,250,250,300,300,300,300];
   const gradeWordRecordings = JSON.parse(html.match(/const selectedWordRecordings = (\{[\s\S]*?\});/)[1]);
+  const gradeRuntimeWordRecordings={...gradeWordRecordings};
+  const simulatedMissingGradeWord=usGradeWords.find(word=>Object.hasOwn(gradeRuntimeWordRecordings,String(word.word).trim().toLowerCase()));
+  check('missing-audio regression fixture starts with a real mapped US-grade word',Boolean(simulatedMissingGradeWord));
+  delete gradeRuntimeWordRecordings[String(simulatedMissingGradeWord.word).trim().toLowerCase()];
+  const gradeRuntimeHtml=html.replace(/const selectedWordRecordings = (\{[\s\S]*?\});/,`const selectedWordRecordings = ${JSON.stringify(gradeRuntimeWordRecordings)};`);
   const gradeSentenceRecordings = JSON.parse(html.match(/const selectedRecordings = (\{[\s\S]*?\});/)[1]);
   const gradeMeaningMigrations = bundled.metadata.wordFieldMigrations || {};
   const gradeMeaningMigrationErrors = usGradeWords.filter(word=>{
@@ -766,7 +771,7 @@ function animClean() {
   gradeVC.on('jsdomError', () => {});
   gradeVC.on('error', () => {});
   gradeVC.on('warn', () => {});
-  const gradeDom = new JSDOM(html, {
+  const gradeDom = new JSDOM(gradeRuntimeHtml, {
     url:'http://localhost/',
     runScripts:'dangerously',
     pretendToBeVisual:true,
@@ -818,7 +823,7 @@ function animClean() {
       `tiles=${rendered} crumb=${crumb} summary=${summary} loadMore=${!!grid.querySelector('.word-load-more')}`);
     check(`美国${grade}年级每张词库卡正面都显示音标`,missingTileIPA===0,`missing=${missingTileIPA}`);
   }
-  const mappedGradeWordIndex=usGradeWords.findIndex(word=>gradeWordRecordings[String(word.word).trim().toLowerCase()]);
+  const mappedGradeWordIndex=usGradeWords.findIndex(word=>gradeRuntimeWordRecordings[String(word.word).trim().toLowerCase()]);
   const mappedGradeWord=usGradeWords[mappedGradeWordIndex];
   gradeDom.window.__lexioStudy.goTo(mappedGradeWordIndex);
   const gradeWordButton=gradeDoc.getElementById('studySpeak');
@@ -836,7 +841,7 @@ function animClean() {
   await sleep(20);
   check('voice-00 单词录音播放失败也不会回退到设备语音',gradeDom.window.__gradeSpeechCalls===gradeSpeechBeforeWord);
 
-  const missingGradeWordIndex=usGradeWords.findIndex(word=>!gradeWordRecordings[String(word.word).trim().toLowerCase()]);
+  const missingGradeWordIndex=usGradeWords.findIndex(word=>!gradeRuntimeWordRecordings[String(word.word).trim().toLowerCase()]);
   gradeDom.window.__lexioStudy.goTo(missingGradeWordIndex);
   const missingWordButton=gradeDoc.getElementById('studySpeak');
   const missingWordInitiallyDisabled=missingWordButton.disabled;
