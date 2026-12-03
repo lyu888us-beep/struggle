@@ -1445,7 +1445,7 @@ function animClean() {
       `before=${chineseBefore} after=${chineseAfter}`);
     const version = (pageHtml.match(/BUNDLED_CONTENT_VERSION\s*=\s*'([^']+)'/) || [])[1];
     check('内容版本号已递增，老客户端会触发这次迁移',
-      version === 'school-grades-2026-11-v13', String(version));
+      version === 'school-grades-2026-11-v14', String(version));
 
     const explicitMigrations = bundled.metadata.exampleTextMigrations || {};
     const migrationEntries = Object.entries(explicitMigrations);
@@ -1538,14 +1538,16 @@ function animClean() {
       'school-us6-cocktail': ['The mixologist created a unique cocktail recipe.', 'The chef served a fruit cocktail for dessert.'],
       'school-us8-guerrilla': ['guerrilla warfare was used in the Vietnam War.', 'Guerrilla warfare shaped the course of the Vietnam War.'],
       'school-us8-aggression': ['The psychologist studied child aggression patterns.', 'The psychologist studied patterns of aggression among children.'],
+      'school-us6-downfall': ["The city's downfall was caused by war.", "The company's downfall began after years of poor decisions."],
+      'school-us7-suspicious': ['The stranger looks very suspicious.', 'The suspicious package was reported to airport security.'],
     };
     const reviewedGradeCorrectionsMatch = Object.entries(reviewedGradeExamples).every(([id, [from, to]]) => {
       const word = bundledById.get(id), migration = explicitMigrations[id];
       return word?.example === to && word?.exampleSource === 'Lexio · 例句复核' &&
         migration?.from === from && migration?.to === to;
     });
-    check('48 条美国年级例句经人工文字复核，修正自然度/语法/语义并保留精确旧文迁移',
-      Object.keys(reviewedGradeExamples).length === 48 && reviewedGradeCorrectionsMatch);
+    check('50 条美国年级例句经人工文字复核，修正自然度/语法/语义并保留精确旧文迁移',
+      Object.keys(reviewedGradeExamples).length === 50 && reviewedGradeCorrectionsMatch);
 
     const gradeBundleRow=bundledById.get(usGradeWords[0].id);
     const oldEnglishMeaningInstall=[normalize({...gradeBundleRow,meaning:gradeBundleRow.meaningEn})];
@@ -1603,8 +1605,8 @@ function animClean() {
       migratedRewrite[index]?.id === id && migratedRewrite[index]?.example === migration.to &&
       migratedRewrite[index]?.exampleTranslation === (bundledById.get(id)?.exampleTranslation || '')
     );
-    check('863 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
-      migrationEntries.length === 863 && migrationEntries.length === 815 + Object.keys(reviewedGradeExamples).length && everyRewriteMigrated && !!migrationPersisted,
+    check('865 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
+      migrationEntries.length === 865 && migrationEntries.length === 815 + Object.keys(reviewedGradeExamples).length && everyRewriteMigrated && !!migrationPersisted,
       `entries=${migrationEntries.length} migrated=${migratedRewrite.filter((record,index)=>record?.id===migrationEntries[index]?.[0] && record?.example===migrationEntries[index]?.[1].to && record?.exampleTranslation===(bundledById.get(migrationEntries[index]?.[0])?.exampleTranslation||'')).length}`);
 
     const explicitWordFieldMigrations = bundled.metadata.wordFieldMigrations || {};
