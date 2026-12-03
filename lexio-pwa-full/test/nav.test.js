@@ -1445,11 +1445,50 @@ function animClean() {
       `before=${chineseBefore} after=${chineseAfter}`);
     const version = (pageHtml.match(/BUNDLED_CONTENT_VERSION\s*=\s*'([^']+)'/) || [])[1];
     check('内容版本号已递增，老客户端会触发这次迁移',
-      version === 'school-grades-2026-11-v10', String(version));
+      version === 'school-grades-2026-11-v12', String(version));
 
     const explicitMigrations = bundled.metadata.exampleTextMigrations || {};
     const migrationEntries = Object.entries(explicitMigrations);
     const bundledById = new Map(bundledRecords.map(record => [record.id, record]));
+    const correctedGradeExamples = {
+      'school-us6-outback': ['The family went camping outback.', 'The family went camping in the Australian outback.'],
+      'school-us6-testify': ['The expert was called to testify about.', 'The expert was called to testify in court.'],
+      'school-us6-crawling': ['The baby learns crawling.', 'The baby is crawling across the floor.'],
+      'school-us6-discharge': ['The hospital staff ensures patients discharge properly.', 'The hospital staff must discharge patients safely.'],
+      'school-us6-truthful': ['The teacher wanted truthful', 'The teacher wanted a truthful answer.'],
+      'school-us6-trample': ['We must be careful not to trample', "Please stay on the path so we don't trample the flowers."],
+      'school-us7-variety': ['The store has a variety', 'The store sells a wide variety of fruit.'],
+      'school-us7-impression': ['The artist made beautiful impression.', 'The artist made a strong impression on the audience.'],
+      'school-us7-memorize': ['The actor needs to memorize script', 'The actor needs to memorize the script.'],
+      'school-us7-estimated': ['The cost is estimated', 'The engineer estimated the cost of the repair.'],
+      'school-us6-gangster': ['The gangster is trying to change', 'The former gangster wants to change his life.'],
+      'school-us7-certainty': ['The test showed certainty about.', 'She answered the question with certainty.'],
+      'school-us9-authorise': ['You must get her to authorise.', 'The principal must authorise the field trip before it can take place.'],
+      'school-us7-underwear': ['underwear is an essential part of my outfit.', 'She packed a clean pair of underwear for the weekend trip.'],
+      'school-us7-laborer': ['The migrant laborer faces many challenges', 'The laborer repaired the old fence before sunset.'],
+      'school-us8-omelette': ['The chef makes big omelette.', 'The chef made a cheese omelette for breakfast.'],
+      'school-us8-interfere': ['The noise will interfere outside.', 'Loud music can interfere with my concentration.'],
+      'school-us8-stockpile': ['Government builds emergency stockpile.', 'The town keeps a stockpile of water for emergencies.'],
+      'school-us9-courgette': ['The farmer grows big courgette.', 'She sliced a courgette and added it to the soup.'],
+      'school-us9-housework': ['My mom teaches me housework', 'I help my family with the housework on weekends.'],
+      'school-us9-sightseeing': ['My family loves sightseeing places', 'We spent the afternoon sightseeing in the city.'],
+      'school-us9-outwardly': ['The students interact outwardly with their teachers freely', 'Outwardly, she seemed calm, but she felt nervous.'],
+      'school-us9-memorise': ['The actor needs to memorise script', 'The actor needs to memorise the script before opening night.'],
+      'school-us9-caribbean': ['The caribbean is a big ocean.', 'The Caribbean islands are known for their warm climate.'],
+      'school-us9-pleasantly': ['The waitress serves us pleasantly and fast', 'The waitress greeted us pleasantly and served our meal quickly.'],
+      'school-us9-presidency': ['The presidency role is big.', 'She studied the powers and duties of the presidency.'],
+      'school-us9-jealously': ['He feels jealously when I get to go to camp.', 'He watched jealously as his friend received the award.'],
+      'school-us9-devastate': ['The hurricane will devastate people.', "The team's defeat would devastate its fans."],
+      'school-us9-drinkable': ['The company makes drinkable filters', 'After testing, the water sample was found to be drinkable.'],
+      'school-us9-unnatural': ['He feels very sad and acts unnatural outside now', "The actor's movements looked unnatural on stage."],
+    };
+    const gradeCorrectionsMatch = Object.entries(correctedGradeExamples).every(([id, [from, to]]) =>
+      bundledById.get(id)?.example === to &&
+      explicitMigrations[id]?.from === from && explicitMigrations[id]?.to === to
+    );
+    check('30 条美国年级例句语法/完整性修正确保旧安装按词条 ID 精确迁移',
+      Object.keys(correctedGradeExamples).length === 30 && gradeCorrectionsMatch);
+
     const gradeBundleRow=bundledById.get(usGradeWords[0].id);
     const oldEnglishMeaningInstall=[normalize({...gradeBundleRow,meaning:gradeBundleRow.meaningEn})];
     let meaningMigrationPersisted=null;
@@ -1506,8 +1545,8 @@ function animClean() {
       migratedRewrite[index]?.id === id && migratedRewrite[index]?.example === migration.to &&
       migratedRewrite[index]?.exampleTranslation === (bundledById.get(id)?.exampleTranslation || '')
     );
-    check('785 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
-      migrationEntries.length === 785 && everyRewriteMigrated && !!migrationPersisted,
+    check('815 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
+      migrationEntries.length === 815 && everyRewriteMigrated && !!migrationPersisted,
       `entries=${migrationEntries.length} migrated=${migratedRewrite.filter((record,index)=>record?.id===migrationEntries[index]?.[0] && record?.example===migrationEntries[index]?.[1].to && record?.exampleTranslation===(bundledById.get(migrationEntries[index]?.[0])?.exampleTranslation||'')).length}`);
 
     const explicitWordFieldMigrations = bundled.metadata.wordFieldMigrations || {};
