@@ -1304,6 +1304,21 @@ const usGradeSentenceBatch028Assets=[
   "s-f4ad4133164b09c4"
 ].map(n=>'./media/voice/'+n+'.mp3');
 bulkAssets.push(...usGradeSentenceBatch028Assets);
+const usGradeSentenceBatch029Assets=[
+  "s-aa9eddfc692c752a",
+  "s-4c2f3281999c7120",
+  "s-9e38a2b2aa94b961",
+  "s-e7d569ceeaa0be8d",
+  "s-cff2ead5063e61d4",
+  "s-b7723ba46c784801",
+  "s-38847f83305e17e9",
+  "s-e357d2cf7b525160",
+  "s-599e1f8f2b79824e",
+  "s-0764cc07e6bbc233",
+  "s-c9019284d8ddd071",
+  "s-5cb73208b0975589"
+].map(n=>'./media/voice/'+n+'.mp3');
+bulkAssets.push(...usGradeSentenceBatch029Assets);
 const allowedBulkAssets=new Set(bulkAssets);
 const inFlightAssets=new Map();
 async function localAsset(path){
