@@ -1445,7 +1445,7 @@ function animClean() {
       `before=${chineseBefore} after=${chineseAfter}`);
     const version = (pageHtml.match(/BUNDLED_CONTENT_VERSION\s*=\s*'([^']+)'/) || [])[1];
     check('内容版本号已递增，老客户端会触发这次迁移',
-      version === 'school-grades-2026-11-v12', String(version));
+      version === 'school-grades-2026-11-v13', String(version));
 
     const explicitMigrations = bundled.metadata.exampleTextMigrations || {};
     const migrationEntries = Object.entries(explicitMigrations);
@@ -1488,6 +1488,64 @@ function animClean() {
     );
     check('30 条美国年级例句语法/完整性修正确保旧安装按词条 ID 精确迁移',
       Object.keys(correctedGradeExamples).length === 30 && gradeCorrectionsMatch);
+
+    const reviewedGradeExamples = {
+      'school-us6-wrongly': ['The new employee was trained wrongly somehow.', 'The employee was wrongly blamed for the mistake.'],
+      'school-us6-starving': ['The homeless man is starving.', 'The lost dog was starving when a family found it.'],
+      'school-us6-contempt': ['The courtroom erupted in a moment of contempt for the verdict.', 'The audience showed contempt for the unfair verdict.'],
+      'school-us6-dropout': ['The school counselor talks to the dropout student daily.', 'The dropout returned to school to earn a diploma.'],
+      'school-us6-cripple': ['The economic downturn can cripple small businesses.', "A prolonged power outage could cripple the factory's production."],
+      'school-us6-flirting': ['The teacher discussed flirting.', 'The novel describes two characters flirting at a school dance.'],
+      'school-us6-dreadful': ['dreadful things can be caused by bad decisions.', 'The team had a dreadful start to the season.'],
+      'school-us6-suppress': ['The new policy will suppress freedom.', 'The editor tried to suppress the story.'],
+      'school-us6-slaughter': ['The government regulates animal slaughter.', 'Animal slaughter is regulated by law.'],
+      'school-us6-brewery': ['The local brewery offers free samples.', 'The old brewery is now a local history museum.'],
+      'school-us6-strangle': ['The venomous snake is going to strangle its prey.', 'Thick vines can strangle the young trees around them.'],
+      'school-us6-probable': ['The detective searched for probable clues carefully', 'Rain is probable this afternoon.'],
+      'school-us6-visibly': ['The effects of the storm are visibly damaging', 'The storm visibly damaged the roof.'],
+      'school-us7-cowardly': ['The boy in my class often acts cowardly around others.', 'His cowardly actions hurt his teammates.'],
+      'school-us7-ungodly': ['The novel described an ungodly character.', 'We waited an ungodly long time for the bus.'],
+      'school-us7-cigarette': ['The man smokes a cigarette outside.', 'A street cleaner picked up a cigarette butt from the sidewalk.'],
+      'school-us7-elaborate': ['elaborate means bigger.', 'The artist added elaborate patterns to the vase.'],
+      'school-us7-conclusion': ["The math problem's answer is 12, not conclusion.", 'In conclusion, the evidence supports the proposal.'],
+      'school-us7-holocaust': ['The holocaust was a tragic historical event.', 'The Holocaust was a tragic historical event.'],
+      'school-us7-signpost': ['signpost has signs.', 'A wooden signpost marked the trail through the forest.'],
+      'school-us7-corruption': ["The government official took money illegally, that's corruption", 'The official was arrested for corruption.'],
+      'school-us7-primitive': ['The primitive tribe lived simply.', 'The archaeologist compared primitive stone tools with later designs.'],
+      'school-us7-checkpoint': ['The border has a strict checkpoint', 'Drivers stopped at the border checkpoint.'],
+      'school-us7-dynamite': ['dynamite is used safely.', 'The museum displayed a replica of a dynamite box from the old mine.'],
+      'school-us7-shortness': ['The movie had shortness.', 'The shortness of the book made it easy to finish.'],
+      'school-us7-toothpaste': ['toothpaste is good for mornings.', 'The dentist recommended a toothpaste with fluoride.'],
+      'school-us7-protection': ['We discuss protection.', 'A helmet provides protection for your head.'],
+      'school-us7-bulimia': ['bulimia is a mental health problem.', 'Bulimia is a serious eating disorder that deserves compassionate care.'],
+      'school-us7-ageless': ['The ageless beauty shines', 'The ageless story continues to inspire readers.'],
+      'school-us7-inspection': ['We have inspection daily now.', 'The school schedules a fire inspection every year.'],
+      'school-us7-ideology': ["The politician's ideology helped people.", "The author's ideology shaped the themes of her books."],
+      'school-us8-settlement': ['The Native Americans taught the settlers about the settlement.', 'The settlement grew around a small harbor.'],
+      'school-us8-bartender': ['The bartender creates drinks.', 'The bartender served drinks to the guests.'],
+      'school-us8-raspberry': ['My favorite is raspberry', 'My favorite ice cream flavor is raspberry.'],
+      'school-us8-overboard': ['The crew tried to save him when he went overboard suddenly.', 'A life ring was thrown to the sailor who fell overboard.'],
+      'school-us8-thereafter': ['The students work thereafter.', 'The train departed at noon, and shortly thereafter, the platform was empty.'],
+      'school-us8-furthermore': ['The book is fun. furthermore, it teaches.', 'The course is affordable; furthermore, it includes all materials.'],
+      'school-us9-hypocrite': ['The politician was called a hypocrite by the media.', 'The character is a hypocrite because he demands honesty but often lies.'],
+      'school-us9-similarly': ['My brother runs similarly fast.', 'The twins dress similarly, so their friends often confuse them.'],
+      'school-us9-execution': ['The judge ordered an execution.', 'The careful execution of the plan helped the team succeed.'],
+      'school-us9-battlefield': ['The general walked on the battlefield', 'The general walked across the battlefield.'],
+      'school-us9-diarrhoea': ['diarrhoea is often caused by bacteria.', 'Diarrhoea is often caused by bacteria.'],
+      'school-us9-unfriendly': ['The unfriendly store owner yelled loudly.', 'The unfriendly receptionist ignored our greeting.'],
+      'school-us9-alcoholic': ['The community supported the alcoholic family member.', 'The term alcoholic can sound stigmatizing, so many people prefer person-first language.'],
+      'school-us9-sympathize': ['The charity helps us sympathize with poor people.', 'She could sympathize with a neighbor who had lost a job.'],
+      'school-us6-cocktail': ['The mixologist created a unique cocktail recipe.', 'The chef served a fruit cocktail for dessert.'],
+      'school-us8-guerrilla': ['guerrilla warfare was used in the Vietnam War.', 'Guerrilla warfare shaped the course of the Vietnam War.'],
+      'school-us8-aggression': ['The psychologist studied child aggression patterns.', 'The psychologist studied patterns of aggression among children.'],
+    };
+    const reviewedGradeCorrectionsMatch = Object.entries(reviewedGradeExamples).every(([id, [from, to]]) => {
+      const word = bundledById.get(id), migration = explicitMigrations[id];
+      return word?.example === to && word?.exampleSource === 'Lexio · 例句复核' &&
+        migration?.from === from && migration?.to === to;
+    });
+    check('48 条美国年级例句经人工文字复核，修正自然度/语法/语义并保留精确旧文迁移',
+      Object.keys(reviewedGradeExamples).length === 48 && reviewedGradeCorrectionsMatch);
 
     const gradeBundleRow=bundledById.get(usGradeWords[0].id);
     const oldEnglishMeaningInstall=[normalize({...gradeBundleRow,meaning:gradeBundleRow.meaningEn})];
@@ -1545,8 +1603,8 @@ function animClean() {
       migratedRewrite[index]?.id === id && migratedRewrite[index]?.example === migration.to &&
       migratedRewrite[index]?.exampleTranslation === (bundledById.get(id)?.exampleTranslation || '')
     );
-    check('815 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
-      migrationEntries.length === 815 && everyRewriteMigrated && !!migrationPersisted,
+    check('863 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
+      migrationEntries.length === 863 && migrationEntries.length === 815 + Object.keys(reviewedGradeExamples).length && everyRewriteMigrated && !!migrationPersisted,
       `entries=${migrationEntries.length} migrated=${migratedRewrite.filter((record,index)=>record?.id===migrationEntries[index]?.[0] && record?.example===migrationEntries[index]?.[1].to && record?.exampleTranslation===(bundledById.get(migrationEntries[index]?.[0])?.exampleTranslation||'')).length}`);
 
     const explicitWordFieldMigrations = bundled.metadata.wordFieldMigrations || {};
