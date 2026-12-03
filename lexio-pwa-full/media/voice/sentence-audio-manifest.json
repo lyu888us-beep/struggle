@@ -58693,6 +58693,462 @@
       },
       "voice_id": "voice-00",
       "language": "en-US"
+    },
+    {
+      "id": "sentence-batch-032-held-row-retries",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 4,
+      "eligibleRows": 4,
+      "clipsPublished": 2,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 10,
+      "decodedSourceClips": 10,
+      "individuallyHumanListened": false,
+      "humanListeningReviewCompleted": false,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "voice-00/en-US fresh standalone retries for previously held exact sentences; no device TTS or group cuts.",
+      "groupCutMethod": "No group cuts were made. Each full candidate sentence was generated independently; the new exact take is published only after independent free recognition matches.",
+      "sourceAudioGroups": [],
+      "sourceTrackReports": [
+        {
+          "index": 0,
+          "wordId": "school-us7-arrogant",
+          "sourceFile": "arrogant-take1.mp3",
+          "bytes": 15273,
+          "sha256": "ec64922b8a56914c2922042ee50e643854dad3197a80be6b72b29d67e6220bd1",
+          "decoded": true,
+          "durationSeconds": 1.834,
+          "peakSample": 16457,
+          "rms": 3204.58,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "the billionaire is arrogant",
+          "freePocketSphinxExactMatch": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "independently-recognized",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 1,
+          "wordId": "school-us7-arrogant",
+          "sourceFile": "arrogant-take2.mp3",
+          "bytes": 15482,
+          "sha256": "d7daca091609bd722bfc72357bacb7137fac03fa6b811e77fbc856700f81f432",
+          "decoded": true,
+          "durationSeconds": 1.869,
+          "peakSample": 23798,
+          "rms": 3146.22,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "the billionaire is arrogant",
+          "freePocketSphinxExactMatch": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 1,
+          "decision": "independently-recognized",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 2,
+          "wordId": "school-us7-pneumonia",
+          "sourceFile": "pneumonia-take1.mp3",
+          "bytes": 18617,
+          "sha256": "7537e08f2be0a3f8ae51ebfabe9282106025f2ce41ca809bf01a7611dc2139bd",
+          "decoded": true,
+          "durationSeconds": 2.252,
+          "peakSample": 19984,
+          "rms": 3246,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "nemo yet can make it hard to breathe",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 3,
+          "wordId": "school-us7-pneumonia",
+          "sourceFile": "pneumonia-take2.mp3",
+          "bytes": 19244,
+          "sha256": "544c4434f6e3eed34a9221a91b6f5146bccf7b92d6071fb70b23ebeaa40ac457",
+          "decoded": true,
+          "durationSeconds": 2.345,
+          "peakSample": 19195,
+          "rms": 3456.34,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "pneumonia to make it hard to breathe",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 4,
+          "wordId": "school-us8-untreated",
+          "sourceFile": "untreated-take1.mp3",
+          "bytes": 17154,
+          "sha256": "5352feffbeda871227774c112622d77562ed3eb629cd29bc47077bfbeb1f22d9",
+          "decoded": true,
+          "durationSeconds": 2.09,
+          "peakSample": 23905,
+          "rms": 3215.1,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "untreated wounds can get infected",
+          "freePocketSphinxExactMatch": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 1,
+          "decision": "independently-recognized",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 5,
+          "wordId": "school-us8-untreated",
+          "sourceFile": "untreated-take2.mp3",
+          "bytes": 19662,
+          "sha256": "fe8486f6adb4b1c7b967fdf1b2151dbbc27a40141d78b0641e910f054f845e7f",
+          "decoded": true,
+          "durationSeconds": 2.38,
+          "peakSample": 951,
+          "rms": 95.48,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "untreated ones can get infected",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 6,
+          "wordId": "school-us9-penalise",
+          "sourceFile": "penalise-take1.mp3",
+          "bytes": 29484,
+          "sha256": "9c428131f2d7bc15a6cd7a3b1938ac0d7f0a6ee84bfd5049eabba96a493df897",
+          "decoded": true,
+          "durationSeconds": 3.622,
+          "peakSample": 24815,
+          "rms": 3286.77,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "the government will penalize company severely for pollution",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 7,
+          "wordId": "school-us9-penalise",
+          "sourceFile": "penalise-take2.mp3",
+          "bytes": 30947,
+          "sha256": "2619f86fe3b359e339fe0a538827718b11e8bd3e11a3193eaccf3fafcc3f02cd",
+          "decoded": true,
+          "durationSeconds": 3.796,
+          "peakSample": 26024,
+          "rms": 3203.96,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "the government will penalize companies in the early for pollution",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 8,
+          "wordId": "school-us7-pneumonia",
+          "sourceFile": "pneumonia-take3.mp3",
+          "bytes": 20498,
+          "sha256": "a9f417cc378f67ef362f4c719aad3affedc180a4162a89ccb09a4f52198d6ac6",
+          "decoded": true,
+          "durationSeconds": 2.508,
+          "peakSample": 18266,
+          "rms": 3389.88,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "im not yet to make it hard to breathe",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        },
+        {
+          "index": 9,
+          "wordId": "school-us9-penalise",
+          "sourceFile": "penalise-take3.mp3",
+          "bytes": 32200,
+          "sha256": "b7d4fed5a3dfaa443e54080c1bd29a1d11abc3f873149627bfdc32bee433acaf",
+          "decoded": true,
+          "durationSeconds": 3.959,
+          "peakSample": 26470,
+          "rms": 3314.27,
+          "exactTokenSequenceMatched": true,
+          "alignmentMethod": "PocketSphinx JSGF exact-token constrained alignment",
+          "unconstrainedPocketSphinxHypothesis": "the governmental penalize companies said the early for pollution",
+          "freePocketSphinxExactMatch": false,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "published": 0,
+          "decision": "held-or-alternate",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch"
+        }
+      ],
+      "groupReports": [],
+      "contentSafetyReview": {
+        "candidateSentencesReviewed": 4,
+        "newCandidatesCleared": 4,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "individualTextDecisions": [
+          {
+            "wordId": "school-us7-arrogant",
+            "text": "The billionaire is arrogant.",
+            "textSha256": "0aa6140658c3d930d5224de85f47ab0b30405b506e04970c93e513e3427d29e9",
+            "decision": "cleared",
+            "reason": "Everyday personality vocabulary in a short, non-targeted sentence."
+          },
+          {
+            "wordId": "school-us7-pneumonia",
+            "text": "pneumonia can make it hard to breathe.",
+            "textSha256": "c212c19445c0f50686f1fe7fc669c5339fc837d66ac7b58d63aedd08b12f260a",
+            "decision": "cleared",
+            "reason": "Factual, non-graphic health-education sentence with no medical instructions."
+          },
+          {
+            "wordId": "school-us8-untreated",
+            "text": "untreated wounds can get infected.",
+            "textSha256": "6dec3e6521507284b4428957c7c4fe04ded02b415ef3fc7b1e515a2716d3a418",
+            "decision": "cleared",
+            "reason": "Factual, non-graphic health-education sentence."
+          },
+          {
+            "wordId": "school-us9-penalise",
+            "text": "The government will penalise companies severely for pollution.",
+            "textSha256": "886e9a798cdc42cf5ebf49321af659e2c21d3064cba21d76867c8a2baf18bdab",
+            "decision": "cleared",
+            "reason": "Neutral civic/legal vocabulary without actionable wrongdoing."
+          }
+        ],
+        "protectedPriorExclusionsRetried": 0,
+        "protectedPriorSkipsRetried": 0,
+        "priorHeldRowsRetried": 4,
+        "priorDeferredRowsRetried": 0
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Current scripts/us-grade-voice-audit.mjs --pending JSONL, checked immediately before retry integration.",
+        "livePendingExamplesBeforeHistoricalFiltering": 206,
+        "eligibleAfterHistoricalFiltering": 100,
+        "selectedForRecording": 4,
+        "selectedSentencesIndividuallyReviewed": 4,
+        "selectedWordIds": [
+          "school-us7-arrogant",
+          "school-us7-pneumonia",
+          "school-us8-untreated",
+          "school-us9-penalise"
+        ],
+        "selectedTextSha256": [
+          "0aa6140658c3d930d5224de85f47ab0b30405b506e04970c93e513e3427d29e9",
+          "c212c19445c0f50686f1fe7fc669c5339fc837d66ac7b58d63aedd08b12f260a",
+          "6dec3e6521507284b4428957c7c4fe04ded02b415ef3fc7b1e515a2716d3a418",
+          "886e9a798cdc42cf5ebf49321af659e2c21d3064cba21d76867c8a2baf18bdab"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingUsGradeExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "historicalProtectionCounts": {
+          "excludedHashes": 78,
+          "skippedHashes": 72,
+          "heldHashes": 33,
+          "heldWordIds": 33,
+          "deferredHashes": 33,
+          "deferredWordIds": 33,
+          "previouslyRecordedUSGradeIds": 1656
+        },
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 0,
+          "held": 4,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 4,
+        "priorHoldRowsRetried": [
+          {
+            "wordId": "school-us7-arrogant",
+            "textSha256": "0aa6140658c3d930d5224de85f47ab0b30405b506e04970c93e513e3427d29e9",
+            "priorBatchIds": [
+              "sentence-batch-030-us-grade-examples"
+            ]
+          },
+          {
+            "wordId": "school-us7-pneumonia",
+            "textSha256": "c212c19445c0f50686f1fe7fc669c5339fc837d66ac7b58d63aedd08b12f260a",
+            "priorBatchIds": [
+              "sentence-batch-030-us-grade-examples"
+            ]
+          },
+          {
+            "wordId": "school-us8-untreated",
+            "textSha256": "6dec3e6521507284b4428957c7c4fe04ded02b415ef3fc7b1e515a2716d3a418",
+            "priorBatchIds": [
+              "sentence-batch-030-us-grade-examples"
+            ]
+          },
+          {
+            "wordId": "school-us9-penalise",
+            "textSha256": "886e9a798cdc42cf5ebf49321af659e2c21d3064cba21d76867c8a2baf18bdab",
+            "priorBatchIds": [
+              "sentence-batch-031-us-grade-omission-followup"
+            ]
+          }
+        ],
+        "retryAuthorization": "The user explicitly requested continued voice generation, omission checks, fixes and deployment; these four exact rows remain currently pending and are retried as standalone takes without changing the text or prior history.",
+        "selectionByGrade": {
+          "us-grade-7": 2,
+          "us-grade-8": 1,
+          "us-grade-9": 1
+        },
+        "selectionNote": "The user explicitly requested continuing audio generation and fixing gaps. Four previously held but still live-pending exact rows were retried with standalone recordings; prior hold records remain intact. Two clear free-recognition matches (arrogant, untreated) were published. Pneumonia and penalise remain held after three fresh attempts each because unconstrained transcripts still disagreed."
+      },
+      "sentenceTextSha256": [
+        "0aa6140658c3d930d5224de85f47ab0b30405b506e04970c93e513e3427d29e9",
+        "c212c19445c0f50686f1fe7fc669c5339fc837d66ac7b58d63aedd08b12f260a",
+        "6dec3e6521507284b4428957c7c4fe04ded02b415ef3fc7b1e515a2716d3a418",
+        "886e9a798cdc42cf5ebf49321af659e2c21d3064cba21d76867c8a2baf18bdab"
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us7-arrogant",
+          "text": "The billionaire is arrogant.",
+          "clip": "s-0aa6140658c3d930",
+          "file": "s-0aa6140658c3d930.mp3",
+          "bytes": 15482,
+          "sha256": "d7daca091609bd722bfc72357bacb7137fac03fa6b811e77fbc856700f81f432",
+          "alignedTokens": 4,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "the billionaire is arrogant",
+          "group": null,
+          "sourceTrack": 1,
+          "sourceFile": "arrogant-take2.mp3",
+          "sourcePart": "standalone-generated-utterance",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 1.869,
+          "durationSeconds": 1.869,
+          "peakSample": 23798,
+          "unconstrainedRecognition": "the billionaire is arrogant"
+        },
+        {
+          "source": "us-grade:school-us8-untreated",
+          "text": "untreated wounds can get infected.",
+          "clip": "s-6dec3e6521507284",
+          "file": "s-6dec3e6521507284.mp3",
+          "bytes": 17154,
+          "sha256": "5352feffbeda871227774c112622d77562ed3eb629cd29bc47077bfbeb1f22d9",
+          "alignedTokens": 5,
+          "alignment": "PocketSphinx exact token sequence",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "untreated wounds can get infected",
+          "group": null,
+          "sourceTrack": 4,
+          "sourceFile": "untreated-take1.mp3",
+          "sourcePart": "standalone-generated-utterance",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 2.09,
+          "durationSeconds": 2.09,
+          "peakSample": 23905,
+          "unconstrainedRecognition": "untreated wounds can get infected"
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 2,
+        "items": [
+          {
+            "wordId": "school-us7-pneumonia",
+            "text": "pneumonia can make it hard to breathe.",
+            "textSha256": "c212c19445c0f50686f1fe7fc669c5339fc837d66ac7b58d63aedd08b12f260a",
+            "reason": "Three new standalone takes passed constrained alignment, but all three unconstrained transcripts disagreed with the exact source, including the key word can; held for independent review.",
+            "unconstrainedPocketSphinxHypothesis": "im not yet to make it hard to breathe",
+            "auditedGeneratedTakes": 3,
+            "unconstrainedHypotheses": [
+              "nemo yet can make it hard to breathe",
+              "pneumonia to make it hard to breathe",
+              "im not yet to make it hard to breathe"
+            ],
+            "decision": "held-no-publication"
+          },
+          {
+            "wordId": "school-us9-penalise",
+            "text": "The government will penalise companies severely for pollution.",
+            "textSha256": "886e9a798cdc42cf5ebf49321af659e2c21d3064cba21d76867c8a2baf18bdab",
+            "reason": "Three new standalone takes passed constrained alignment, but all three unconstrained transcripts disagreed on lexical tokens after allowing the ASR spelling normalization penalize→penalise; held for independent review.",
+            "unconstrainedPocketSphinxHypothesis": "the governmental penalize companies said the early for pollution",
+            "auditedGeneratedTakes": 3,
+            "unconstrainedHypotheses": [
+              "the government will penalize company severely for pollution",
+              "the government will penalize companies in the early for pollution",
+              "the governmental penalize companies said the early for pollution"
+            ],
+            "decision": "held-no-publication"
+          }
+        ]
+      },
+      "alignmentPronunciationWithheldWordIds": [],
+      "sourceReviewNote": "Ten new standalone takes passed FFmpeg decode and constrained exact-token alignment. Two final MP3s also passed exact unconstrained PocketSphinx recognition and unique SHA-256; pneumonia and penalise were held after three fresh free-recognition disagreements each. No cuts were made. No individual clip was human-listened.",
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 2,
+        "pocketsphinxExactWordOrderAligned": 2,
+        "uniqueFileSha256": 2,
+        "unconstrainedPocketSphinxTranscriptsMatched": 2,
+        "individuallyHeardByHuman": false,
+        "sourceTracksFfmpegDecoded": 10,
+        "exactSourceTrackWordOrderMatched": 10,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 10,
+        "recognizerDisagreementCandidatesHeld": 2,
+        "totalPublishedBytes": 32636
+      },
+      "voice_id": "voice-00",
+      "language": "en-US"
     }
   ]
 }
