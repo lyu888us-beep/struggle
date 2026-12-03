@@ -1,6 +1,6 @@
 # 词卡背面朗读 · 续录交接
 
-> 音色续接：沿用用户已选的 `voice-00 / en-US`，未重新试听或换音色。美国 1–9 年级 2,300 个词头现已全部有精确录音；1,942 条例句中 1,671 条已精确映射，78 条内容排除，193 条仍可录待办。批次 033 修订 10 条并发布 6 条独立识别通过的录音，另 4 条识别分歧暂缓。批次 034 修订 20 条例句，内容版本为 v12，精确迁移总数 815；本批 10 个独立尝试全部通过解码和受限对齐，5 条再通过独立自由识别及音量检查后发布，5 条识别不符暂缓。3 条低电平但识别一致的录音只做固定 +4 dB 增益并复验；所有新音频均未逐条人工听检。另 10 条修订例句尚未尝试录音。当前全站完整句队列为 19,298 条可录、19,097 条已录、201 条待录。批次 034 的旧选项快照已过期，后续必须重跑实时队列；不得用设备 TTS、其他音色或强切音轨替代。
+> 音色续接：沿用用户已选的 `voice-00 / en-US`，未重新试听或换音色。美国 1–9 年级 2,300 个词头均有精确录音；1,942 条例句中 1,675 条已映射，78 条内容排除，189 条仍待录。内容版本为 `school-grades-2026-11-v12`，精确迁移总数 815。批次 033 修订 10 条，6 条发布、4 条识别分歧暂缓；批次 034 修订 20 条，首轮 10 条尝试中 5 条发布、5 条暂缓；余下 10 条在批次 035 独立录音。批次 035 的 10 条 WAV 全部通过 FFmpeg 解码、受限对齐和音量检查；4 条最终 128 kbps MP3 也通过独立自由识别及音量复核后发布，6 条未映射、未发布、未加入离线资源。`authorise`／`memorise` 的自由识别以等音拼写 `authorize`／`memorize` 归一；另 5 条识别分歧，以及 `pleasantly` 最终 MP3 识别不符，均暂缓。新增音频未逐条人工听检。全站完整句队列 19,298 条中 19,101 条已录、197 条待录；词典短语 471/471，缺失映射音频 0。继续前重跑实时审计和队列；不得用设备 TTS、其他音色或强切音轨替代。
 
 ## 当前断点
 
@@ -94,13 +94,13 @@
 
 分母以当前 `voice-queue.mjs` 动态去重结果为准，不按历史表格的起止词跳过待办。用户要求：逐批处理、测试、上传 GitHub、确认 Pages 部署，并在对话里报告；换窗口时先更新交接文档。不把后台离线下载描述成后台继续配音。词卡美音保持既有单一声源策略；iPhone/iPad Safari 的真实设备播放状态仍需用户复测，模拟测试不证明真实音频网络播放。非 iOS 的 `en-US` 声音在会话内锁定；英音入口保持原样。
 
-美国年级语音当前队列：2,300/2,300 个词头有精确录音；1,942 条例句中 1,671 条已映射，78 条内容排除，193 条待录。全站完整句队列为 19,298 条可录，19,097 条已录、201 条待录；词典短语 471/471；缺失映射音频文件为 0。批次 034 的 5 条暂缓项为 `school-us7-underwear`、`school-us7-laborer`、`school-us8-omelette`、`school-us8-stockpile`、`school-us9-courgette`；另有 10 条已修订但未尝试录音，见 `.tmp-voice/us-grade-sentence-batch-017/staging/batch034-content-corrections.json`。批次 033 的 6 个和批次 034 的 5 个新发布 MP3 已与映射及离线清单一并提交。批次 034 的音频映射、离线资源和回归断言已集成；`npm test`、相关 `node --check` 与 `git diff --check` 均通过。提交 `33e74a7cd574129ecb498684aa7a373b420ec323` 已推送到活动分支 `arena/749eb136-struggle`；Pages workflow `47110607825` 成功，站点已部署到 https://lyu888us-beep.github.io/struggle/ 。下次配音须重跑 `node scripts/us-grade-voice-audit.mjs --pending`，不能复用旧队列快照。批次 033/034 的逐条文本、SHA-256、识别结果和暂缓记录见 `media/voice/sentence-audio-manifest.json`。
+美国年级语音当前队列：2,300/2,300 个词头有精确录音；1,942 条例句中 1,675 条已映射，78 条内容排除，189 条待录。全站完整句队列为 19,298 条可录，19,101 条已录、197 条待录；词典短语 471/471；缺失映射音频文件为 0。批次 034 的 5 条暂缓项仍未发布；批次 035 将其余 10 条已修订例句分别生成 WAV，最终 4 条通过解码、对齐、独立识别和音量检查后发布，6 条仍暂缓（5 条源 WAV 识别不符，另 `school-us9-pleasantly` 的最终 MP3 复核不符）。暂缓项均未写入 `selectedRecordings`、生产目录或离线清单。批次 033–035 的逐条文本、SHA-256、识别结果与暂缓原因见 `media/voice/sentence-audio-manifest.json`。`npm test` 已通过；本轮 Pages 部署尚待推送和 workflow 核实，部署后补记提交及 run。后续必须重跑 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs`，不能复用旧队列快照。
 
 ## 下一窗口如何接上
 
-**后续录音：** 当前轮已使用 10 次语音生成额度。下一轮继续前，先运行 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs` 重新得到实时待办；不得复用批次 034 的历史快照。优先处理批次 034 已修订但尚未尝试的 `school-us9-authorise`、`school-us9-outwardly`、`school-us9-memorise`、`school-us9-caribbean`、`school-us9-pleasantly`、`school-us9-presidency`、`school-us9-jealously`、`school-us9-devastate`、`school-us9-drinkable`、`school-us9-unnatural`；先确认它们仍是精确待录行。批次 034 的 5 条识别分歧项不可映射或发布，只有未来独立重录通过精确识别、解码和音量检查后才能考虑。
+**后续录音：** 批次 035 已用完本轮 10 次语音生成额度。下一轮继续前，先运行 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs` 获取实时待办；不得复用批次 034/035 的历史快照。批次 034 留下的 5 条暂缓项（`school-us7-underwear`、`school-us7-laborer`、`school-us8-omelette`、`school-us8-stockpile`、`school-us9-courgette`）和批次 035 的 6 条暂缓项（`school-us9-outwardly`、`school-us9-pleasantly`、`school-us9-jealously`、`school-us9-devastate`、`school-us9-drinkable`、`school-us9-unnatural`）均不可映射或发布，除非未来独立重录并通过最终 MP3 的解码、精确对齐、自由识别及音量检查。10 条 v12 修订例句已全部尝试过；优先从实时队列选择其他未受保护的待录文本。
 
-1. 在平台指定分支的最新工作区，进入 `lexio-pwa-full`；运行 `node scripts/voice-queue.mjs` 对照计数，再运行 `node scripts/voice-queue.mjs --pending > /tmp/pending.jsonl`。已上传的句子不会再次输出。保留英文原文、标点、来源、目标文件名；遇到带数字、缩写或生僻人名的句子，核对读法后再录，不从队列删除。
+1. 在平台指定分支的最新工作区，进入 `lexio-pwa-full`；运行 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs` 对照实时计数，再按需运行 `node scripts/voice-queue.mjs --pending > /tmp/pending.jsonl`。已发布的句子不会再次输出，历史暂缓文本须保留并过滤，不可强行入选。保留英文原文、标点、来源、目标文件名；遇到带数字、缩写或生僻人名的句子，核对读法后再录，不从队列删除。
 2. 句子只用原聊天选定的美式 `voice-00`，正常语速，不用系统音替代。参见 [音源档案](media/voice/README.md)，试听锚点 `media/voice/card-1.mp3`。**同一原对话仍有活动绑定时直接复用，不要要求用户提供服务端 ID。** 新窗口同名 ID 仍不证明是同一个声音；若新会话不接受原绑定，先暂停并说明，不要擅自重新选声。单词英美读音不改。
 3. 美国年级例句必须每句独立生成一条录音；不把多句拼接后切分。其他批次若使用分组源音轨，仍需严格核验安全切点，禁止强切。每次对话最多生成 10 段、每段不超过 1,500 字符；临时音轨、队列和工具环境不上传。
 4. 离线切分：在 Python 环境安装 `numpy pocketsphinx imageio-ffmpeg`；执行 `python scripts/cut-voice-batch.py groups.json wav_dir staging_dir`。数字需先明确口头读法，未知词需补发音。切点有疑问时优先核验波形和原文；脚本允许第四个参数传已核对的切点 JSON。**未对齐或静音不要发布。** 输出为暂存 MP3 和 `clips.json`；这一步不会修改线上映射。

@@ -254,6 +254,24 @@ vm.runInNewContext(source, ctx);
     assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-034 recognition-disagreement file must not be published: ${held.wordId}`);
   }
 
+  const batch035 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-035-us-grade-copy-correction-followup');
+  assert.ok(batch035, 'batch 035 follow-up recordings have an offline manifest');
+  assert.equal(batch035.items.length, 4);
+  const batch035Paths = Array.from(vm.runInNewContext('usGradeSentenceBatch035Assets', ctx));
+  assert.equal(batch035Paths.length, 4, 'only the four fully validated batch-035 MP3s are allowlisted');
+  assert.deepEqual(batch035Paths.slice().sort(), batch035.items.map(item => `./media/voice/${item.clip}.mp3`).sort());
+  for (const url of batch035Paths) {
+    assert.ok(bulk.includes(url), `batch-035 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-035 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch035.heldRows.count, 6);
+  for (const held of batch035.heldRows.items) {
+    const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
+    assert.ok(!batch035Paths.includes(heldPath), `batch-035 recognition-disagreement audio must not be warmed: ${held.wordId}`);
+    assert.ok(!bulk.includes(heldPath), `batch-035 recognition-disagreement audio must not enter offline bulk assets: ${held.wordId}`);
+    assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-035 recognition-disagreement file must not be published: ${held.wordId}`);
+  }
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');
