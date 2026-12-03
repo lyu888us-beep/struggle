@@ -94,7 +94,7 @@
 
 分母以当前 `voice-queue.mjs` 动态去重结果为准，不按历史表格的起止词跳过待办。用户要求：逐批处理、测试、上传 GitHub、确认 Pages 部署，并在对话里报告；换窗口时先更新交接文档。不把后台离线下载描述成后台继续配音。词卡美音保持既有单一声源策略；iPhone/iPad Safari 的真实设备播放状态仍需用户复测，模拟测试不证明真实音频网络播放。非 iOS 的 `en-US` 声音在会话内锁定；英音入口保持原样。
 
-美国年级语音当前队列：2,300/2,300 个词头有精确录音；1,942 条例句中 1,675 条已映射，78 条内容排除，189 条待录。全站完整句队列为 19,298 条可录，19,101 条已录、197 条待录；词典短语 471/471；缺失映射音频文件为 0。批次 034 的 5 条暂缓项仍未发布；批次 035 将其余 10 条已修订例句分别生成 WAV，最终 4 条通过解码、对齐、独立识别和音量检查后发布，6 条仍暂缓（5 条源 WAV 识别不符，另 `school-us9-pleasantly` 的最终 MP3 复核不符）。暂缓项均未写入 `selectedRecordings`、生产目录或离线清单。批次 033–035 的逐条文本、SHA-256、识别结果与暂缓原因见 `media/voice/sentence-audio-manifest.json`。`npm test` 已通过；本轮 Pages 部署尚待推送和 workflow 核实，部署后补记提交及 run。后续必须重跑 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs`，不能复用旧队列快照。
+美国年级语音当前队列：2,300/2,300 个词头有精确录音；1,942 条例句中 1,675 条已映射，78 条内容排除，189 条待录。全站完整句队列为 19,298 条可录，19,101 条已录、197 条待录；词典短语 471/471；缺失映射音频文件为 0。批次 034 的 5 条暂缓项仍未发布；批次 035 将其余 10 条已修订例句分别生成 WAV，最终 4 条通过解码、对齐、独立识别和音量检查后发布，6 条仍暂缓（5 条源 WAV 识别不符，另 `school-us9-pleasantly` 的最终 MP3 复核不符）。暂缓项均未写入 `selectedRecordings`、生产目录或离线清单。批次 033–035 的逐条文本、SHA-256、识别结果与暂缓原因见 `media/voice/sentence-audio-manifest.json`。`npm test`、相关 `node --check` 与 `git diff --check` 均通过。提交 `80761bc91b11674bdfb2b5781f54c47dedd1c652` 已推送到 `arena/749eb136-struggle`；Pages run [47113989794](https://github.com/lyu888us-beep/struggle/actions/runs/47113989794) 成功，GitHub deployment `8257087638` 状态为 `success`，部署 SHA 与该提交一致；站点为 https://lyu888us-beep.github.io/struggle/。后续必须重跑 `node scripts/us-grade-voice-audit.mjs --pending` 和 `node scripts/voice-queue.mjs`，不能复用旧队列快照。
 
 ## 下一窗口如何接上
 
