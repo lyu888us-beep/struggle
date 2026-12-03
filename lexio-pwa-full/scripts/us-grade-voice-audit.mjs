@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Audit existing exact voice-00 recordings for the US Grade 1–9 pack.
-// `node scripts/us-grade-voice-audit.mjs --pending` emits missing exact-text
-// headwords and examples as JSONL; it never invents text or chooses another clip.
+// `--pending` emits all missing exact-text tasks. `--eligible` is the US-grade
+// example generation queue: it filters historical exclusions, skips, holds,
+// deferrals, prior exact clips, and orphan files before any voice is generated.
 import {readFileSync,existsSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 
@@ -108,6 +109,40 @@ for(const text of contentExcludedExampleTexts){
   }
 }
 const recordableExampleReady=exampleReady.filter(text=>!isContentExcludedExample(text));
+const hashText=text=>sha(String(text||'').trim(),64);
+const historical={
+  excluded:contentExcludedSentenceHashes,
+  skipped:new Set(),
+  held:new Set(),
+  deferred:new Set(),
+  previouslyRecorded:new Set(),
+};
+for(const batch of sentenceManifest.generatedBatches||[]){
+  for(const item of batch.skippedItems||[]){
+    if(item.textSha256)historical.skipped.add(item.textSha256);
+  }
+  for(const item of batch.heldRows?.items||[]){
+    if(item.textSha256)historical.held.add(item.textSha256);
+    else if(item.text)historical.held.add(hashText(item.text));
+  }
+  for(const item of batch.selectionAudit?.oldCandidateReview?.decisions||[]){
+    if(item.decision==='deferred'){
+      if(item.textSha256)historical.deferred.add(item.textSha256);
+      else if(item.text)historical.deferred.add(hashText(item.text));
+    }
+  }
+  for(const item of batch.items||[]){
+    if(String(item.source||'').startsWith('us-grade:')&&item.text){
+      historical.previouslyRecorded.add(hashText(item.text));
+    }
+  }
+}
+const eligibleExampleReady=recordableExampleReady.filter(text=>{
+  const hash=hashText(text);
+  const orphan=sentenceAudio.orphanExact.some(item=>item.text===text);
+  return !orphan&&!historical.excluded.has(hash)&&!historical.skipped.has(hash)&&
+    !historical.held.has(hash)&&!historical.deferred.has(hash)&&!historical.previouslyRecorded.has(hash);
+});
 const summary={
 
   voiceId:'voice-00',
@@ -125,7 +160,10 @@ const summary={
   exactExampleFilesNotMapped:sentenceAudio.orphanExact.length,
   mappedFilesMissingOrWrong:wordAudio.invalid.length+sentenceAudio.invalid.length,
 };
-if(process.argv.includes('--pending')){
+const pendingOnly=process.argv.includes('--pending');
+const eligibleOnly=process.argv.includes('--eligible');
+if(pendingOnly&&eligibleOnly)throw new Error('Choose only one of --pending and --eligible');
+if(pendingOnly){
   for(const text of wordReady){
     const row=uniqueWords.get(text);
     const clip=`w-${sha(text)}`;
@@ -136,6 +174,12 @@ if(process.argv.includes('--pending')){
     const clip=`s-${sha(text)}`;
     console.log(JSON.stringify({type:'example',voice_id:'voice-00',language:'en-US',text,word:row.word,wordId:row.id,bookId:row.bookId,clip,file:`media/voice/${clip}.mp3`,existingExactFile:sentenceAudio.orphanExact.some(item=>item.text===text)}));
   }
+}else if(eligibleOnly){
+  for(const text of eligibleExampleReady){
+    const row=gradeExamples.get(text);
+    const clip=`s-${sha(text)}`;
+    console.log(JSON.stringify({type:'example',voice_id:'voice-00',language:'en-US',text,word:row.word,wordId:row.id,bookId:row.bookId,clip,file:`media/voice/${clip}.mp3`,existingExactFile:false}));
+  }
 }else{
-  console.log(JSON.stringify(summary,null,2));
+  console.log(JSON.stringify({...summary,eligibleMissingExampleClips:eligibleExampleReady.length},null,2));
 }
