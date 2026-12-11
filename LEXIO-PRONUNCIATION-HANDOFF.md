@@ -6,9 +6,9 @@
 
 - 仓库：`lyu888us-beep/struggle`。
 - 固定分支：`arena/749eb136-struggle`（active；不得切换、改名或推送到别的分支），分支基点 `acf72ed4b80c34f0ec92ef462f02155557fc8fe4`。
-- 最新 Pages 部署已核实：实际部署提交 `7581f384a2174bd4dee8cfdcd3088c5336eae68e`，Pages run `47114765931` **成功**（https://github.com/lyu888us-beep/struggle/actions/runs/47114765931），GitHub deployment `8257194348` 状态为 `success`；workflow `head_sha`、deployment API 的 SHA 与本地提交一致。站点为 https://lyu888us-beep.github.io/struggle/。批次 035 的 4 条通过最终检查的例句录音已于前一部署提交 `80761bc91b11674bdfb2b5781f54c47dedd1c652` 中发布（run `47113989794`、deployment `8257087638`）；本次最新部署同步了部署状态交接文档，6 条识别分歧项仍未发布。每次推送都必须核实 Pages workflow 结果和实际部署 SHA，不能把 Git push 成功当成部署成功。两次 workflow 均有 Node.js 20 弃用警告，但部署成功。
+- 最新 Pages 部署已核实：提交 `8199c9323e24a6116b0203490b0f3137384f9c8a`，Actions run `48788666160` **success**（https://github.com/lyu888us-beep/struggle/actions/runs/48788666160），GitHub Pages deployment `8471937388` 状态 **success**，实际部署 SHA 与 run `head_sha` 一致；站点 https://lyu888us-beep.github.io/struggle/。批次 044/045 两条通过审核的录音、离线清单和 TTS 阻止保护均已部署。PR #2 为 OPEN/CLEAN，head SHA 与本次提交一致。每次推送仍须核实对应 workflow 与实际 deployment SHA；Node.js 20 弃用警告不影响本次部署成功。
 - 自动部署工作流：`.github/workflows/deploy-lexio-pages.yml`。推送本分支中 `lexio-pwa-full/**` 的改动会触发 GitHub Pages 部署。
-- 批次 044/045 集成后的本地 `cd lexio-pwa-full && npm test` 已完整通过；美国年级审计报告为 2,300/2,300 个词头、1,699/1,942 条例句精确映射、79 条内容排除、164 条可录待补、严格候选 0；全站 19,297 条完整句中 19,126 条已录、171 条待录，471 个词典短语全有映射，缺失文件 0。新增两个最终 MP3 的字节数/SHA-256 与 manifest 一致，映射缺失 0；`node --check` 与 `git diff --check` 通过。页面部署仍须在推送后按实际 Pages workflow/deployment SHA 核实，不能由本地测试或 Git push 推定。
+- 批次 044/045 集成后的本地 `cd lexio-pwa-full && npm test` 已完整通过；美国年级审计报告为 2,300/2,300 个词头、1,699/1,942 条例句精确映射、79 条内容排除、164 条可录待补、严格候选 0；全站 19,297 条完整句中 19,126 条已录、171 条待录，471 个词典短语全有映射，缺失文件 0。新增两个最终 MP3 的字节数/SHA-256 与 manifest 一致，映射缺失 0；`node --check` 与 `git diff --check` 通过。提交 `8199c932...` 已推送，Actions run `48788666160` 与 deployment `8471937388` 均成功且 SHA 匹配。
 
 ## 当前美国 1—9 年级内容与发音状态
 > 音色续接：继续使用用户已选定的 `voice-00 / en-US`，没有重新试听或换音色。此前词头批次新增 609 个通过对齐、安全边界与解码检查的片段；22 个缺少已审核对齐读音的词、25 个受不安全边界影响的词未发布。例句批次 015 对 486 条候选逐词精确对齐，发布 454 条；批次 016 对 486 条进行内容筛查，选取 390 条合成，356 条通过精确对齐、安全切片及解码后发布；批次 017 审核 82 条（80 条新例句、2 条旧边界暂缓项独立处理），10 条源轨均精确对齐并解码，74 条安全切片发布，4 个不安全边界关联的 8 条继续跳过。批次 017 中两条旧例句被单独作为精确 utterance 处理，没有强切或绕过筛查；其中一条复用此前生成的独立探针，故本批新生成源轨为 9 条、解码源轨共 10 条。批次 016 的 56 条新内容排除、34 条不安全/歧义跳过均未发布；批次 015 仅因不安全边界暂缓的 7 条后来在批次 016 以新源音频重新对齐并单独通过新安全切点检查。截至批次 044/045，累计 79 条内容审核排除文本不得进入映射、发布音频、离线缓存、可录待办或设备语音兜底；其中 `school-us9-undressed` 被语音生成工具按原文拦截，未生成音频，禁止重试或改写绕过，并在运行时列入 TTS 排除。自动对齐/解码/测试不等于逐条人工听检；批次 015—017 均未逐条人耳听检。不要要求用户查找服务端 voice ID。
@@ -40,7 +40,7 @@
 
 ## 现有语音资产与历史注意事项
 
-- 生产源文件以 `lexio-pwa-full/media/voice/`、两个 voice manifest 与 HTML 精确映射为准。当前媒体目录有 **30,737 个 MP3**；`selectedRecordings` 有 19,743 个键、19,738 个不同句子 clip；单词音频映射 10,496 个，另有 503 个历史未映射哈希句子 MP3。批次 044/045 共发布两条经最终 MP3 解码、受限精确对齐、自由识别、固定音量及 SHA-256 复验的录音；批次 044 的三个失败 WAV 与批次 045 的四个自由识别分歧均未映射或缓存。所有新增批次录音均未逐条人工听检。79 条内容审核排除和全部其他保护项不得进入映射、离线资源或 TTS 兜底；逐条报告见 `lexio-pwa-full/media/voice/sentence-audio-manifest.json`。`.tmp-voice/` 是本机暂存目录，WAV 或 staging 文件不等于已提交/已部署。
+- 生产源文件以 `lexio-pwa-full/media/voice/`、两个 voice manifest 与 HTML 精确映射为准。当前媒体目录有 **30,737 个 MP3**；`selectedRecordings` 有 19,743 个键、19,738 个不同句子 clip；单词音频映射 10,496 个，另有 503 个历史未映射哈希句子 MP3。批次 044/045 共发布两条经最终 MP3 解码、受限精确对齐、自由识别、固定音量及 SHA-256 复验的录音；批次 044 的三个失败 WAV 与批次 045 的四个自由识别分歧均未映射或缓存。所有新增批次录音均未逐条人工听检。79 条内容审核排除和全部其他保护项不得进入映射、离线资源或 TTS 兜底；逐条报告见 `lexio-pwa-full/media/voice/sentence-audio-manifest.json`。本次 Pages 提交 `8199c9323e24a6116b0203490b0f3137384f9c8a` 已由 run `48788666160` / deployment `8471937388` 成功部署且 SHA 匹配。`.tmp-voice/` 是本机暂存目录，WAV 或 staging 文件不等于已提交/已部署。
 - 根目录 `LEXIO-PRONUNCIATION-BUNDLE-2026-11.zip` 是旧归档快照（约 56.9 MB、7,919 个 MP3），不包含当前生产目录的全部资产；不要据此判断当前录音覆盖率，也不要无必要地重打包/推送这个大 ZIP。
 - `.tmp-voice/` 是忽略/本机暂存目录；里面即使有原始 WAV、切片或报告，也不能默认已提交或已部署。先与 Git 中 manifest、HTML 映射及生产 MP3 逐项核验。批次 008 的 1,240 个安全词音频属于通用词队列 9,830 个映射的一部分，不要重复发布。
 - 根目录 `VOICE-00-WORD-REVIEW.mp3` 是已确认音色的试听样本，不是任何词条的生产录音；不要加入应用音频清单或提交。
