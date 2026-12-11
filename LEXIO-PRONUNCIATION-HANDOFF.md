@@ -6,7 +6,7 @@
 
 - 仓库：`lyu888us-beep/struggle`。
 - 固定分支：`arena/749eb136-struggle`（active；不得切换、改名或推送到别的分支），分支基点 `acf72ed4b80c34f0ec92ef462f02155557fc8fe4`。
-- 最新 Pages 部署已核实：提交 `8199c9323e24a6116b0203490b0f3137384f9c8a`，Actions run `48788666160` **success**（https://github.com/lyu888us-beep/struggle/actions/runs/48788666160），GitHub Pages deployment `8471937388` 状态 **success**，实际部署 SHA 与 run `head_sha` 一致；站点 https://lyu888us-beep.github.io/struggle/。批次 044/045 两条通过审核的录音、离线清单和 TTS 阻止保护均已部署。PR #2 为 OPEN/CLEAN，head SHA 与本次提交一致。每次推送仍须核实对应 workflow 与实际 deployment SHA；Node.js 20 弃用警告不影响本次部署成功。
+- 最新 Pages 部署已核实：提交 `8199c9323e24a6116b0203490b0f3137384f9c8a`，Actions run `48788666160` **success**（https://github.com/lyu888us-beep/struggle/actions/runs/48788666160），GitHub Pages deployment `8471937388` 状态 **success**，实际部署 SHA 与 run `head_sha` 一致；站点 https://lyu888us-beep.github.io/struggle/。批次 044/045 两条通过审核的录音、离线清单和 TTS 阻止保护均已部署。PR #2 仍为 OPEN。部署后另有仅修改仓库根目录交接文档的推送；该根目录文件不在 Pages workflow 路径过滤范围内，因此已部署站点内容仍对应上述 `8199c932...`。每次推送仍须核实对应 workflow 与实际 deployment SHA；Node.js 20 弃用警告不影响本次部署成功。
 - 自动部署工作流：`.github/workflows/deploy-lexio-pages.yml`。推送本分支中 `lexio-pwa-full/**` 的改动会触发 GitHub Pages 部署。
 - 批次 044/045 集成后的本地 `cd lexio-pwa-full && npm test` 已完整通过；美国年级审计报告为 2,300/2,300 个词头、1,699/1,942 条例句精确映射、79 条内容排除、164 条可录待补、严格候选 0；全站 19,297 条完整句中 19,126 条已录、171 条待录，471 个词典短语全有映射，缺失文件 0。新增两个最终 MP3 的字节数/SHA-256 与 manifest 一致，映射缺失 0；`node --check` 与 `git diff --check` 通过。提交 `8199c932...` 已推送，Actions run `48788666160` 与 deployment `8471937388` 均成功且 SHA 匹配。
 
