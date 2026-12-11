@@ -4,7 +4,7 @@
 
 - 全站完整句队列：19,297 条可录文本中 19,127 条已映射，170 条仍待录；471 个词典短语全部有音频，映射缺失文件为 0。
 - 美国 1–9 年级：2,300/2,300 个词头录音；1,699/1,942 条例句有精确音频，79 条内容排除，164 条待补，当前严格 eligible 为 0。批次 046 新增的是非年级队列例句，不改变这组年级统计。
-- 批次 046 仅发布 `The aggregate of these figures is 250.` → `s-eba0b5d44aef5c92.mp3`（52,661 bytes，SHA-256 `d27ae0d67c4923455bd5c6584800023f8ac378795480ab2da841ab1fc1ebd3fe`）。原文与标点未改；en-US 数字读作 “two hundred and fifty”。WAV 与最终 MP3 解码、受限 token 顺序、独立自由识别、音量与哈希检查通过，并已加入精确映射和离线缓存。新增音频尚未逐条人耳听检。
+- 批次 046 当前分支仅集成 `The aggregate of these figures is 250.` → `s-eba0b5d44aef5c92.mp3`（52,661 bytes，SHA-256 `d27ae0d67c4923455bd5c6584800023f8ac378795480ab2da841ab1fc1ebd3fe`）。原文与标点未改；en-US 数字读作 “two hundred and fifty”。WAV 与最终 MP3 解码、受限 token 顺序、独立自由识别、音量与哈希检查通过，并已加入精确映射和离线缓存。新增音频尚未逐条人耳听检；Pages 实际部署状态以仓库根目录 `LEXIO-PRONUNCIATION-HANDOFF.md` 为准。
 - 同批两次 `The analyst offered a Freudian reading of the dream.` 均因独立自由识别返回 “the analyst offered a ferrari in reading of the dream” 而隔离，不得复用、映射、发布或离线缓存；`The stallion's get was prized for its speed.` 因 `stallion's` 缺少已批准的精确词典发音，在生成前暂缓，未生成音频。此前 044/045 的通过项与全部失败/保护项保持不变。
 - 本地语音临时素材和 PocketSphinx/FFmpeg 依赖位于被根目录 `.gitignore` 忽略的 `.tmp-voice/`；不要提交 WAV、暂存 MP3、模型包或临时审计脚本。逐条机器审计记录在 `sentence-audio-manifest.json`。
 
