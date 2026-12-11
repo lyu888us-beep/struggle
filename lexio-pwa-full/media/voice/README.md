@@ -1,5 +1,15 @@
 # 乐词声音档案
 
+## 最新状态（批次 046，2026-11-20）
+
+- 全站完整句队列：19,297 条可录文本中 19,127 条已映射，170 条仍待录；471 个词典短语全部有音频，映射缺失文件为 0。
+- 美国 1–9 年级：2,300/2,300 个词头录音；1,699/1,942 条例句有精确音频，79 条内容排除，164 条待补，当前严格 eligible 为 0。批次 046 新增的是非年级队列例句，不改变这组年级统计。
+- 批次 046 仅发布 `The aggregate of these figures is 250.` → `s-eba0b5d44aef5c92.mp3`（52,661 bytes，SHA-256 `d27ae0d67c4923455bd5c6584800023f8ac378795480ab2da841ab1fc1ebd3fe`）。原文与标点未改；en-US 数字读作 “two hundred and fifty”。WAV 与最终 MP3 解码、受限 token 顺序、独立自由识别、音量与哈希检查通过，并已加入精确映射和离线缓存。新增音频尚未逐条人耳听检。
+- 同批两次 `The analyst offered a Freudian reading of the dream.` 均因独立自由识别返回 “the analyst offered a ferrari in reading of the dream” 而隔离，不得复用、映射、发布或离线缓存；`The stallion's get was prized for its speed.` 因 `stallion's` 缺少已批准的精确词典发音，在生成前暂缓，未生成音频。此前 044/045 的通过项与全部失败/保护项保持不变。
+- 本地语音临时素材和 PocketSphinx/FFmpeg 依赖位于被根目录 `.gitignore` 忽略的 `.tmp-voice/`；不要提交 WAV、暂存 MP3、模型包或临时审计脚本。逐条机器审计记录在 `sentence-audio-manifest.json`。
+
+旧章节中“当前/截至批次 043”等计数是历史快照；如有差异，以本节、实时 `voice-queue.mjs`／`us-grade-voice-audit.mjs` 输出和 Git manifest 为准。
+
 | 用途 | 当前发布设置 |
 | --- | --- |
 | 读单词 | 当前有 **10,496 个本地单词音频**（通用词队列 9,830 个 + 美国年级新增 666 个；清单：`word-audio-manifest.json`），美音 `en-US` 优先播放 `voice-00` MP3。五个原始样音由用户试听认可；通用队列中 the 的修复版经用户试听确认，其余 9,824 个自动对齐/安全切片音频尚未逐条人工听检；美国年级新增的 666 个自动录音/切片均尚未逐条人工听检。未录单词不读取词条自带的 `us` 音频：iPhone/iPad Safari 在线时在点击手势内请求有道 `dictvoice type=2`，失败或超时后使用设备 `en-US` 语音；若浏览器报告离线则立即使用设备语音。其他设备优先使用浏览器语音合成，失败时回退有道，并在当前页面会话内锁定可用音色。系统语音跨设备不保证同一说话人。英音 `en-GB` 仍优先词条 `uk` 录音，否则使用有道 `dictvoice type=1`；失败后使用设备英音。语速均为 1×。已映射的 `voice-00` 单词录音若不能播放，不会伪装成另一音色。 |

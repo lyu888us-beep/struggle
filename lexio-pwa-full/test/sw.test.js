@@ -451,6 +451,27 @@ vm.runInNewContext(source, ctx);
     assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-045 held MP3 must not be published: ${held.source}`);
   }
 
+  const batch046 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-046-full-pending-continuation');
+  assert.ok(batch046, 'batch 046 full-pending continuation has an offline manifest');
+  assert.equal(batch046.items.length, 1);
+  assert.equal(batch046.clipsPublished, 1);
+  const batch046Paths = Array.from(vm.runInNewContext('sentenceBatch046Assets', ctx));
+  assert.equal(batch046Paths.length, 1, 'only the final-MP3-validated batch-046 clip is allowlisted');
+  assert.deepEqual(batch046Paths, batch046.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch046Paths) {
+    assert.ok(bulk.includes(url), `batch-046 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-046 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch046.heldRows.count, 2);
+  assert.equal(batch046.audioVerification.productionMp3sPublished, 1);
+  assert.equal(batch046.audioVerification.individuallyHeardByHuman, false);
+  for (const held of batch046.heldRows.items) {
+    const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
+    assert.ok(!batch046Paths.includes(heldPath), `batch-046 held audio must not be warmed: ${held.source}`);
+    assert.ok(!bulk.includes(heldPath), `batch-046 held audio must not enter offline bulk assets: ${held.source}`);
+    assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-046 held MP3 must not be published: ${held.source}`);
+  }
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');

@@ -1,0 +1,2 @@
+# Local voice-generation workspaces, temporary audio, model packages, and audit logs are never production assets.
+/.tmp-voice/
