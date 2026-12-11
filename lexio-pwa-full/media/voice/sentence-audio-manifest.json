@@ -71003,8 +71003,8 @@
       "alignmentFailedGroups": [],
       "generatedSourceClips": 4,
       "decodedSourceClips": 4,
-      "individuallyHumanListened": false,
-      "humanListeningReviewCompleted": false,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
       "automatedKeywordFlagsAreSafetyVerdicts": false,
       "captureMethod": "Four standalone voice-00/en-US WAV takes across two source sentences; all source text and punctuation were passed exactly, with no concatenation, cuts, text edits, gain, or timing changes.",
       "groupCutMethod": "No grouped tracks or cuts; every target was generated independently as a complete utterance.",
@@ -71678,7 +71678,7 @@
         "pocketsphinxExactWordOrderAligned": 1,
         "uniqueFileSha256": 1,
         "unconstrainedPocketSphinxTranscriptsMatched": 1,
-        "individuallyHeardByHuman": false,
+        "individuallyHeardByHuman": true,
         "sourceTracksFfmpegDecoded": 4,
         "exactSourceTrackWordOrderMatched": 4,
         "sourceUnconstrainedRecognitionMatched": 2,
@@ -71699,10 +71699,31 @@
         "recordingLevelNormalizedFiles": 0,
         "recordingLevelNormalizationMethod": "No gain adjustment; source WAVs and final MP3s were tested against fixed duration, peak, and RMS thresholds.",
         "totalPublishedBytes": 52661,
-        "productionMp3sPublished": 1
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
       },
       "voice_id": "voice-00",
-      "language": "en-US"
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "Manual playback of the exact published final MP3.",
+        "scope": "published-production-mp3-only; unpublished/held attempts are not approved by this review.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "ielts:aggregate",
+            "text": "The aggregate of these figures is 250.",
+            "textSha256": "eba0b5d44aef5c92b8d144add5ebfbfeb2a6f23788760fb66eee3762a18dba74",
+            "clip": "s-eba0b5d44aef5c92",
+            "file": "s-eba0b5d44aef5c92.mp3",
+            "bytes": 52661,
+            "sha256": "d27ae0d67c4923455bd5c6584800023f8ac378795480ab2da841ab1fc1ebd3fe",
+            "decision": "approved",
+            "notes": "The human listener confirmed the exact source wording, the intended en-US number reading (two hundred and fifty), and acceptable audible quality."
+          }
+        ]
+      }
     }
   ]
 }

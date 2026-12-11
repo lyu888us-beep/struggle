@@ -464,7 +464,12 @@ vm.runInNewContext(source, ctx);
   }
   assert.equal(batch046.heldRows.count, 2);
   assert.equal(batch046.audioVerification.productionMp3sPublished, 1);
-  assert.equal(batch046.audioVerification.individuallyHeardByHuman, false);
+  assert.equal(batch046.audioVerification.individuallyHeardByHuman, true);
+  assert.equal(batch046.audioVerification.humanApprovedProductionMp3s, 1);
+  assert.equal(batch046.humanListeningReviewCompleted, true);
+  assert.equal(batch046.humanListeningReview.approvedItems.length, 1);
+  assert.equal(batch046.humanListeningReview.approvedItems[0].clip, batch046.items[0].clip);
+  assert.equal(batch046.humanListeningReview.approvedItems[0].sha256, batch046.items[0].sha256);
   for (const held of batch046.heldRows.items) {
     const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
     assert.ok(!batch046Paths.includes(heldPath), `batch-046 held audio must not be warmed: ${held.source}`);
