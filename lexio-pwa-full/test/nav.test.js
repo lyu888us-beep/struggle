@@ -242,6 +242,14 @@ function animClean() {
   check('审核阻止短语及其嵌入句不会由设备语音兜底朗读',
     exampleSpeakButton.disabled && (window.__audioInstances||[]).length===audioBeforeBlocked &&
     window.__lastUtterance===utteranceBeforeBlocked);
+  const batch044ModerationBlocked='I got undressed and got into the warm bath.';
+  fallbackExampleEntry.example=batch044ModerationBlocked;
+  window.__lexioStudy.goTo(0);
+  const audioBeforeBatch044Blocked=(window.__audioInstances||[]).length, utteranceBeforeBatch044Blocked=window.__lastUtterance;
+  exampleSpeakButton.click();
+  check('批次044工具审核阻止的原文不会改走设备 TTS 兜底',
+    exampleSpeakButton.disabled && (window.__audioInstances||[]).length===audioBeforeBatch044Blocked &&
+    window.__lastUtterance===utteranceBeforeBatch044Blocked);
   fallbackExampleEntry.example=savedExample; fallbackExampleEntry.exampleSource=savedExampleSource;
   window.__lexioStudy.goTo(0);
 
