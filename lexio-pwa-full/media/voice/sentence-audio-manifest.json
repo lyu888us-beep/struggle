@@ -71724,6 +71724,282 @@
           }
         ]
       }
+    },
+    {
+      "id": "sentence-batch-047-us-grade-backward-correction",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 1,
+      "eligibleRows": 1,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 1,
+      "decodedSourceClips": 1,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "One standalone voice-00/en-US MP3 generated from the exact user-approved corrected sentence; no concatenation, cuts, text edits, gain, or timing changes.",
+      "groupCutMethod": "No grouped tracks or cuts; the target was generated and validated as one complete utterance.",
+      "productionEncoding": "Speech generator MP3 output; no post-processing or re-encoding.",
+      "sourceAudioGroups": [],
+      "groupReports": [],
+      "contentSafetyReview": {
+        "reviewed": 1,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "automatedKeywordFlagsAreSafetyVerdicts": false,
+        "moderationBlockedPhraseMatches": 0,
+        "decisions": [
+          {
+            "source": "us-grade:school-us6-backward",
+            "text": "The athlete runs backward around the track.",
+            "textSha256": "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a",
+            "decision": "cleared-for-recording",
+            "reason": "Neutral athletics usage; the earlier exact text was deferred for unnatural phrasing. The user approved this corrected sentence; no moderation exclusion or historical audio was bypassed."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Fresh live --eligible JSONL after the user-approved source correction and content-version migration; the original deferred exact-text record remains unchanged.",
+        "wholeSitePendingRecordableSentences": 170,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "us-grade:school-us6-backward"
+        ],
+        "selectedTextSha256": [
+          "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 0,
+          "held": 0,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 0,
+        "contentReview": [
+          {
+            "source": "us-grade:school-us6-backward",
+            "wordId": "school-us6-backward",
+            "text": "The athlete runs backward around the track.",
+            "textSha256": "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a",
+            "decision": "approved-corrected-source-text",
+            "reason": "The original sentence was incomplete/unnatural; corrected to a complete en-US usage example with the target word preserved."
+          }
+        ],
+        "selectionNote": "Only the corrected exact text was recorded. The original exact text remains in batch 022 as deferred; no protected audio was retried or reused."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "single-utterance-01",
+          "wordId": "school-us6-backward",
+          "source": "us-grade:school-us6-backward",
+          "text": "The athlete runs backward around the track.",
+          "textSha256": "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a",
+          "clip": "s-16cbb43ce30feea4",
+          "sourceFile": ".tmp-voice/current-batch/backward.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/backward.mp3",
+          "productionMp3File": "media/voice/s-16cbb43ce30feea4.mp3",
+          "appliedGainDb": 0,
+          "bytes": 21333,
+          "sha256": "2d881523e7f9e36fb65eeff7ace576e7cfba4a66f890eaf9cf34d3224f94dccc",
+          "decoded": true,
+          "durationSeconds": 2.600625,
+          "peakSample": 19483,
+          "rms": 3212.35,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "the",
+            "athlete",
+            "runs",
+            "backward",
+            "around",
+            "the",
+            "track"
+          ],
+          "expectedTokens": [
+            "the",
+            "athlete",
+            "runs",
+            "backward",
+            "around",
+            "the",
+            "track"
+          ],
+          "alignmentMethod": "PocketSphinx JSGF constrained exact token sequence; independent unconstrained recognition applied separately.",
+          "unconstrainedPocketSphinxHypothesis": "the athlete runs backward around the track",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionAcceptedTokenOrders": [
+            [
+              "the",
+              "athlete",
+              "runs",
+              "backward",
+              "around",
+              "the",
+              "track"
+            ]
+          ],
+          "basicAudioMetricsPassed": true,
+          "missingApprovedCmuPronunciationTokens": [],
+          "uniqueSha256": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, edits, gain, or re-encoding",
+          "sourceOrigin": "generated-this-batch",
+          "publicationAllowed": true,
+          "publicationBlocker": null,
+          "decision": "approved-after-automated-and-human-review",
+          "finalMp3Attempt": {
+            "file": "media/voice/s-16cbb43ce30feea4.mp3",
+            "bytes": 21333,
+            "sha256": "2d881523e7f9e36fb65eeff7ace576e7cfba4a66f890eaf9cf34d3224f94dccc",
+            "decoded": true,
+            "durationSeconds": 2.600625,
+            "peakSample": 19483,
+            "rms": 3212.35,
+            "constrainedExactTokenOrderMatched": true,
+            "alignedTokens": [
+              "the",
+              "athlete",
+              "runs",
+              "backward",
+              "around",
+              "the",
+              "track"
+            ],
+            "expectedTokens": [
+              "the",
+              "athlete",
+              "runs",
+              "backward",
+              "around",
+              "the",
+              "track"
+            ],
+            "freePocketSphinxHypothesis": "the athlete runs backward around the track",
+            "freeRecognitionTokens": [
+              "the",
+              "athlete",
+              "runs",
+              "backward",
+              "around",
+              "the",
+              "track"
+            ],
+            "freeRecognitionMatched": true,
+            "freeRecognitionAcceptedTokenOrders": [
+              [
+                "the",
+                "athlete",
+                "runs",
+                "backward",
+                "around",
+                "the",
+                "track"
+              ]
+            ],
+            "basicAudioMetricsPassed": true,
+            "missingApprovedCmuPronunciationTokens": []
+          }
+        }
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us6-backward",
+          "wordId": "school-us6-backward",
+          "text": "The athlete runs backward around the track.",
+          "textSha256": "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a",
+          "clip": "s-16cbb43ce30feea4",
+          "file": "s-16cbb43ce30feea4.mp3",
+          "bytes": 21333,
+          "sha256": "2d881523e7f9e36fb65eeff7ace576e7cfba4a66f890eaf9cf34d3224f94dccc",
+          "alignedTokens": 7,
+          "alignment": "PocketSphinx JSGF constrained exact token sequence; final MP3 independently decoded and rechecked for exact token order, free recognition, and audio levels; user then manually approved playback.",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "the athlete runs backward around the track",
+          "group": null,
+          "sourceTrack": 1,
+          "sourceFile": ".tmp-voice/current-batch/backward.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/backward.mp3",
+          "productionMp3File": "media/voice/s-16cbb43ce30feea4.mp3",
+          "appliedGainDb": 0,
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or timing changes",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 2.600625,
+          "durationSeconds": 2.600625,
+          "peakSample": 19483,
+          "rms": 3212.35,
+          "unconstrainedRecognition": "the athlete runs backward around the track",
+          "manuallyHeardByUser": true
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 1,
+        "pocketsphinxExactWordOrderAligned": 1,
+        "uniqueFileSha256": 1,
+        "unconstrainedPocketSphinxTranscriptsMatched": 1,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 0,
+        "exactSourceTrackWordOrderMatched": 0,
+        "sourceUnconstrainedRecognitionMatched": 0,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 1,
+        "directGeneratedMp3sDecoded": 1,
+        "directGeneratedMp3sConstrainedAligned": 1,
+        "directGeneratedMp3sFreeRecognized": 1,
+        "recognizerDisagreementCandidatesHeld": 0,
+        "finalMp3CandidatesEncoded": 1,
+        "finalMp3sDecoded": 1,
+        "finalMp3sPassingConstrainedAlignment": 1,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding; direct MP3 decoded, constrained-aligned, freely recognized, and checked for duration, peak, and RMS.",
+        "totalPublishedBytes": 21333,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "Manual playback of the exact generated MP3 in the Arena file viewer, followed by the user’s explicit approval.",
+        "scope": "published-production-mp3-only; unpublished/held attempts are not approved by this review.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "us-grade:school-us6-backward",
+            "text": "The athlete runs backward around the track.",
+            "textSha256": "16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a",
+            "clip": "s-16cbb43ce30feea4",
+            "file": "s-16cbb43ce30feea4.mp3",
+            "bytes": 21333,
+            "sha256": "2d881523e7f9e36fb65eeff7ace576e7cfba4a66f890eaf9cf34d3224f94dccc",
+            "decision": "approved",
+            "notes": "The user confirmed the spoken text matches “The athlete runs backward around the track.” and that the audio quality is acceptable."
+          }
+        ]
+      }
     }
   ]
 }

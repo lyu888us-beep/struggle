@@ -487,15 +487,15 @@ const dir=path.join(__dirname,'..');
   assert.equal(usGradeExampleBatch043.clipsPublished,3);
   assert.equal(usGradeExampleBatch044.clipsPublished,1);
   assert.equal(fullSentenceBatch045.clipsPublished,1);
-  assert.equal(mappedUSExamples.length,1699);
-  const expectedMappedUSExamples=['I feel warm.','The meal was amazingly cheap.',...usGradeExampleBatch015.items.map(item=>item.text),...usGradeExampleBatch016.items.map(item=>item.text),...usGradeExampleBatch017.items.map(item=>item.text),...usGradeExampleBatch018.items.map(item=>item.text),...usGradeExampleBatch019.items.map(item=>item.text),...usGradeExampleBatch020.items.map(item=>item.text),...usGradeExampleBatch021.items.map(item=>item.text),...usGradeExampleBatch022.items.map(item=>item.text),...usGradeExampleBatch023.items.map(item=>item.text),...usGradeExampleBatch024.items.map(item=>item.text),...usGradeExampleBatch025.items.map(item=>item.text),...usGradeExampleBatch026.items.map(item=>item.text),...usGradeExampleBatch027.items.map(item=>item.text),...usGradeExampleBatch028.items.map(item=>item.text),...usGradeExampleBatch029.items.map(item=>item.text),...usGradeExampleBatch030.items.map(item=>item.text),...usGradeExampleBatch031.items.map(item=>item.text),...usGradeExampleBatch032.items.map(item=>item.text),...usGradeExampleBatch033.items.map(item=>item.text),...usGradeExampleBatch034.items.map(item=>item.text),...usGradeExampleBatch035.items.map(item=>item.text),...usGradeExampleBatch036.items.map(item=>item.text),...usGradeExampleBatch037.items.map(item=>item.text),...usGradeExampleBatch038.items.map(item=>item.text),...usGradeExampleBatch039.items.map(item=>item.text),...usGradeExampleBatch040.items.map(item=>item.text),...usGradeExampleBatch041.items.map(item=>item.text),...usGradeExampleBatch042.items.map(item=>item.text),...usGradeExampleBatch043.items.map(item=>item.text),...usGradeExampleBatch044.items.map(item=>item.text)].sort();
+  assert.equal(mappedUSExamples.length,1700);
+  const expectedMappedUSExamples=['I feel warm.','The meal was amazingly cheap.',...usGradeExampleBatch015.items.map(item=>item.text),...usGradeExampleBatch016.items.map(item=>item.text),...usGradeExampleBatch017.items.map(item=>item.text),...usGradeExampleBatch018.items.map(item=>item.text),...usGradeExampleBatch019.items.map(item=>item.text),...usGradeExampleBatch020.items.map(item=>item.text),...usGradeExampleBatch021.items.map(item=>item.text),...usGradeExampleBatch022.items.map(item=>item.text),...usGradeExampleBatch023.items.map(item=>item.text),...usGradeExampleBatch024.items.map(item=>item.text),...usGradeExampleBatch025.items.map(item=>item.text),...usGradeExampleBatch026.items.map(item=>item.text),...usGradeExampleBatch027.items.map(item=>item.text),...usGradeExampleBatch028.items.map(item=>item.text),...usGradeExampleBatch029.items.map(item=>item.text),...usGradeExampleBatch030.items.map(item=>item.text),...usGradeExampleBatch031.items.map(item=>item.text),...usGradeExampleBatch032.items.map(item=>item.text),...usGradeExampleBatch033.items.map(item=>item.text),...usGradeExampleBatch034.items.map(item=>item.text),...usGradeExampleBatch035.items.map(item=>item.text),...usGradeExampleBatch036.items.map(item=>item.text),...usGradeExampleBatch037.items.map(item=>item.text),...usGradeExampleBatch038.items.map(item=>item.text),...usGradeExampleBatch039.items.map(item=>item.text),...usGradeExampleBatch040.items.map(item=>item.text),...usGradeExampleBatch041.items.map(item=>item.text),...usGradeExampleBatch042.items.map(item=>item.text),...usGradeExampleBatch043.items.map(item=>item.text),...usGradeExampleBatch044.items.map(item=>item.text),...usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-047-us-grade-backward-correction').items.map(item=>item.text)].sort();
   assert.deepEqual(mappedUSExamples.map(word=>word.example).sort(),expectedMappedUSExamples);
   for(const word of mappedUSExamples){
     const clip=recordings[word.example],url=`./media/voice/${clip}.mp3`;
     assert.ok(cached.includes(url),`US example is not listed for offline playback: ${word.example}`);
     assert.ok(fs.readFileSync(path.join(dir,url)).length>1000,`US example clip is missing: ${word.example}`);
   }
-  console.log('✓ 1,942 条美国年级例句中，2 条原有精确映射、1,697 条新增 voice-00 录音；79 条语音排除（含批次 044 工具审核阻止）；批次 038/039 的 50 条 v14 文案修订、批次 038–045 的 21 条音频发布、47 条识别分歧候选及 1 条发音词典缺项保护均已核验');
+  console.log('✓ 1,942 条美国年级例句中，2 条原有精确映射、1,698 条新增 voice-00 录音；79 条语音排除（含批次 044 工具审核阻止）；批次 038/039 的 50 条 v14 文案修订及 51 条经复核的文案迁移、批次 038–047 的 23 条音频发布、47 条识别分歧候选及 1 条发音词典缺项保护均已核验');
   for(const clip of clips){const url=`./media/voice/${clip}.mp3`;assert.ok(cached.includes(url));const mp3=fs.readFileSync(path.join(dir,url));assert.ok(mp3.length>1000);
     const buf=mp3.buffer.slice(mp3.byteOffset,mp3.byteOffset+mp3.length);
     for(const [range,status,size] of [['bytes=0-1',206,2],['bytes=-9',206,9],[`bytes=${buf.byteLength}-`,416,0],[null,200,buf.byteLength]]){
@@ -2601,8 +2601,8 @@ const dir=path.join(__dirname,'..');
   const queueSummary=JSON.parse(voiceQueue.stdout);
   assert.equal(queueSummary.uniqueRecordableSentences,19297);
   assert.equal(queueSummary.contentExcludedSentences,79);
-  assert.equal(queueSummary.recordedRecordableSentences,19127);
-  assert.equal(queueSummary.pendingRecordableSentences,170);
+  assert.equal(queueSummary.recordedRecordableSentences,19128);
+  assert.equal(queueSummary.pendingRecordableSentences,169);
   assert.equal(queueSummary.eligiblePendingRecordableSentences,0);
   assert.equal(queueSummary.uniqueDictionaryPhrases,471);
   assert.equal(queueSummary.recordedDictionaryPhrases,471);
@@ -2618,7 +2618,7 @@ const dir=path.join(__dirname,'..');
   assert.equal(fullSiteEligibleQueue.status,0,fullSiteEligibleQueue.stderr||fullSiteEligibleQueue.stdout);
   const fullSiteEligibleRows=fullSiteEligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
   assert.equal(fullSiteEligibleRows.length,queueSummary.eligiblePendingRecordableSentences);
-  assert.equal(fullSiteEligibleRows.length,0,'all current full-site pending sentences have a historical protection record');
+  assert.equal(fullSiteEligibleRows.length,0,'the corrected backward example is now published; remaining pending rows retain historical protection');
   assert.ok(fullSiteEligibleRows.every(row=>pendingTexts.has(row.text)),'eligible full-site sentences must be in the live pending queue');
   const conflictingQueueFlags=spawnSync(process.execPath,['scripts/voice-queue.mjs','--pending','--eligible'],{cwd:dir,encoding:'utf8'});
   assert.notEqual(conflictingQueueFlags.status,0);
@@ -2626,7 +2626,7 @@ const dir=path.join(__dirname,'..');
   const eligibleQueue=spawnSync(process.execPath,['scripts/us-grade-voice-audit.mjs','--eligible'],{cwd:dir,encoding:'utf8'});
   assert.equal(eligibleQueue.status,0,eligibleQueue.stderr||eligibleQueue.stdout);
   const eligibleRows=eligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
-  assert.equal(eligibleRows.length,0,'no strict US-grade candidates remain after batch-044 publication, the moderation exclusion, and protected batch-038/039/040/041/042/043/044 holds');
+  assert.equal(eligibleRows.length,0,'the corrected backward example is published; all remaining US-grade candidates are protected');
   assert.ok(eligibleRows.every(row=>row.type==='example'&&row.voice_id==='voice-00'&&row.language==='en-US'&&!row.existingExactFile));
   assert.ok(eligibleRows.every(row=>pendingTexts.has(row.text)),'strict candidates must be in the live exact-text pending queue');
   const eligibleHashes=new Set(eligibleRows.map(row=>require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex')));
@@ -2651,8 +2651,11 @@ const dir=path.join(__dirname,'..');
     for(const item of batch.selectionAudit?.oldCandidateReview?.decisions||[])if(item.decision==='deferred')addProtectedText(item);
     for(const item of batch.items||[])addProtectedText(item);
   }
-  assert.ok(pendingRows.every(row=>fullSiteProtectedHashes.has(require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex'))||fs.existsSync(path.join(dir,row.file))),
-    'each pending sentence must be historically protected or have its deterministic exact-text file already present');
+  const fullSiteEligibleTexts=new Set(fullSiteEligibleRows.map(row=>row.text));
+  assert.ok(pendingRows.filter(row=>!fullSiteEligibleTexts.has(row.text)).every(row=>fullSiteProtectedHashes.has(require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex'))||fs.existsSync(path.join(dir,row.file))),
+    'each non-eligible pending sentence must be historically protected or have its deterministic exact-text file already present');
+  assert.ok(fullSiteEligibleRows.every(row=>!fullSiteProtectedHashes.has(require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex'))&&!fs.existsSync(path.join(dir,row.file))),
+    'each eligible pending sentence must be unprotected and lack an exact orphan audio file');
   const sentenceBatch034=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-034-us-grade-copy-corrections');
   const sentenceBatch035=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-035-us-grade-copy-correction-followup');
   assert.ok(sentenceBatch034,'batch 034 records twenty copy corrections and per-take audio decisions');
@@ -3777,15 +3780,48 @@ const dir=path.join(__dirname,'..');
   assert.equal(batch046Get.audioGenerated,false);
   console.log('✓ 例句批次 046：aggregate 重试通过自动门槛及用户人工听检后发布；Freudian 两次识别分歧隔离，stallion’s 发音未批准故未生成');
 
+  const backwardBatch047=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-047-us-grade-backward-correction');
+  assert.ok(backwardBatch047,'batch 047 records the first individually reviewed deferred-example correction and its new audio');
+  assert.equal(backwardBatch047.itemsConsidered,1);
+  assert.equal(backwardBatch047.eligibleRows,1);
+  assert.equal(backwardBatch047.clipsPublished,1);
+  assert.equal(backwardBatch047.items.length,1);
+  assert.equal(backwardBatch047.voice_id,'voice-00');
+  assert.equal(backwardBatch047.language,'en-US');
+  const backward047=backwardBatch047.items[0];
+  assert.equal(backward047.source,'us-grade:school-us6-backward');
+  assert.equal(backward047.text,'The athlete runs backward around the track.');
+  assert.equal(backward047.textSha256,'16cbb43ce30feea4124529f34d7e51ebfd7d0b197c55fed23f4e40ebf2af463a');
+  assert.equal(backward047.clip,'s-16cbb43ce30feea4');
+  assert.equal(backward047.bytes,21333);
+  assert.equal(backward047.sha256,'2d881523e7f9e36fb65eeff7ace576e7cfba4a66f890eaf9cf34d3224f94dccc');
+  assert.equal(backward047.ffmpegDecoded,true);
+  assert.equal(backward047.safe,true);
+  assert.equal(backward047.freePocketSphinxExactMatch,true);
+  assert.equal(backward047.freePocketSphinxHypothesis,'the athlete runs backward around the track');
+  assert.equal(recordings[backward047.text],backward047.clip);
+  assert.equal(backwardBatch047.audioVerification.individuallyHeardByHuman,true);
+  assert.equal(backwardBatch047.audioVerification.humanApprovedProductionMp3s,1);
+  assert.equal(backwardBatch047.humanListeningReview.decision,'approved');
+  assert.equal(backwardBatch047.humanListeningReview.approvedItems[0].sha256,backward047.sha256);
+  const backward047Bytes=fs.readFileSync(path.join(dir,'media/voice',`${backward047.clip}.mp3`));
+  assert.equal(backward047Bytes.length,backward047.bytes);
+  assert.equal(require('node:crypto').createHash('sha256').update(backward047Bytes).digest('hex'),backward047.sha256);
+  assert.ok(cached.includes(`./media/voice/${backward047.clip}.mp3`));
+  assert.ok(sentenceManifest.generatedBatches.flatMap(batch=>batch.selectionAudit?.oldCandidateReview?.decisions||[])
+    .some(item=>item.decision==='deferred'&&item.text==='The athlete runs backward quickly around.'),
+    'the old exact-text deferral remains in history; only the user-approved corrected text is released');
+  console.log('✓ 例句批次 047：backward 文案经用户确认修订，独立 MP3 通过自动检查和用户听检后发布；旧文 defer 保护保留');
+
   const uniqueUSExampleTexts=new Set(usExamples.map(word=>word.example.trim()));
   const unmappedUSExampleTexts=[...uniqueUSExampleTexts].filter(text=>!Object.hasOwn(recordings,text));
   assert.equal(uniqueUSExampleTexts.size,1942);
-  assert.equal(unmappedUSExampleTexts.length,243);
+  assert.equal(unmappedUSExampleTexts.length,242);
   const excludedUSExamples=unmappedUSExampleTexts.filter(text=>contentScreenExcludedTexts.includes(text));
   const recordableUnmappedUSExamples=unmappedUSExampleTexts.filter(text=>!contentScreenExcludedTexts.includes(text));
   assert.equal(excludedUSExamples.length,79);
-  assert.equal(recordableUnmappedUSExamples.length,164);
+  assert.equal(recordableUnmappedUSExamples.length,163);
   assert.ok(recordableUnmappedUSExamples.every(text=>pendingTexts.has(text)), 'every recordable unmapped US-grade example is queued for exact voice-00 recording');
   assert.ok(excludedUSExamples.every(text=>!pendingTexts.has(text)), 'content-screened examples are not offered for recording again');
-  console.log('✓ 19,297 条可录完整句中 19,127 条有 voice-00 录音，170 条待录；美国年级还缺 243 条例句，其中 79 条语音排除、164 条脚本待录；严格候选 0 条；471 个词典短语均有映射');
+  console.log('✓ 19,297 条可录完整句中 19,128 条有 voice-00 录音，169 条待录；美国年级还缺 242 条例句，其中 79 条语音排除、163 条可录待补；严格候选 0 条；471 个词典短语均有映射');
 })().catch(e=>{console.error(e);process.exitCode=1;});
