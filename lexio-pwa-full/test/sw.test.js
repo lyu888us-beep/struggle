@@ -516,6 +516,21 @@ vm.runInNewContext(source, ctx);
   }
   assert.equal(batch049Paths[0], './media/voice/s-52a107c14ecff4bb.mp3');
 
+  const batch050 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-050-us-grade-densely-correction');
+  assert.ok(batch050, 'batch 050 approved densely correction has an offline manifest');
+  assert.equal(batch050.items.length, 1);
+  assert.equal(batch050.clipsPublished, 1);
+  assert.equal(batch050.audioVerification.individuallyHeardByHuman, true);
+  assert.equal(batch050.humanListeningReview.decision, 'approved');
+  const batch050Paths = Array.from(vm.runInNewContext('sentenceBatch050Assets', ctx));
+  assert.equal(batch050Paths.length, 1, 'only the approved batch-050 densely MP3 is allowlisted');
+  assert.deepEqual(batch050Paths, batch050.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch050Paths) {
+    assert.ok(bulk.includes(url), `batch-050 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-050 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch050Paths[0], './media/voice/s-cd11f4f87451630c.mp3');
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');

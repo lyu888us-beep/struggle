@@ -72586,6 +72586,294 @@
           }
         ]
       }
+    },
+    {
+      "id": "sentence-batch-050-us-grade-densely-correction",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 1,
+      "eligibleRows": 1,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 1,
+      "decodedSourceClips": 1,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "One fresh standalone voice-00/en-US MP3 was generated from the exact user-approved correction; no previously generated take was reused.",
+      "groupCutMethod": "No grouped tracks or cuts; the final candidate was generated and validated as one complete utterance.",
+      "productionEncoding": "Direct speech-generator MP3 output; no post-processing, gain, or re-encoding.",
+      "sourceAudioGroups": [],
+      "groupReports": [],
+      "contentSafetyReview": {
+        "reviewed": 1,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "automatedKeywordFlagsAreSafetyVerdicts": false,
+        "moderationBlockedPhraseMatches": 0,
+        "decisions": [
+          {
+            "source": "us-grade:school-us6-densely",
+            "text": "Tall trees grow densely in the valley.",
+            "textSha256": "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7",
+            "decision": "cleared-for-recording",
+            "reason": "The user approved this neutral sentence; “densely” naturally modifies “grow” in a clear example of close growth, with no moderation exclusion or historical audio reused."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Fresh live US-grade --eligible JSONL after the user-approved source correction and content-version migration; the audit returned this single candidate.",
+        "wholeSitePendingRecordableSentences": 168,
+        "strictUSGradeCandidates": 1,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "us-grade:school-us6-densely"
+        ],
+        "selectedTextSha256": [
+          "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 0,
+          "held": 0,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 0,
+        "contentReview": [
+          {
+            "source": "us-grade:school-us6-densely",
+            "wordId": "school-us6-densely",
+            "text": "Tall trees grow densely in the valley.",
+            "textSha256": "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7",
+            "decision": "user-approved-corrected-source-text",
+            "reason": "The user approved “Tall trees grow densely in the valley.” as a natural en-US example for the adverb “densely”."
+          }
+        ],
+        "selectionNote": "The original sentence remains deferred in batch 022. Only this independently eligible, user-approved corrected text was generated and published; no protected recording was retried or reused."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "single-utterance-01",
+          "wordId": "school-us6-densely",
+          "source": "us-grade:school-us6-densely",
+          "text": "Tall trees grow densely in the valley.",
+          "textSha256": "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7",
+          "clip": "s-cd11f4f87451630c",
+          "sourceFile": ".tmp-voice/current-batch/densely-final.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/densely-final.mp3",
+          "productionMp3File": "media/voice/s-cd11f4f87451630c.mp3",
+          "appliedGainDb": 0,
+          "bytes": 18826,
+          "sha256": "6b47385148ba5edc413d71506afd767a71557dcd1b70ed7690d3cb80f327c792",
+          "decoded": true,
+          "durationSeconds": 2.2988125,
+          "peakSample": 25874,
+          "rms": 3285.0655371088064,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "tall",
+            "trees",
+            "grow",
+            "densely",
+            "in",
+            "the",
+            "valley"
+          ],
+          "expectedTokens": [
+            "tall",
+            "trees",
+            "grow",
+            "densely",
+            "in",
+            "the",
+            "valley"
+          ],
+          "alignmentMethod": "PocketSphinx JSGF constrained exact token sequence followed by independent set_align_text word-level alignment; both token sequences matched the complete approved text.",
+          "unconstrainedPocketSphinxHypothesis": "tall trees grow densely in the valley",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionAcceptedTokenOrders": [
+            [
+              "tall",
+              "trees",
+              "grow",
+              "densely",
+              "in",
+              "the",
+              "valley"
+            ]
+          ],
+          "basicAudioMetricsPassed": true,
+          "missingApprovedCmuPronunciationTokens": [],
+          "uniqueSha256": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or re-encoding",
+          "sourceOrigin": "generated-this-batch",
+          "publicationAllowed": true,
+          "publicationBlocker": null,
+          "decision": "approved-after-automated-and-human-review",
+          "finalMp3Attempt": {
+            "file": "media/voice/s-cd11f4f87451630c.mp3",
+            "bytes": 18826,
+            "sha256": "6b47385148ba5edc413d71506afd767a71557dcd1b70ed7690d3cb80f327c792",
+            "decoded": true,
+            "durationSeconds": 2.2988125,
+            "peakSample": 25874,
+            "rms": 3285.0655371088064,
+            "constrainedExactTokenOrderMatched": true,
+            "alignedTokens": [
+              "tall",
+              "trees",
+              "grow",
+              "densely",
+              "in",
+              "the",
+              "valley"
+            ],
+            "expectedTokens": [
+              "tall",
+              "trees",
+              "grow",
+              "densely",
+              "in",
+              "the",
+              "valley"
+            ],
+            "freePocketSphinxHypothesis": "tall trees grow densely in the valley",
+            "freeRecognitionTokens": [
+              "tall",
+              "trees",
+              "grow",
+              "densely",
+              "in",
+              "the",
+              "valley"
+            ],
+            "freeRecognitionMatched": true,
+            "freeRecognitionAcceptedTokenOrders": [
+              [
+                "tall",
+                "trees",
+                "grow",
+                "densely",
+                "in",
+                "the",
+                "valley"
+              ]
+            ],
+            "basicAudioMetricsPassed": true,
+            "missingApprovedCmuPronunciationTokens": []
+          }
+        }
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us6-densely",
+          "wordId": "school-us6-densely",
+          "text": "Tall trees grow densely in the valley.",
+          "textSha256": "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7",
+          "clip": "s-cd11f4f87451630c",
+          "file": "s-cd11f4f87451630c.mp3",
+          "bytes": 18826,
+          "sha256": "6b47385148ba5edc413d71506afd767a71557dcd1b70ed7690d3cb80f327c792",
+          "alignedTokens": 7,
+          "alignment": "PocketSphinx constrained exact token sequence; final MP3 independently decoded, word-aligned, freely recognized, and manually approved by the user.",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "tall trees grow densely in the valley",
+          "freeRecognitionAcceptedTokenOrders": [
+            [
+              "tall",
+              "trees",
+              "grow",
+              "densely",
+              "in",
+              "the",
+              "valley"
+            ]
+          ],
+          "group": null,
+          "sourceTrack": 1,
+          "sourceFile": ".tmp-voice/current-batch/densely-final.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/densely-final.mp3",
+          "productionMp3File": "media/voice/s-cd11f4f87451630c.mp3",
+          "appliedGainDb": 0,
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or re-encoding",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 2.2988125,
+          "durationSeconds": 2.2988125,
+          "peakSample": 25874,
+          "rms": 3285.0655371088064,
+          "unconstrainedRecognition": "tall trees grow densely in the valley",
+          "manuallyHeardByUser": true
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 1,
+        "pocketsphinxExactWordOrderAligned": 1,
+        "uniqueFileSha256": 1,
+        "unconstrainedPocketSphinxTranscriptsMatched": 1,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 0,
+        "exactSourceTrackWordOrderMatched": 0,
+        "sourceUnconstrainedRecognitionMatched": 0,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 1,
+        "directGeneratedMp3sDecoded": 1,
+        "directGeneratedMp3sConstrainedAligned": 1,
+        "directGeneratedMp3sFreeRecognized": 1,
+        "recognizerDisagreementCandidatesHeld": 0,
+        "finalMp3CandidatesEncoded": 1,
+        "finalMp3sDecoded": 1,
+        "finalMp3sPassingConstrainedAlignment": 1,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding; direct MP3 decoded at 16 kHz, constrained-aligned, independently freely recognized, and checked for duration, peak, and RMS.",
+        "totalPublishedBytes": 18826,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "Manual playback of the exact generated MP3 in the Arena file viewer, followed by the user’s explicit approval.",
+        "scope": "published-production-mp3-only; unpublished/held attempts are not approved by this review.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "us-grade:school-us6-densely",
+            "text": "Tall trees grow densely in the valley.",
+            "textSha256": "cd11f4f87451630c029c43822aeac63b9aebbdbd08b26e701f55ead4f1e66fa7",
+            "clip": "s-cd11f4f87451630c",
+            "file": "s-cd11f4f87451630c.mp3",
+            "bytes": 18826,
+            "sha256": "6b47385148ba5edc413d71506afd767a71557dcd1b70ed7690d3cb80f327c792",
+            "decision": "approved",
+            "notes": "The user confirmed the spoken text matches “Tall trees grow densely in the valley.” and that pronunciation and audio quality are acceptable."
+          }
+        ]
+      }
     }
   ]
 }
