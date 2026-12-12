@@ -72874,6 +72874,310 @@
           }
         ]
       }
+    },
+    {
+      "id": "sentence-batch-051-us-grade-dominate-correction",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 1,
+      "eligibleRows": 1,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 1,
+      "decodedSourceClips": 1,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "One fresh standalone voice-00/en-US MP3 was generated from the exact user-approved correction; no previously generated take was reused.",
+      "groupCutMethod": "No grouped tracks or cuts; the final candidate was generated and validated as one complete utterance.",
+      "productionEncoding": "Direct speech-generator MP3 output; no post-processing, gain, or re-encoding.",
+      "sourceAudioGroups": [],
+      "groupReports": [],
+      "contentSafetyReview": {
+        "reviewed": 1,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "automatedKeywordFlagsAreSafetyVerdicts": false,
+        "moderationBlockedPhraseMatches": 0,
+        "decisions": [
+          {
+            "source": "us-grade:school-us6-dominate",
+            "text": "The old castle dominates the valley from its hilltop.",
+            "textSha256": "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038",
+            "decision": "cleared-for-recording",
+            "reason": "The user approved this neutral, age-appropriate sentence; “dominates” describes the castle overlooking the valley from a height, matching the gloss, with no moderation exclusion or historical audio reused."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Fresh live US-grade --eligible JSONL after the user-approved source correction and content-version migration; the audit returned this single candidate.",
+        "wholeSitePendingRecordableSentences": 167,
+        "strictUSGradeCandidates": 1,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "us-grade:school-us6-dominate"
+        ],
+        "selectedTextSha256": [
+          "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 0,
+          "held": 0,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 0,
+        "contentReview": [
+          {
+            "source": "us-grade:school-us6-dominate",
+            "wordId": "school-us6-dominate",
+            "text": "The old castle dominates the valley from its hilltop.",
+            "textSha256": "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038",
+            "decision": "user-approved-corrected-source-text",
+            "reason": "The user approved “The old castle dominates the valley from its hilltop.” as a neutral en-US example for “dominate,” matching the gloss “To overlook from a height.”"
+          }
+        ],
+        "selectionNote": "The original example remains deferred in batch 022. Only this independently eligible, user-approved corrected text was generated and published; no protected recording was retried or reused."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "single-utterance-01",
+          "wordId": "school-us6-dominate",
+          "source": "us-grade:school-us6-dominate",
+          "text": "The old castle dominates the valley from its hilltop.",
+          "textSha256": "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038",
+          "clip": "s-dc38d86bf0f73b7e",
+          "sourceFile": ".tmp-voice/current-batch/dominate-final.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/dominate-final.mp3",
+          "productionMp3File": "media/voice/s-dc38d86bf0f73b7e.mp3",
+          "appliedGainDb": 0,
+          "bytes": 26140,
+          "sha256": "7c3e16b06e6bb63e7ec2854dea4a5a1781d2fe734a8e169879fc3f51c1a28395",
+          "decoded": true,
+          "durationSeconds": 3.19275,
+          "peakSample": 24758,
+          "rms": 3237.3121279689362,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "the",
+            "old",
+            "castle",
+            "dominates",
+            "the",
+            "valley",
+            "from",
+            "its",
+            "hilltop"
+          ],
+          "expectedTokens": [
+            "the",
+            "old",
+            "castle",
+            "dominates",
+            "the",
+            "valley",
+            "from",
+            "its",
+            "hilltop"
+          ],
+          "alignmentMethod": "PocketSphinx JSGF constrained exact token sequence followed by separate set_align_text word-level alignment; both word sequences matched the complete approved text.",
+          "unconstrainedPocketSphinxHypothesis": "the old castle dominates the valley from its hilltop",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionAcceptedTokenOrders": [
+            [
+              "the",
+              "old",
+              "castle",
+              "dominates",
+              "the",
+              "valley",
+              "from",
+              "its",
+              "hilltop"
+            ]
+          ],
+          "basicAudioMetricsPassed": true,
+          "missingApprovedCmuPronunciationTokens": [],
+          "uniqueSha256": true,
+          "safeCutsVerified": true,
+          "boundaryAudit": [],
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or re-encoding",
+          "sourceOrigin": "generated-this-batch",
+          "publicationAllowed": true,
+          "publicationBlocker": null,
+          "decision": "approved-after-automated-and-human-review",
+          "finalMp3Attempt": {
+            "file": "media/voice/s-dc38d86bf0f73b7e.mp3",
+            "bytes": 26140,
+            "sha256": "7c3e16b06e6bb63e7ec2854dea4a5a1781d2fe734a8e169879fc3f51c1a28395",
+            "decoded": true,
+            "durationSeconds": 3.19275,
+            "peakSample": 24758,
+            "rms": 3237.3121279689362,
+            "constrainedExactTokenOrderMatched": true,
+            "alignedTokens": [
+              "the",
+              "old",
+              "castle",
+              "dominates",
+              "the",
+              "valley",
+              "from",
+              "its",
+              "hilltop"
+            ],
+            "expectedTokens": [
+              "the",
+              "old",
+              "castle",
+              "dominates",
+              "the",
+              "valley",
+              "from",
+              "its",
+              "hilltop"
+            ],
+            "freePocketSphinxHypothesis": "the old castle dominates the valley from its hilltop",
+            "freeRecognitionTokens": [
+              "the",
+              "old",
+              "castle",
+              "dominates",
+              "the",
+              "valley",
+              "from",
+              "its",
+              "hilltop"
+            ],
+            "freeRecognitionMatched": true,
+            "freeRecognitionAcceptedTokenOrders": [
+              [
+                "the",
+                "old",
+                "castle",
+                "dominates",
+                "the",
+                "valley",
+                "from",
+                "its",
+                "hilltop"
+              ]
+            ],
+            "basicAudioMetricsPassed": true,
+            "missingApprovedCmuPronunciationTokens": []
+          }
+        }
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us6-dominate",
+          "wordId": "school-us6-dominate",
+          "text": "The old castle dominates the valley from its hilltop.",
+          "textSha256": "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038",
+          "clip": "s-dc38d86bf0f73b7e",
+          "file": "s-dc38d86bf0f73b7e.mp3",
+          "bytes": 26140,
+          "sha256": "7c3e16b06e6bb63e7ec2854dea4a5a1781d2fe734a8e169879fc3f51c1a28395",
+          "alignedTokens": 9,
+          "alignment": "PocketSphinx constrained exact token sequence and separate word-level alignment; final MP3 independently decoded, freely recognized, and manually approved by the user.",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "the old castle dominates the valley from its hilltop",
+          "freeRecognitionAcceptedTokenOrders": [
+            [
+              "the",
+              "old",
+              "castle",
+              "dominates",
+              "the",
+              "valley",
+              "from",
+              "its",
+              "hilltop"
+            ]
+          ],
+          "group": null,
+          "sourceTrack": 1,
+          "sourceFile": ".tmp-voice/current-batch/dominate-final.mp3",
+          "generatedSourceFile": ".tmp-voice/current-batch/dominate-final.mp3",
+          "productionMp3File": "media/voice/s-dc38d86bf0f73b7e.mp3",
+          "appliedGainDb": 0,
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or re-encoding",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 3.19275,
+          "durationSeconds": 3.19275,
+          "peakSample": 24758,
+          "rms": 3237.3121279689362,
+          "unconstrainedRecognition": "the old castle dominates the valley from its hilltop",
+          "manuallyHeardByUser": true
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 1,
+        "pocketsphinxExactWordOrderAligned": 1,
+        "uniqueFileSha256": 1,
+        "unconstrainedPocketSphinxTranscriptsMatched": 1,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 0,
+        "exactSourceTrackWordOrderMatched": 0,
+        "sourceUnconstrainedRecognitionMatched": 0,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 1,
+        "directGeneratedMp3sDecoded": 1,
+        "directGeneratedMp3sConstrainedAligned": 1,
+        "directGeneratedMp3sFreeRecognized": 1,
+        "recognizerDisagreementCandidatesHeld": 0,
+        "finalMp3CandidatesEncoded": 1,
+        "finalMp3sDecoded": 1,
+        "finalMp3sPassingConstrainedAlignment": 1,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding; direct MP3 decoded at 16 kHz, constrained-aligned, independently word-aligned, freely recognized, and checked for duration, peak, and RMS.",
+        "totalPublishedBytes": 26140,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "Manual playback of the exact generated MP3 in the Arena file viewer, followed by the user’s explicit approval.",
+        "scope": "published-production-mp3-only; unpublished/held attempts are not approved by this review.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "us-grade:school-us6-dominate",
+            "text": "The old castle dominates the valley from its hilltop.",
+            "textSha256": "dc38d86bf0f73b7edda41dfafd77a26435f6bb6d22588413798688ebabbb0038",
+            "clip": "s-dc38d86bf0f73b7e",
+            "file": "s-dc38d86bf0f73b7e.mp3",
+            "bytes": 26140,
+            "sha256": "7c3e16b06e6bb63e7ec2854dea4a5a1781d2fe734a8e169879fc3f51c1a28395",
+            "decision": "approved",
+            "notes": "The user confirmed the spoken text matches “The old castle dominates the valley from its hilltop.” and that pronunciation and audio quality are acceptable."
+          }
+        ]
+      }
     }
   ]
 }
