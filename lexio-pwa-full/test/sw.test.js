@@ -491,6 +491,31 @@ vm.runInNewContext(source, ctx);
   }
   assert.equal(batch047Paths[0], './media/voice/s-16cbb43ce30feea4.mp3');
 
+  const batch048 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-048-us-grade-cascade-initial-correction-held');
+  assert.ok(batch048, 'batch 048 cascade attempts held for recognition disagreement are recorded');
+  assert.equal(batch048.items.length, 0);
+  assert.equal(batch048.clipsPublished, 0);
+  assert.equal(batch048.heldRows.count, 1);
+  const batch048HeldPath = `./media/voice/s-${batch048.heldRows.items[0].textSha256.slice(0, 16)}.mp3`;
+  assert.ok(!bulk.includes(batch048HeldPath), 'batch-048 held cascade candidate must not be warmed offline');
+  assert.ok(!fs.existsSync(path.join(__dirname, '..', batch048HeldPath)), 'batch-048 held cascade MP3 must not be published');
+
+  const batch049 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-049-us-grade-cascade-approved-rewrite');
+  assert.ok(batch049, 'batch 049 approved cascade rewrite has an offline manifest');
+  assert.equal(batch049.items.length, 1);
+  assert.equal(batch049.clipsPublished, 1);
+  assert.equal(batch049.audioVerification.individuallyHeardByHuman, true);
+  assert.equal(batch049.audioVerification.humanApprovedProductionMp3s, 1);
+  assert.equal(batch049.humanListeningReview.decision, 'approved');
+  const batch049Paths = Array.from(vm.runInNewContext('sentenceBatch049Assets', ctx));
+  assert.equal(batch049Paths.length, 1, 'only the user-approved batch-049 cascade MP3 is allowlisted');
+  assert.deepEqual(batch049Paths, batch049.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch049Paths) {
+    assert.ok(bulk.includes(url), `batch-049 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-049 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch049Paths[0], './media/voice/s-52a107c14ecff4bb.mp3');
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');

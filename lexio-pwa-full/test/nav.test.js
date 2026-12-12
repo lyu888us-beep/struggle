@@ -1453,7 +1453,7 @@ function animClean() {
       `before=${chineseBefore} after=${chineseAfter}`);
     const version = (pageHtml.match(/BUNDLED_CONTENT_VERSION\s*=\s*'([^']+)'/) || [])[1];
     check('内容版本号已递增，老客户端会触发这次迁移',
-      version === 'school-grades-2026-11-v15', String(version));
+      version === 'school-grades-2026-11-v16', String(version));
 
     const explicitMigrations = bundled.metadata.exampleTextMigrations || {};
     const migrationEntries = Object.entries(explicitMigrations);
@@ -1549,14 +1549,15 @@ function animClean() {
       'school-us6-downfall': ["The city's downfall was caused by war.", "The company's downfall began after years of poor decisions."],
       'school-us7-suspicious': ['The stranger looks very suspicious.', 'The suspicious package was reported to airport security.'],
       'school-us6-backward': ['The athlete runs backward quickly around.', 'The athlete runs backward around the track.'],
+      'school-us6-cascade': ['The hikers watched the cascade from upstairs.', 'Water flowed over the rocks in a small cascade.'],
     };
     const reviewedGradeCorrectionsMatch = Object.entries(reviewedGradeExamples).every(([id, [from, to]]) => {
       const word = bundledById.get(id), migration = explicitMigrations[id];
       return word?.example === to && word?.exampleSource === 'Lexio · 例句复核' &&
         migration?.from === from && migration?.to === to;
     });
-    check('51 条美国年级例句经人工文字复核，修正自然度/语法/语义并保留精确旧文迁移',
-      Object.keys(reviewedGradeExamples).length === 51 && reviewedGradeCorrectionsMatch);
+    check('52 条美国年级例句经人工文字复核，修正自然度/语法/语义并保留精确旧文迁移',
+      Object.keys(reviewedGradeExamples).length === 52 && reviewedGradeCorrectionsMatch);
 
     const gradeBundleRow=bundledById.get(usGradeWords[0].id);
     const oldEnglishMeaningInstall=[normalize({...gradeBundleRow,meaning:gradeBundleRow.meaningEn})];
@@ -1614,8 +1615,8 @@ function animClean() {
       migratedRewrite[index]?.id === id && migratedRewrite[index]?.example === migration.to &&
       migratedRewrite[index]?.exampleTranslation === (bundledById.get(id)?.exampleTranslation || '')
     );
-    check('866 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
-      migrationEntries.length === 866 && migrationEntries.length === 815 + Object.keys(reviewedGradeExamples).length && everyRewriteMigrated && !!migrationPersisted,
+    check('867 条精确例句迁移按词条 ID 生效，并隐藏旧译文',
+      migrationEntries.length === 867 && migrationEntries.length === 815 + Object.keys(reviewedGradeExamples).length && everyRewriteMigrated && !!migrationPersisted,
       `entries=${migrationEntries.length} migrated=${migratedRewrite.filter((record,index)=>record?.id===migrationEntries[index]?.[0] && record?.example===migrationEntries[index]?.[1].to && record?.exampleTranslation===(bundledById.get(migrationEntries[index]?.[0])?.exampleTranslation||'')).length}`);
 
     const explicitWordFieldMigrations = bundled.metadata.wordFieldMigrations || {};
