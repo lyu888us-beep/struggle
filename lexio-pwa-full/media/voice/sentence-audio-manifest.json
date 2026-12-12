@@ -73771,6 +73771,303 @@
           }
         ]
       }
+    },
+    {
+      "id": "sentence-batch-054-us-grade-lightly-user-selected-fresh-take",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 1,
+      "eligibleRows": 0,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 2,
+      "decodedSourceClips": 2,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "The user authorized one-by-one reconsideration of this exact historically protected example. Two fresh standalone voice-00/en-US MP3 attempts were generated; the user listened to both and chose the first exact hash. No prior batch-016/036 audio was reused.",
+      "groupCutMethod": "No grouped tracks or cuts; both attempts were generated and validated as complete standalone utterances.",
+      "productionEncoding": "The exact user-selected first MP3 was copied byte-for-byte to production; no post-processing, gain adjustment, cuts, or re-encoding.",
+      "sourceAudioGroups": [],
+      "groupReports": [],
+      "contentSafetyReview": {
+        "reviewed": 1,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "automatedKeywordFlagsAreSafetyVerdicts": false,
+        "moderationBlockedPhraseMatches": 0,
+        "decisions": [
+          {
+            "source": "us-grade:school-us4-lightly",
+            "wordId": "school-us4-lightly",
+            "text": "They play lightly.",
+            "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+            "decision": "existing-exact-source-text-reconsidered-by-user",
+            "reason": "The sentence text was not changed; the user explicitly authorized a new standalone attempt for this exact protected row and selected the first fresh take."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Exact US-grade pending JSONL; the strict --eligible queue returned zero because this row retained batch-016 skipped and batch-036 held protection. The user explicitly authorized one-by-one fresh reconsideration.",
+        "wholeSitePendingRecordableSentences": 165,
+        "strictUSGradeCandidates": 0,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "us-grade:school-us4-lightly"
+        ],
+        "selectedTextSha256": [
+          "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 1,
+          "held": 1,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 1,
+        "priorHeldAudioReused": false,
+        "userAuthorizedFreshAttempts": 2,
+        "userSelectedCandidateSha256": "4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03",
+        "userRejectedCandidateSha256": "7b08bc94d978fb0d0bbb847d80c2b1ff0a33a13291910bde88012b33220ebe31",
+        "selectionNote": "The user explicitly chose the first new take as better and said to continue with it, not the second. The selected exact MP3 is SHA-256 4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03. Its constrained recognition and forced alignment match the exact sentence, but unconstrained PocketSphinx returned \"a play lightly\"; this disagreement was disclosed to the user before the user made the selection. Batch-016/036 audio remains prohibited from reuse."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "fresh-standalone-attempt-01",
+          "wordId": "school-us4-lightly",
+          "source": "us-grade:school-us4-lightly",
+          "text": "They play lightly.",
+          "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+          "clip": "s-2e3ad30f11d5d249",
+          "sourceFile": ".tmp-voice/lightly-fresh.mp3",
+          "generatedSourceFile": ".tmp-voice/lightly-fresh.mp3",
+          "productionMp3File": "media/voice/s-2e3ad30f11d5d249.mp3",
+          "bytes": 11302,
+          "sha256": "4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03",
+          "decoded": true,
+          "durationSeconds": 1.358375,
+          "peakSample": 20390,
+          "rms": 3230.0731692994586,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "they",
+            "play",
+            "lightly"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "a play lightly",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 1,
+          "decision": "selected-and-user-approved-with-free-recognition-disagreement-disclosed",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "publishedMp3File": "media/voice/s-2e3ad30f11d5d249.mp3",
+          "publishedMp3Bytes": 11302,
+          "publishedMp3Sha256": "4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03",
+          "publishedMp3Decoded": true,
+          "publishedMp3ExactTokenSequenceMatched": true,
+          "publishedMp3FreePocketSphinxHypothesis": "a play lightly",
+          "publishedMp3FreePocketSphinxExactMatch": false,
+          "publishedMp3BasicAudioMetricsPassed": true,
+          "publishedMp3PeakSample": 20390,
+          "publishedMp3Rms": 3230.0731692994586,
+          "publishedMp3DurationSeconds": 1.358375,
+          "publishedMp3FreeRecognitionOrthographicNormalizationUsed": false,
+          "textWasEdited": false,
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "skipped",
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-016-us-grade-examples",
+                "reason": "unsafe-boundary"
+              },
+              {
+                "batchId": "sentence-batch-036-us-grade-examples",
+                "reason": "historical-skip-protection-no-publication"
+              }
+            ]
+          },
+          "userSelectionOverride": {
+            "applied": true,
+            "reason": "The user listened to both fresh attempts, explicitly chose this first exact MP3 as better, and rejected the second attempt after the free-recognition disagreement was disclosed.",
+            "freeRecognitionDisagreementAcknowledged": true
+          },
+          "publicationAllowed": true,
+          "publicationBlocker": "none-after-explicit-user-selection"
+        },
+        {
+          "index": 2,
+          "attemptId": "fresh-standalone-attempt-02",
+          "wordId": "school-us4-lightly",
+          "source": "us-grade:school-us4-lightly",
+          "text": "They play lightly.",
+          "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+          "clip": "s-2e3ad30f11d5d249",
+          "sourceFile": ".tmp-voice/lightly-fresh-attempt-02.mp3",
+          "generatedSourceFile": ".tmp-voice/lightly-fresh-attempt-02.mp3",
+          "productionMp3File": null,
+          "bytes": 11302,
+          "sha256": "7b08bc94d978fb0d0bbb847d80c2b1ff0a33a13291910bde88012b33220ebe31",
+          "decoded": true,
+          "durationSeconds": 1.358375,
+          "peakSample": 21678,
+          "rms": 3307.2338993435787,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "they",
+            "play",
+            "lightly"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "they play lightly",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "rejected-by-user-not-published-not-mapped-not-cached",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "publishedMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "userReviewedAndRejected": true,
+          "reuseGeneratedTakeProhibited": true
+        }
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us4-lightly",
+          "wordId": "school-us4-lightly",
+          "text": "They play lightly.",
+          "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+          "clip": "s-2e3ad30f11d5d249",
+          "file": "s-2e3ad30f11d5d249.mp3",
+          "bytes": 11302,
+          "sha256": "4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03",
+          "alignedTokens": 3,
+          "alignment": "PocketSphinx constrained exact-token grammar and separate three-word alignment; MP3 decoded and audio levels checked. The user selected this exact take after hearing both fresh attempts.",
+          "ffmpegDecoded": true,
+          "safe": true,
+          "freePocketSphinxExactMatch": false,
+          "freePocketSphinxHypothesis": "a play lightly",
+          "freeRecognitionAcceptedTokenOrders": [],
+          "group": null,
+          "sourceTrack": 1,
+          "sourceFile": ".tmp-voice/lightly-fresh.mp3",
+          "generatedSourceFile": ".tmp-voice/lightly-fresh.mp3",
+          "productionMp3File": "media/voice/s-2e3ad30f11d5d249.mp3",
+          "appliedGainDb": 0,
+          "sourcePart": "standalone-generated-MP3; no concatenation, cuts, text edits, gain, or re-encoding",
+          "sourceStartSeconds": 0,
+          "sourceEndSeconds": 1.358375,
+          "durationSeconds": 1.358375,
+          "peakSample": 20390,
+          "rms": 3230.0731692994586,
+          "unconstrainedRecognition": "a play lightly",
+          "manuallyHeardByUser": true,
+          "userApprovedDespiteFreeRecognitionDisagreement": true,
+          "selectedOverAttemptSha256": "7b08bc94d978fb0d0bbb847d80c2b1ff0a33a13291910bde88012b33220ebe31"
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 1,
+        "items": [
+          {
+            "wordId": "school-us4-lightly",
+            "text": "They play lightly.",
+            "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+            "clip": "s-2e3ad30f11d5d249",
+            "reason": "Second fresh attempt was explicitly rejected by the user; it remains unpublished, unmapped, and uncached.",
+            "bytes": 11302,
+            "sha256": "7b08bc94d978fb0d0bbb847d80c2b1ff0a33a13291910bde88012b33220ebe31",
+            "unconstrainedPocketSphinxHypothesis": "they play lightly",
+            "decision": "user-rejected-alternate-take-no-publication",
+            "reuseGeneratedTakeProhibited": true
+          }
+        ]
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 2,
+        "pocketsphinxExactWordOrderAligned": 2,
+        "uniqueFileSha256": 2,
+        "unconstrainedPocketSphinxTranscriptsMatched": 1,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 2,
+        "exactSourceTrackWordOrderMatched": 2,
+        "sourceUnconstrainedRecognitionMatched": 1,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 2,
+        "directGeneratedMp3sDecoded": 2,
+        "directGeneratedMp3sConstrainedAligned": 2,
+        "directGeneratedMp3sFreeRecognized": 2,
+        "recognizerDisagreementCandidatesHeld": 0,
+        "unconstrainedRecognitionDisagreements": 1,
+        "freeRecognitionDisagreementExplicitlyOverriddenByUserSelection": 1,
+        "finalMp3CandidatesEncoded": 2,
+        "finalMp3sDecoded": 2,
+        "finalMp3sPassingConstrainedAlignment": 2,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding; both MP3s decoded at 16 kHz, constrained-aligned, word-aligned, freely recognized, and checked for duration, peak, and RMS. The selected first take did not match the unconstrained transcript; the user was told and selected it explicitly.",
+        "totalPublishedBytes": 11302,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "The user listened to the exact first MP3 and the second fresh attempt in the Arena viewer, then explicitly selected the first take as better.",
+        "scope": "published-production-mp3-only; the second fresh attempt and all earlier held attempts remain unapproved and unpublished.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "us-grade:school-us4-lightly",
+            "text": "They play lightly.",
+            "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+            "clip": "s-2e3ad30f11d5d249",
+            "file": "s-2e3ad30f11d5d249.mp3",
+            "bytes": 11302,
+            "sha256": "4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03",
+            "decision": "approved",
+            "notes": "The user explicitly chose this first fresh take as better and instructed to continue with it, not the second. The unconstrained PocketSphinx result \"a play lightly\" had been disclosed; constrained exact-token recognition and forced alignment matched \"they play lightly\". This approval does not claim the unconstrained recognizer passed."
+          }
+        ],
+        "rejectedItems": [
+          {
+            "source": "us-grade:school-us4-lightly",
+            "text": "They play lightly.",
+            "textSha256": "2e3ad30f11d5d249aa051d882e5d227a8bc45d68098247141d55c65ee7f8d93e",
+            "clip": "s-2e3ad30f11d5d249",
+            "bytes": 11302,
+            "sha256": "7b08bc94d978fb0d0bbb847d80c2b1ff0a33a13291910bde88012b33220ebe31",
+            "decision": "rejected-by-user-not-published"
+          }
+        ]
+      }
     }
   ]
 }

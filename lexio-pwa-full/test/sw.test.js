@@ -278,10 +278,25 @@ vm.runInNewContext(source, ctx);
   assert.equal(batch036.clipsPublished, 0);
   assert.equal(batch036.heldRows.count, 10);
   assert.equal(batch036.audioVerification.productionMp3sPublished, 0);
+  const batch054FreshLightly = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-054-us-grade-lightly-user-selected-fresh-take');
+  assert.ok(batch054FreshLightly, 'batch 054 is the only separately authorized reconsideration of a batch-036 held text');
+  assert.equal(batch054FreshLightly.selectionAudit.priorHeldAudioReused, false);
+  assert.equal(batch054FreshLightly.items[0].sha256, '4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03');
   for (const held of batch036.heldRows.items) {
     const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
-    assert.ok(!bulk.includes(heldPath), `historically protected batch-036 audio must not enter offline assets: ${held.wordId}`);
-    assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `historically protected batch-036 MP3 must not be published: ${held.wordId}`);
+    if (held.wordId === 'school-us4-lightly') {
+      const oldTrack = batch036.sourceTrackReports.find(track => track.wordId === held.wordId);
+      assert.equal(held.reuseGeneratedTakeProhibited, true);
+      assert.equal(oldTrack.published, 0);
+      assert.ok(bulk.includes(heldPath), 'the deterministic lightly URL is allowlisted only for the distinct batch-054 take');
+      const currentBytes = fs.readFileSync(path.join(__dirname, '..', heldPath));
+      const currentHash = require('node:crypto').createHash('sha256').update(currentBytes).digest('hex');
+      assert.equal(currentHash, batch054FreshLightly.items[0].sha256, 'the cached URL resolves to the exact user-selected batch-054 bytes');
+      assert.notEqual(currentHash, oldTrack.finalMp3Attempt.sha256, 'the historically protected batch-036 MP3 was not published or reused');
+    } else {
+      assert.ok(!bulk.includes(heldPath), `historically protected batch-036 audio must not enter offline assets: ${held.wordId}`);
+      assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `historically protected batch-036 MP3 must not be published: ${held.wordId}`);
+    }
   }
 
   const batch037 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-037-us-grade-example-backfill');
@@ -559,6 +574,20 @@ vm.runInNewContext(source, ctx);
     assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-053 offline asset is missing: ${url}`);
   }
   assert.equal(batch053Paths[0], './media/voice/s-353a953d9e44faf2.mp3');
+
+  const batch054 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-054-us-grade-lightly-user-selected-fresh-take');
+  assert.ok(batch054, 'batch 054 exact user-selected lightly take has an offline manifest');
+  assert.equal(batch054.items.length, 1);
+  assert.equal(batch054.clipsPublished, 1);
+  assert.equal(batch054.items[0].sha256, '4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03');
+  const batch054Paths = Array.from(vm.runInNewContext('sentenceBatch054Assets', ctx));
+  assert.equal(batch054Paths.length, 1, 'only the exact user-selected batch-054 MP3 is allowlisted');
+  assert.deepEqual(batch054Paths, batch054.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch054Paths) {
+    assert.ok(bulk.includes(url), `batch-054 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-054 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch054Paths[0], './media/voice/s-2e3ad30f11d5d249.mp3');
 
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
