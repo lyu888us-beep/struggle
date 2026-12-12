@@ -1442,6 +1442,10 @@ const sentenceBatch054Assets=[
   "s-2e3ad30f11d5d249"
 ].map(n=>'./media/voice/'+n+'.mp3');
 bulkAssets.push(...sentenceBatch054Assets);
+const sentenceBatch055Assets=[
+  "s-29ecd346e21a5874"
+].map(n=>'./media/voice/'+n+'.mp3');
+bulkAssets.push(...sentenceBatch055Assets);
 const allowedBulkAssets=new Set(bulkAssets);
 const inFlightAssets=new Map();
 async function localAsset(path){

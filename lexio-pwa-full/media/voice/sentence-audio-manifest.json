@@ -74068,6 +74068,979 @@
           }
         ]
       }
+    },
+    {
+      "id": "sentence-batch-055-full-pending-manifest-user-selected-take-10",
+      "sourcePack": "full-sentence-pending",
+      "itemsConsidered": 1,
+      "eligibleRows": 0,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 10,
+      "decodedSourceClips": 10,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "Ten fresh standalone MP3 attempts were generated independently with the previously user-selected Arena speech-generation voice voice-03 (en-US) for one historically held exact sentence; there was no concatenation, segmentation, editing, gain adjustment, or re-encoding. The user listened to candidate 10 in the Arena viewer and approved only that exact take. The manifest voice_id retains the project audio-catalog label voice-00; speechGenerationVoiceId records the Arena generation speaker voice-03 separately.",
+      "productionEncoding": "The exact user-approved MP3 was copied byte-for-byte from the ignored staging file; no re-encoding or gain adjustment.",
+      "sourceAudioGroups": [],
+      "contentSafetyReview": {
+        "candidateSentencesReviewed": 1,
+        "newCandidatesCleared": 0,
+        "excludedCandidates": 0,
+        "protectedPriorExclusionsRetried": 0,
+        "individualTextDecisions": [
+          {
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "decision": "previously-cleared-neutral-sentence; one-by-one fresh retake only",
+            "reason": "Batch 045 had already cleared this neutral literary sentence; its earlier audio remains held."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Fresh node scripts/voice-queue.mjs --pending snapshot; this exact text was pending but protected by batch 045. The strict --eligible queue returned zero; the user authorized only this one fresh reconsideration.",
+        "wholeSitePendingRecordableSentencesBeforeSelection": 164,
+        "strictFullSiteCandidates": 0,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "cet6:manifest"
+        ],
+        "selectedTextSha256": [
+          "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 0,
+          "held": 1,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 1,
+        "priorHeldAudioReused": false,
+        "freshAttemptsForSingleSentence": 10,
+        "freeRecognitionExactAttempts": 4,
+        "userSelectedCandidateSha256": "962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0",
+        "userUnselectedCandidateSha256": [
+          "433af16485d20f43ddabc8ad1f803de30e0029aa55a28927230ecff5df048ddb",
+          "5172543f334c4a7032cf981d5288104576f20d44674f92b5b457260c254dd37a",
+          "4af77cda2297963d596643208450d8910b9579153d171c6372af67ad3f55767b",
+          "6e360eaa7b611169d1dab137d61d4b67205adf9d2a33f77eaa33439d478298c3",
+          "7381b6d9616d83e28b216dc1fc400c36b29f842a0faf0461c18689e0309fef74",
+          "ba2e304b254452b3c520be7f8fa8353e450b18bef9dcf5028c20c8fbc2b1651e",
+          "54e9fe21be486e1dcae4d27a825a24089340e985a1233506c7d53ca8fb97815c",
+          "d1ab713320dd1338aa85d6644d88b82f08bcba7df2f9837d22b7abb8ef43c3c3",
+          "c7d884c3feafbe21b73f040aa710a11acf54068ddc5b559aed78e092f7c82f99"
+        ],
+        "selectionNote": "The user explicitly approved candidate 10 after listening to its exact MP3. It passed free recognition, constrained exact-token recognition, word-level alignment, decoding, and audio-level checks. Only this exact take is mapped and published; the batch-045 attempt remains held and prohibited from reuse. This is a single-row authorization, not a bulk unprotection."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "fresh-standalone-attempt-01",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-01.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-01.mp3",
+          "bytes": 28439,
+          "sha256": "433af16485d20f43ddabc8ad1f803de30e0029aa55a28927230ecff5df048ddb",
+          "decoded": true,
+          "durationSeconds": 3.527,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 22625,
+          "rms": 3106.3,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 2,
+          "attemptId": "fresh-standalone-attempt-02",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-02.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-02.mp3",
+          "bytes": 30111,
+          "sha256": "5172543f334c4a7032cf981d5288104576f20d44674f92b5b457260c254dd37a",
+          "decoded": true,
+          "durationSeconds": 3.736,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 20955,
+          "rms": 3131.1,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointed was manifested the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 3,
+          "attemptId": "fresh-standalone-attempt-03",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-03.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-03.mp3",
+          "bytes": 29484,
+          "sha256": "4af77cda2297963d596643208450d8910b9579153d171c6372af67ad3f55767b",
+          "decoded": true,
+          "durationSeconds": 3.657,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 18977,
+          "rms": 3100.4,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "not-selected-after-user-approved-attempt-10-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "not-user-selected",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 4,
+          "attemptId": "fresh-standalone-attempt-04",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-04.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-04.mp3",
+          "bytes": 28857,
+          "sha256": "6e360eaa7b611169d1dab137d61d4b67205adf9d2a33f77eaa33439d478298c3",
+          "decoded": true,
+          "durationSeconds": 3.579,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 20446,
+          "rms": 3223.1,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointment was manifested the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 5,
+          "attemptId": "fresh-standalone-attempt-05",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-05.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-05.mp3",
+          "bytes": 28021,
+          "sha256": "7381b6d9616d83e28b216dc1fc400c36b29f842a0faf0461c18689e0309fef74",
+          "decoded": true,
+          "durationSeconds": 3.474,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 20714,
+          "rms": 3254.8,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointed was manifested the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 6,
+          "attemptId": "fresh-standalone-attempt-06",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-06.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-06.mp3",
+          "bytes": 30529,
+          "sha256": "ba2e304b254452b3c520be7f8fa8353e450b18bef9dcf5028c20c8fbc2b1651e",
+          "decoded": true,
+          "durationSeconds": 3.788,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 22406,
+          "rms": 3227.3,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "not-selected-after-user-approved-attempt-10-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "not-user-selected",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 7,
+          "attemptId": "fresh-standalone-attempt-07",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-07.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-07.mp3",
+          "bytes": 28857,
+          "sha256": "54e9fe21be486e1dcae4d27a825a24089340e985a1233506c7d53ca8fb97815c",
+          "decoded": true,
+          "durationSeconds": 3.579,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 22467,
+          "rms": 3112.2,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "not-selected-after-user-approved-attempt-10-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "not-user-selected",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 8,
+          "attemptId": "fresh-standalone-attempt-08",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-08.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-08.mp3",
+          "bytes": 28857,
+          "sha256": "d1ab713320dd1338aa85d6644d88b82f08bcba7df2f9837d22b7abb8ef43c3c3",
+          "decoded": true,
+          "durationSeconds": 3.579,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 22190,
+          "rms": 3251.7,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 9,
+          "attemptId": "fresh-standalone-attempt-09",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-09.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-09.mp3",
+          "bytes": 28857,
+          "sha256": "c7d884c3feafbe21b73f040aa710a11acf54068ddc5b559aed78e092f7c82f99",
+          "decoded": true,
+          "durationSeconds": 3.579,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 25185,
+          "rms": 3246.1,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": false,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 0,
+          "decision": "held-free-recognition-disagreement-no-publication",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": false,
+          "publicationBlocker": "free-recognition-disagreement",
+          "productionMp3File": null,
+          "publishedMp3Bytes": null,
+          "publishedMp3Sha256": null,
+          "reuseGeneratedTakeProhibited": true
+        },
+        {
+          "index": 10,
+          "attemptId": "fresh-standalone-attempt-10",
+          "wordId": null,
+          "source": "cet6:manifest",
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "sourceFile": ".tmp-voice/manifest-fresh-10.mp3",
+          "generatedSourceFile": ".tmp-voice/manifest-fresh-10.mp3",
+          "bytes": 29902,
+          "sha256": "962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0",
+          "decoded": true,
+          "durationSeconds": 3.709,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 20682,
+          "rms": 3345,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "alignmentMethod": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 1,
+          "decision": "selected-and-user-approved-exact-mp3",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-045-full-pending-continuation",
+                "reason": "held-source-wav-validation-failed"
+              }
+            ]
+          },
+          "publicationAllowed": true,
+          "publicationBlocker": "none-after-explicit-user-selection",
+          "productionMp3File": "media/voice/s-29ecd346e21a5874.mp3",
+          "publishedMp3Bytes": 29902,
+          "publishedMp3Sha256": "962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0",
+          "publishedMp3Decoded": true,
+          "publishedMp3ExactTokenSequenceMatched": true,
+          "publishedMp3FreePocketSphinxHypothesis": "her disappointment was manifest in the silence that followed.",
+          "publishedMp3FreePocketSphinxExactMatch": true,
+          "publishedMp3BasicAudioMetricsPassed": true,
+          "userSelectionOverride": {
+            "applied": true,
+            "reason": "The user listened to the exact fresh candidate 10 and explicitly approved its exact MP3 hash after a one-sentence reconsideration of the batch-045 hold.",
+            "freeRecognitionDisagreementAcknowledged": false
+          }
+        }
+      ],
+      "items": [
+        {
+          "source": "cet6:manifest",
+          "wordId": null,
+          "text": "Her disappointment was manifest in the silence that followed.",
+          "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+          "clip": "s-29ecd346e21a5874",
+          "file": "s-29ecd346e21a5874.mp3",
+          "bytes": 29902,
+          "sha256": "962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0",
+          "alignment": "PocketSphinx constrained exact-token grammar plus independent word-level forced alignment.",
+          "alignedTokens": [
+            "her",
+            "disappointment",
+            "was",
+            "manifest",
+            "in",
+            "the",
+            "silence",
+            "that",
+            "followed"
+          ],
+          "ffmpegDecoded": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+          "basicAudioMetricsPassed": true,
+          "durationSeconds": 3.709,
+          "sampleRate": 44100,
+          "bitrate": 64000,
+          "peakSample": 20682,
+          "rms": 3345,
+          "userApproved": true,
+          "userApprovedAfterListening": true,
+          "manuallyHeardByUser": true,
+          "decision": "approved-exact-candidate-10-after-listening",
+          "sourceFile": ".tmp-voice/manifest-fresh-10.mp3",
+          "sourceOrigin": "generated-this-batch"
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 9,
+        "items": [
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-01",
+            "sourceFile": ".tmp-voice/manifest-fresh-01.mp3",
+            "bytes": 28439,
+            "sha256": "433af16485d20f43ddabc8ad1f803de30e0029aa55a28927230ecff5df048ddb",
+            "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-02",
+            "sourceFile": ".tmp-voice/manifest-fresh-02.mp3",
+            "bytes": 30111,
+            "sha256": "5172543f334c4a7032cf981d5288104576f20d44674f92b5b457260c254dd37a",
+            "unconstrainedPocketSphinxHypothesis": "her disappointed was manifested the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-03",
+            "sourceFile": ".tmp-voice/manifest-fresh-03.mp3",
+            "bytes": 29484,
+            "sha256": "4af77cda2297963d596643208450d8910b9579153d171c6372af67ad3f55767b",
+            "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": true,
+            "decision": "unselected-alternate-not-approved-no-publication",
+            "reason": "The user approved only candidate 10; this alternate was not selected, remains unpublished and uncached, and must not be reused.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-04",
+            "sourceFile": ".tmp-voice/manifest-fresh-04.mp3",
+            "bytes": 28857,
+            "sha256": "6e360eaa7b611169d1dab137d61d4b67205adf9d2a33f77eaa33439d478298c3",
+            "unconstrainedPocketSphinxHypothesis": "her disappointment was manifested the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-05",
+            "sourceFile": ".tmp-voice/manifest-fresh-05.mp3",
+            "bytes": 28021,
+            "sha256": "7381b6d9616d83e28b216dc1fc400c36b29f842a0faf0461c18689e0309fef74",
+            "unconstrainedPocketSphinxHypothesis": "her disappointed was manifested the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-06",
+            "sourceFile": ".tmp-voice/manifest-fresh-06.mp3",
+            "bytes": 30529,
+            "sha256": "ba2e304b254452b3c520be7f8fa8353e450b18bef9dcf5028c20c8fbc2b1651e",
+            "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": true,
+            "decision": "unselected-alternate-not-approved-no-publication",
+            "reason": "The user approved only candidate 10; this alternate was not selected, remains unpublished and uncached, and must not be reused.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-07",
+            "sourceFile": ".tmp-voice/manifest-fresh-07.mp3",
+            "bytes": 28857,
+            "sha256": "54e9fe21be486e1dcae4d27a825a24089340e985a1233506c7d53ca8fb97815c",
+            "unconstrainedPocketSphinxHypothesis": "her disappointment was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": true,
+            "decision": "unselected-alternate-not-approved-no-publication",
+            "reason": "The user approved only candidate 10; this alternate was not selected, remains unpublished and uncached, and must not be reused.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-08",
+            "sourceFile": ".tmp-voice/manifest-fresh-08.mp3",
+            "bytes": 28857,
+            "sha256": "d1ab713320dd1338aa85d6644d88b82f08bcba7df2f9837d22b7abb8ef43c3c3",
+            "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          },
+          {
+            "wordId": null,
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "attemptId": "fresh-standalone-attempt-09",
+            "sourceFile": ".tmp-voice/manifest-fresh-09.mp3",
+            "bytes": 28857,
+            "sha256": "c7d884c3feafbe21b73f040aa710a11acf54068ddc5b559aed78e092f7c82f99",
+            "unconstrainedPocketSphinxHypothesis": "her disappointed was manifest in the silence that followed",
+            "freePocketSphinxExactMatch": false,
+            "decision": "held-free-recognition-disagreement-no-publication",
+            "reason": "Free recognition disagreed with the exact text; the user approved only candidate 10. This attempt remains isolated, unpublished, uncached, and prohibited from reuse.",
+            "reuseGeneratedTakeProhibited": true
+          }
+        ]
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 10,
+        "pocketsphinxExactWordOrderAligned": 10,
+        "uniqueFileSha256": 10,
+        "unconstrainedPocketSphinxTranscriptsMatched": 4,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 10,
+        "exactSourceTrackWordOrderMatched": 10,
+        "sourceUnconstrainedRecognitionMatched": 4,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 10,
+        "directGeneratedMp3sDecoded": 10,
+        "directGeneratedMp3sConstrainedAligned": 10,
+        "directGeneratedMp3sFreeRecognized": 10,
+        "recognizerDisagreementCandidatesHeld": 6,
+        "unselectedButFreeRecognitionPassingCandidates": 3,
+        "finalMp3CandidatesEncoded": 0,
+        "finalMp3sDecoded": 1,
+        "finalMp3sPassingConstrainedAlignment": 1,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding. All ten generated MP3s were parsed and decoded with ffmpeg; each passed constrained token recognition, word-level alignment, duration, peak, and RMS checks. Four also matched independent unconstrained recognition; only the user-approved candidate 10 was published.",
+        "totalPublishedBytes": 29902,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "The user listened to the exact candidate-10 MP3 in the Arena viewer and explicitly approved that exact take.",
+        "scope": "published-production-mp3-only; the other nine attempts were not approved and remain unpublished, unmapped, and uncached.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "cet6:manifest",
+            "text": "Her disappointment was manifest in the silence that followed.",
+            "textSha256": "29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed",
+            "clip": "s-29ecd346e21a5874",
+            "file": "s-29ecd346e21a5874.mp3",
+            "bytes": 29902,
+            "sha256": "962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0",
+            "decision": "approved",
+            "notes": "Exact user selection after listening; free PocketSphinx, constrained recognition, forced alignment, ffmpeg decode, and fixed audio-level checks all matched. No earlier batch-045 audio was reused."
+          }
+        ],
+        "unapprovedAlternates": [
+          {
+            "attemptId": "fresh-standalone-attempt-01",
+            "sha256": "433af16485d20f43ddabc8ad1f803de30e0029aa55a28927230ecff5df048ddb",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-02",
+            "sha256": "5172543f334c4a7032cf981d5288104576f20d44674f92b5b457260c254dd37a",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-03",
+            "sha256": "4af77cda2297963d596643208450d8910b9579153d171c6372af67ad3f55767b",
+            "freePocketSphinxExactMatch": true,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-04",
+            "sha256": "6e360eaa7b611169d1dab137d61d4b67205adf9d2a33f77eaa33439d478298c3",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-05",
+            "sha256": "7381b6d9616d83e28b216dc1fc400c36b29f842a0faf0461c18689e0309fef74",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-06",
+            "sha256": "ba2e304b254452b3c520be7f8fa8353e450b18bef9dcf5028c20c8fbc2b1651e",
+            "freePocketSphinxExactMatch": true,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-07",
+            "sha256": "54e9fe21be486e1dcae4d27a825a24089340e985a1233506c7d53ca8fb97815c",
+            "freePocketSphinxExactMatch": true,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-08",
+            "sha256": "d1ab713320dd1338aa85d6644d88b82f08bcba7df2f9837d22b7abb8ef43c3c3",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          },
+          {
+            "attemptId": "fresh-standalone-attempt-09",
+            "sha256": "c7d884c3feafbe21b73f040aa710a11acf54068ddc5b559aed78e092f7c82f99",
+            "freePocketSphinxExactMatch": false,
+            "decision": "not-approved-not-published"
+          }
+        ]
+      },
+      "speechGenerationVoiceId": "voice-03"
     }
   ]
 }

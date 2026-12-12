@@ -459,11 +459,25 @@ vm.runInNewContext(source, ctx);
     assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-045 offline asset is missing: ${url}`);
   }
   assert.equal(batch045.heldRows.count, 4);
+  const batch055FreshManifest = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-055-full-pending-manifest-user-selected-take-10');
+  assert.ok(batch055FreshManifest, 'batch 055 is the only separately authorized reconsideration of a batch-045 held text');
+  assert.equal(batch055FreshManifest.selectionAudit.priorHeldAudioReused, false);
+  assert.equal(batch055FreshManifest.items[0].sha256, '962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0');
   for (const held of batch045.heldRows.items) {
     const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
-    assert.ok(!batch045Paths.includes(heldPath), `batch-045 held audio must not be warmed: ${held.source}`);
-    assert.ok(!bulk.includes(heldPath), `batch-045 held audio must not enter offline bulk assets: ${held.source}`);
-    assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-045 held MP3 must not be published: ${held.source}`);
+    assert.ok(!batch045Paths.includes(heldPath), `batch-045 held audio must not be warmed by its original batch: ${held.source}`);
+    if (held.source === 'cet6:manifest') {
+      const oldTrack = batch045.sourceTrackReports.find(track => track.source === held.source);
+      assert.equal(oldTrack.finalMp3Attempt, null);
+      assert.ok(bulk.includes(heldPath), 'the shared deterministic URL is allowlisted only for the distinct batch-055 user-selected MP3');
+      assert.notEqual(oldTrack.sourceFile, batch055FreshManifest.items[0].sourceFile, 'the batch-045 held WAV was not reused');
+      const currentBytes = fs.readFileSync(path.join(__dirname, '..', heldPath));
+      const currentHash = require('node:crypto').createHash('sha256').update(currentBytes).digest('hex');
+      assert.equal(currentHash, batch055FreshManifest.items[0].sha256);
+    } else {
+      assert.ok(!bulk.includes(heldPath), `batch-045 held audio must not enter offline bulk assets: ${held.source}`);
+      assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `batch-045 held MP3 must not be published: ${held.source}`);
+    }
   }
 
   const batch046 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-046-full-pending-continuation');
@@ -588,6 +602,24 @@ vm.runInNewContext(source, ctx);
     assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-054 offline asset is missing: ${url}`);
   }
   assert.equal(batch054Paths[0], './media/voice/s-2e3ad30f11d5d249.mp3');
+
+  const batch055 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-055-full-pending-manifest-user-selected-take-10');
+  assert.ok(batch055, 'batch 055 exact user-approved manifest take has an offline manifest');
+  assert.equal(batch055.items.length, 1);
+  assert.equal(batch055.clipsPublished, 1);
+  assert.equal(batch055.heldRows.count, 9, 'only the exact approved take is published; nine alternates remain held');
+  assert.equal(batch055.items[0].sha256, '962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0');
+  assert.equal(batch055.items[0].freePocketSphinxExactMatch, true);
+  const batch055Paths = Array.from(vm.runInNewContext('sentenceBatch055Assets', ctx));
+  assert.equal(batch055Paths.length, 1, 'only candidate 10 is allowlisted for batch 055');
+  assert.deepEqual(batch055Paths, batch055.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch055Paths) {
+    assert.ok(bulk.includes(url), `batch-055 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-055 offline asset is missing: ${url}`);
+    const bytes = fs.readFileSync(path.join(__dirname, '..', url));
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'), batch055.items[0].sha256);
+  }
+  assert.equal(batch055Paths[0], './media/voice/s-29ecd346e21a5874.mp3');
 
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');

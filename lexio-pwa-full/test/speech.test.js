@@ -83,7 +83,8 @@ const dir=path.join(__dirname,'..');
   const batch045AggregateExample='The aggregate production rose by ten percent last year.';
   assert.equal(recordings[batch045AggregateExample],'s-f7a3851f90a671c2','batch 045 exact approved recording maps to the unchanged source sentence');
   assert.ok(Object.values(wordbank.metadata.exampleTextMigrations||{}).some(migration=>migration.to===batch045AggregateExample),'batch 045 aggregate example remains an explicit migration target');
-  const deviceVoiceFallbackExamples=['The author builds up a useful composite picture of contemporary consumer culture.','Her disappointment was manifest in the silence that followed.','The fir tree stood beside the cabin.','Wild horses roamed across the vast steppe.',"The stallion's get was prized for its speed.",'The analyst offered a Freudian reading of the dream.'];
+  assert.ok(Object.values(wordbank.metadata.exampleTextMigrations||{}).some(migration=>migration.to==='Her disappointment was manifest in the silence that followed.'),'batch 055 manifest example remains an explicit migration target');
+  const deviceVoiceFallbackExamples=['The author builds up a useful composite picture of contemporary consumer culture.','The fir tree stood beside the cabin.','Wild horses roamed across the vast steppe.',"The stallion's get was prized for its speed.",'The analyst offered a Freudian reading of the dream.'];
   for(const text of deviceVoiceFallbackExamples){assert.ok(!Object.hasOwn(recordings,text),`new example should not point to a mismatched clip: ${text}`);assert.ok(Object.values(wordbank.metadata.exampleTextMigrations||{}).some(migration=>migration.to===text),`fallback example is explicitly migrated: ${text}`);}
   const migrationTargets=new Set(Object.values(wordbank.metadata.exampleTextMigrations||{}).map(row=>row.to));
   const exactTargets=[
@@ -431,6 +432,7 @@ const dir=path.join(__dirname,'..');
   const exclaimBubbleBatch052=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-052-us-grade-exclaim-bubble-held');
   const exclaimRainbowBatch053=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-053-us-grade-exclaim-rainbow-correction');
   const lightlyBatch054=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-054-us-grade-lightly-user-selected-fresh-take');
+  const manifestBatch055=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-055-full-pending-manifest-user-selected-take-10');
   assert.ok(usGradeExampleBatch015,'US grade exact-text sentence batch 015 is recorded');
   assert.ok(usGradeExampleBatch016,'US grade exact-text sentence batch 016 is recorded');
   assert.ok(usGradeExampleBatch017,'US grade exact-text sentence batch 017 is recorded');
@@ -467,6 +469,7 @@ const dir=path.join(__dirname,'..');
   assert.ok(dominateBatch051,'US-grade exact-text sentence batch 051 approved dominate correction is recorded');
   assert.ok(exclaimBubbleBatch052,'batch 052 restores the three historical exclaim recognition-failure attempts');
   assert.ok(lightlyBatch054,"batch 054 records the user's exact selection for the one-by-one lightly reconsideration");
+  assert.ok(manifestBatch055,"batch 055 records the user's exact selection for a one-by-one manifest reconsideration");
   assert.equal(dominateBatch051.humanListeningReview.reviewDate,'2026-11-20','batch 051 retains the actual user listening approval date');
   assert.equal(dominateBatch051.humanListeningReview.reviewDueDate,'2026-12-12','batch 051 follow-up review date is recorded separately');
   const originalExclaimDeferred=usGradeExampleBatch022.selectionAudit.oldCandidateReview.decisions.find(item=>item.wordId==='school-us6-exclaim');
@@ -566,6 +569,111 @@ const dir=path.join(__dirname,'..');
   assert.equal(selectedLightlyHash,lightlyFirstHash);
   assert.notEqual(selectedLightlyHash,lightlySecondHash,'the rejected second MP3 is not the production asset');
   console.log('✓ 例句批次 054：They play lightly 的第一条新录音由用户在获知自由识别分歧后明确选中；第二条未发布/映射/缓存，旧批次 016/036 音频仍未复用');
+  const manifestFreshText='Her disappointment was manifest in the silence that followed.';
+  const manifestFreshTextSha256='29ecd346e21a58745f3a7f8d5003a21b1c9918619ed18ed236dd762eab3017ed';
+  const manifestFreshClip='s-29ecd346e21a5874';
+  const manifestFreshSelectedHash='962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0';
+  const manifestPreviousHold045=fullSentenceBatch045.heldRows.items.find(item=>item.textSha256===manifestFreshTextSha256);
+  const manifestPreviousAttempt045=fullSentenceBatch045.sourceTrackReports.find(item=>item.source==='cet6:manifest');
+  assert.equal(manifestPreviousHold045?.reuseGeneratedTakeProhibited,true,'the old batch-045 manifest take remains held');
+  assert.equal(manifestPreviousAttempt045?.published,0);
+  assert.equal(manifestPreviousAttempt045?.finalMp3Attempt,null,'batch 045 never encoded a production MP3 for this held take');
+  assert.equal(manifestBatch055.itemsConsidered,1);
+  assert.equal(manifestBatch055.eligibleRows,0,'batch 055 is a single user-authorized reconsideration, not a strict-queue pass');
+  assert.equal(manifestBatch055.clipsPublished,1);
+  assert.equal(manifestBatch055.items.length,1);
+  assert.equal(manifestBatch055.sourceTrackReports.filter(item=>item.published===1).length,1);
+  assert.equal(manifestBatch055.voice_id,'voice-00','voice_id retains the project audio-catalog label');
+  assert.equal(manifestBatch055.speechGenerationVoiceId,'voice-03','the selected Arena speech-generation voice is recorded separately');
+  assert.equal(manifestBatch055.language,'en-US');
+  assert.equal(manifestBatch055.selectionAudit.strictFullSiteCandidates,0);
+  assert.equal(manifestBatch055.selectionAudit.selectedProtectedIntersections.held,1);
+  assert.equal(manifestBatch055.selectionAudit.priorHeldAudioReused,false);
+  assert.equal(manifestBatch055.selectionAudit.userSelectedCandidateSha256,manifestFreshSelectedHash);
+  assert.equal(manifestBatch055.selectionAudit.freeRecognitionExactAttempts,4);
+  assert.equal(manifestBatch055.audioVerification.individualFilesFfmpegDecoded,10);
+  assert.equal(manifestBatch055.audioVerification.pocketsphinxExactWordOrderAligned,10);
+  assert.equal(manifestBatch055.audioVerification.uniqueFileSha256,10);
+  assert.equal(manifestBatch055.audioVerification.sourceTracksFfmpegDecoded,10);
+  assert.equal(manifestBatch055.audioVerification.exactSourceTrackWordOrderMatched,10);
+  assert.equal(manifestBatch055.audioVerification.sourceUnconstrainedRecognitionMatched,4);
+  assert.equal(manifestBatch055.audioVerification.directGeneratedMp3sDecoded,10);
+  assert.equal(manifestBatch055.audioVerification.directGeneratedMp3sConstrainedAligned,10);
+  assert.equal(manifestBatch055.audioVerification.directGeneratedMp3sFreeRecognized,10);
+  assert.equal(manifestBatch055.audioVerification.recognizerDisagreementCandidatesHeld,6);
+  assert.equal(manifestBatch055.audioVerification.unselectedButFreeRecognitionPassingCandidates,3);
+  assert.equal(manifestBatch055.audioVerification.productionMp3sPublished,1);
+  assert.equal(manifestBatch055.audioVerification.humanApprovedProductionMp3s,1);
+  const expectedManifestAttemptHashes=['433af16485d20f43ddabc8ad1f803de30e0029aa55a28927230ecff5df048ddb','5172543f334c4a7032cf981d5288104576f20d44674f92b5b457260c254dd37a','4af77cda2297963d596643208450d8910b9579153d171c6372af67ad3f55767b','6e360eaa7b611169d1dab137d61d4b67205adf9d2a33f77eaa33439d478298c3','7381b6d9616d83e28b216dc1fc400c36b29f842a0faf0461c18689e0309fef74','ba2e304b254452b3c520be7f8fa8353e450b18bef9dcf5028c20c8fbc2b1651e','54e9fe21be486e1dcae4d27a825a24089340e985a1233506c7d53ca8fb97815c','d1ab713320dd1338aa85d6644d88b82f08bcba7df2f9837d22b7abb8ef43c3c3','c7d884c3feafbe21b73f040aa710a11acf54068ddc5b559aed78e092f7c82f99',manifestFreshSelectedHash];
+  assert.equal(manifestBatch055.sourceTrackReports.length,10);
+  assert.deepEqual(manifestBatch055.sourceTrackReports.map(item=>item.sha256),expectedManifestAttemptHashes);
+  assert.deepEqual(manifestBatch055.sourceTrackReports.map(item=>item.sourceFile),Array.from({length:10},(_,i)=>`.tmp-voice/manifest-fresh-${String(i+1).padStart(2,'0')}.mp3`));
+  assert.equal(new Set(expectedManifestAttemptHashes).size,10,'all ten independent generated attempts have unique source hashes');
+  const expectedManifestAttemptAudio=[
+    [28439,3.527,44100,64000,22625,3106.3,'her disappointed was manifest in the silence that followed',false],
+    [30111,3.736,44100,64000,20955,3131.1,'her disappointed was manifested the silence that followed',false],
+    [29484,3.657,44100,64000,18977,3100.4,'her disappointment was manifest in the silence that followed',true],
+    [28857,3.579,44100,64000,20446,3223.1,'her disappointment was manifested the silence that followed',false],
+    [28021,3.474,44100,64000,20714,3254.8,'her disappointed was manifested the silence that followed',false],
+    [30529,3.788,44100,64000,22406,3227.3,'her disappointment was manifest in the silence that followed',true],
+    [28857,3.579,44100,64000,22467,3112.2,'her disappointment was manifest in the silence that followed',true],
+    [28857,3.579,44100,64000,22190,3251.7,'her disappointed was manifest in the silence that followed',false],
+    [28857,3.579,44100,64000,25185,3246.1,'her disappointed was manifest in the silence that followed',false],
+    [29902,3.709,44100,64000,20682,3345,'her disappointment was manifest in the silence that followed',true]
+  ];
+  assert.deepEqual(manifestBatch055.sourceTrackReports.map(item=>[
+    item.bytes,item.durationSeconds,item.sampleRate,item.bitrate,item.peakSample,item.rms,
+    item.unconstrainedPocketSphinxHypothesis,item.freePocketSphinxExactMatch
+  ]),expectedManifestAttemptAudio,'batch-055 measurements and raw PocketSphinx hypotheses match independent checks of all ten MP3s');
+  assert.deepEqual(manifestBatch055.heldRows.items.map(item=>item.sha256),expectedManifestAttemptHashes.slice(0,9));
+  assert.deepEqual(manifestBatch055.heldRows.items.map(item=>[
+    item.sha256,item.unconstrainedPocketSphinxHypothesis,item.freePocketSphinxExactMatch
+  ]),manifestBatch055.sourceTrackReports.slice(0,9).map(item=>[
+    item.sha256,item.unconstrainedPocketSphinxHypothesis,item.freePocketSphinxExactMatch
+  ]),'all nine unapproved held rows mirror their audited source-track results');
+  assert.deepEqual(manifestBatch055.selectionAudit.userUnselectedCandidateSha256,expectedManifestAttemptHashes.slice(0,9));
+  assert.deepEqual(manifestBatch055.humanListeningReview.unapprovedAlternates.map(item=>item.sha256),expectedManifestAttemptHashes.slice(0,9));
+  assert.equal(manifestBatch055.heldRows.items.filter(item=>item.freePocketSphinxExactMatch).length,3);
+  assert.equal(manifestBatch055.sourceTrackReports.filter(item=>item.freePocketSphinxExactMatch).length,4);
+  assert.ok(manifestBatch055.sourceTrackReports.every(item=>item.exactTokenSequenceMatched&&item.alignedTokens.join(' ')==='her disappointment was manifest in the silence that followed'));
+  assert.ok(manifestBatch055.sourceTrackReports.slice(0,9).every(item=>item.published===0&&item.productionMp3File===null&&item.reuseGeneratedTakeProhibited===true));
+  assert.equal(manifestBatch055.sourceTrackReports[9].sha256,manifestFreshSelectedHash);
+  assert.equal(manifestBatch055.sourceTrackReports[9].published,1);
+  assert.equal(manifestBatch055.sourceTrackReports[9].publicationAllowed,true);
+  assert.equal(manifestBatch055.sourceTrackReports[9].productionMp3File,'media/voice/s-29ecd346e21a5874.mp3');
+  assert.equal(manifestBatch055.sourceTrackReports[9].publishedMp3Bytes,29902);
+  assert.equal(manifestBatch055.sourceTrackReports[9].publishedMp3Sha256,manifestFreshSelectedHash);
+  assert.equal(manifestBatch055.audioVerification.finalMp3CandidatesEncoded,0,'the approved source MP3 was copied byte-for-byte, not re-encoded');
+  assert.equal(manifestBatch055.audioVerification.finalMp3sDecoded,1);
+  assert.equal(manifestBatch055.audioVerification.finalMp3sPassingUnconstrainedRecognition,1);
+  assert.equal(manifestBatch055.heldRows.count,9);
+  assert.equal(manifestBatch055.humanListeningReview.reviewDate,'2026-11-20');
+  assert.equal(manifestBatch055.humanListeningReview.decision,'approved');
+  assert.equal(manifestBatch055.humanListeningReview.approvedItems.length,1);
+  assert.equal(manifestBatch055.humanListeningReview.approvedItems[0].sha256,manifestFreshSelectedHash);
+  assert.equal(manifestBatch055.humanListeningReview.unapprovedAlternates.length,9);
+  const manifestFreshItem=manifestBatch055.items[0];
+  assert.equal(manifestFreshItem.text,manifestFreshText);
+  assert.equal(manifestFreshItem.textSha256,manifestFreshTextSha256);
+  assert.equal(manifestFreshItem.clip,manifestFreshClip);
+  assert.equal(manifestFreshItem.bytes,29902);
+  assert.equal(manifestFreshItem.sha256,manifestFreshSelectedHash);
+  assert.equal(manifestFreshItem.sourceFile,'.tmp-voice/manifest-fresh-10.mp3');
+  assert.equal(manifestFreshItem.ffmpegDecoded,true);
+  assert.equal(manifestFreshItem.freePocketSphinxExactMatch,true);
+  assert.equal(manifestFreshItem.freePocketSphinxHypothesis,manifestFreshText.toLowerCase().replace(/[.!?]+$/g,''),'the recorded PocketSphinx hypothesis is the actual punctuation-free transcript');
+  assert.equal(manifestFreshItem.durationSeconds,3.709);
+  assert.equal(manifestFreshItem.sampleRate,44100);
+  assert.equal(manifestFreshItem.bitrate,64000);
+  assert.equal(manifestFreshItem.peakSample,20682);
+  assert.equal(manifestFreshItem.rms,3345);
+  assert.equal(manifestFreshItem.manuallyHeardByUser,true);
+  assert.equal(recordings[manifestFreshText],manifestFreshClip);
+  assert.ok(cached.includes(`./media/voice/${manifestFreshClip}.mp3`));
+  const manifestFreshBytes=fs.readFileSync(path.join(dir,'media/voice',`${manifestFreshClip}.mp3`));
+  assert.equal(manifestFreshBytes.length,29902);
+  assert.equal(require('node:crypto').createHash('sha256').update(manifestFreshBytes).digest('hex'),manifestFreshSelectedHash);
+  console.log('✓ 例句批次 055：manifest 仅发布用户听审批准的全新 10 号录音；4/10 自由识别通过，其余 9 条未复用/发布；批次 045 旧录音仍受保护');
   assert.equal(recordings[bubbleText],undefined,'failed bubble candidate has no exact-text recording map');
   assert.ok(!cached.includes(`./media/voice/${bubbleClip}.mp3`),'failed bubble candidate is not cached offline');
   assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${bubbleClip}.mp3`)),'failed bubble candidate is not published');
@@ -2723,8 +2831,8 @@ const dir=path.join(__dirname,'..');
   const queueSummary=JSON.parse(voiceQueue.stdout);
   assert.equal(queueSummary.uniqueRecordableSentences,19297);
   assert.equal(queueSummary.contentExcludedSentences,79);
-  assert.equal(queueSummary.recordedRecordableSentences,19133);
-  assert.equal(queueSummary.pendingRecordableSentences,164);
+  assert.equal(queueSummary.recordedRecordableSentences,19134);
+  assert.equal(queueSummary.pendingRecordableSentences,163);
   assert.equal(queueSummary.eligiblePendingRecordableSentences,0);
   assert.equal(queueSummary.uniqueDictionaryPhrases,471);
   assert.equal(queueSummary.recordedDictionaryPhrases,471);
@@ -2740,7 +2848,7 @@ const dir=path.join(__dirname,'..');
   assert.equal(fullSiteEligibleQueue.status,0,fullSiteEligibleQueue.stderr||fullSiteEligibleQueue.stdout);
   const fullSiteEligibleRows=fullSiteEligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
   assert.equal(fullSiteEligibleRows.length,queueSummary.eligiblePendingRecordableSentences);
-  assert.equal(fullSiteEligibleRows.length,0,'the approved rainbow exclaim sentence is published; remaining pending full-site rows retain historical protection');
+  assert.equal(fullSiteEligibleRows.length,0,'the approved batch-053, 054, and 055 takes are mapped; remaining pending full-site rows retain historical protection');
   assert.ok(fullSiteEligibleRows.every(row=>pendingTexts.has(row.text)),'eligible full-site sentences must be in the live pending queue');
   const conflictingQueueFlags=spawnSync(process.execPath,['scripts/voice-queue.mjs','--pending','--eligible'],{cwd:dir,encoding:'utf8'});
   assert.notEqual(conflictingQueueFlags.status,0);
@@ -2748,7 +2856,7 @@ const dir=path.join(__dirname,'..');
   const eligibleQueue=spawnSync(process.execPath,['scripts/us-grade-voice-audit.mjs','--eligible'],{cwd:dir,encoding:'utf8'});
   assert.equal(eligibleQueue.status,0,eligibleQueue.stderr||eligibleQueue.stdout);
   const eligibleRows=eligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
-  assert.equal(eligibleRows.length,0,'the approved rainbow exclaim sentence is mapped; all remaining US-grade candidates are protected');
+  assert.equal(eligibleRows.length,0,'the approved batch-054 lightly sentence is mapped; all remaining US-grade candidates are protected');
   assert.ok(eligibleRows.every(row=>row.type==='example'&&row.voice_id==='voice-00'&&row.language==='en-US'&&!row.existingExactFile));
   assert.ok(eligibleRows.every(row=>pendingTexts.has(row.text)),'strict candidates must be in the live exact-text pending queue');
   const eligibleHashes=new Set(eligibleRows.map(row=>require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex')));
@@ -3822,12 +3930,23 @@ const dir=path.join(__dirname,'..');
     assert.equal(attempt.freePocketSphinxExactMatch,false);
     assert.equal(attempt.finalMp3Attempt,null);
     assert.equal(held.reuseGeneratedTakeProhibited,true);
-    assert.ok(pendingTexts.has(held.text));
-    assert.equal(recordings[held.text],undefined);
-    assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${clip}.mp3`)));
-    assert.ok(!cached.includes(`./media/voice/${clip}.mp3`));
+    if(held.source==='cet6:manifest'){
+      assert.equal(held.text,manifestFreshText);
+      assert.equal(pendingTexts.has(held.text),false,'the exact text left the pending queue only after the separate batch-055 approval');
+      assert.equal(recordings[held.text],manifestFreshClip);
+      assert.ok(cached.includes(`./media/voice/${clip}.mp3`),'the deterministic URL is cached for the new batch-055 bytes only');
+      assert.equal(manifestFreshItem.sha256,manifestFreshSelectedHash);
+      assert.notEqual(attempt.sourceFile,manifestFreshItem.sourceFile,'batch-045 source WAV was not reused for batch 055');
+      const currentBytes=fs.readFileSync(path.join(dir,'media/voice',`${clip}.mp3`));
+      assert.equal(require('node:crypto').createHash('sha256').update(currentBytes).digest('hex'),manifestFreshSelectedHash);
+    }else{
+      assert.ok(pendingTexts.has(held.text));
+      assert.equal(recordings[held.text],undefined);
+      assert.ok(!fs.existsSync(path.join(dir,'media/voice',`${clip}.mp3`)));
+      assert.ok(!cached.includes(`./media/voice/${clip}.mp3`));
+    }
   }
-  console.log('✓ 例句批次 045：5 条全站待录独立 WAV 解码/受限对齐/音量通过；1 条最终 MP3 全检通过，4 条自由识别分歧隔离');
+  console.log('✓ 例句批次 045：4 条自由识别失败的旧 WAV 仍隔离；manifest 仅因批次 055 新录音另行获用户批准而映射，旧尝试未复用');
 
   const fullSentenceBatch046=usExampleSentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-046-full-pending-continuation');
   assert.ok(fullSentenceBatch046,'full pending exact-text sentence batch 046 audio and holds are recorded');
@@ -4144,5 +4263,5 @@ const dir=path.join(__dirname,'..');
   assert.equal(recordableUnmappedUSExamples.length,158);
   assert.ok(recordableUnmappedUSExamples.every(text=>pendingTexts.has(text)), 'every recordable unmapped US-grade example is queued for exact voice-00 recording');
   assert.ok(excludedUSExamples.every(text=>!pendingTexts.has(text)), 'content-screened examples are not offered for recording again');
-  console.log('✓ 19,297 条可录完整句中 19,133 条有 voice-00 录音，164 条待录；美国年级还缺 237 条例句，其中 79 条语音排除、158 条可录待补；严格候选 0 条；471 个词典短语均有映射');
+  console.log('✓ 19,297 条可录完整句中 19,134 条有 voice-00 录音，163 条待录；美国年级还缺 237 条例句，其中 79 条语音排除、158 条可录待补；严格候选 0 条；471 个词典短语均有映射');
 })().catch(e=>{console.error(e);process.exitCode=1;});
