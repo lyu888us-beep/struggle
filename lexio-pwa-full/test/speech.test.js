@@ -503,7 +503,7 @@ const dir=path.join(__dirname,'..');
   assert.equal(exclaimRainbowBatch053.items[0].bytes,19244);
   assert.equal(exclaimRainbowBatch053.items[0].sha256,'c7a0486b62eb81e75aa726c94f409a0bfef1462b2371cabba80886df02706941');
   assert.equal(exclaimRainbowBatch053.items[0].manuallyHeardByUser,true);
-  assert.equal(exclaimRainbowBatch053.humanListeningReview.reviewDate,'2026-11-20');
+  assert.equal(exclaimRainbowBatch053.humanListeningReview.reviewDate,'2026-12-12','batch 053 records the actual user listening approval date');
   assert.equal(exclaimRainbowBatch053.humanListeningReview.approvedItems[0].sha256,'c7a0486b62eb81e75aa726c94f409a0bfef1462b2371cabba80886df02706941');
   assert.equal(recordings[exclaimRainbowBatch053.items[0].text],exclaimRainbowBatch053.items[0].clip);
   assert.ok(cached.includes('./media/voice/s-353a953d9e44faf2.mp3'));
