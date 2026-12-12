@@ -57,3 +57,13 @@
 - 语音 manifest：`lexio-pwa-full/media/voice/word-audio-manifest.json`、`sentence-audio-manifest.json`
 - 测试：`lexio-pwa-full/test/nav.test.js`、`speech.test.js`、`sw.test.js`
 - Pages workflow：`.github/workflows/deploy-lexio-pages.yml`
+
+## Exclaim continuation after branch resync
+
+- The approved source example for `school-us6-exclaim` is **“The children exclaimed when they saw the rainbow.”**; the exact prior sentence **“The tourists exclaim with wonder freely.”** remains deferred in batch 022. `index.html` is v19, the exact migration is in `data/original-site-wordbank.json`, and regression tests cover both migration and preserved history.
+- Batch 052 restores the three failed takes for **“The students exclaimed when the experiment began to bubble.”** (text SHA-256 `e6eb938ac9d0066e7d18867dc24293fbde722ac40dd6db280b70489abb1fff1c`). Their hashes, sizes, and free-recognition failures are recorded; none may be reused, mapped, published, or cached.
+- Batch 051 keeps its actual human review date `2026-11-20` and separately records follow-up `reviewDueDate: 2026-12-12`.
+- A distinct take with SHA-256 `4c8fa93c33201d1652c4c92e55053351a57375905b59167cf46edae9d76e337d` was user-approved, but its ignored staging directory disappeared after a fresh checkout/branch resync. Its exact bytes were unavailable, so that hash was not published and its approval was not transferred to a different take.
+- The replacement MP3 was presented and separately approved by its exact SHA-256 `c7a0486b62eb81e75aa726c94f409a0bfef1462b2371cabba80886df02706941` (19,244 bytes, 2.35 seconds). It is now published byte-for-byte as `media/voice/s-353a953d9e44faf2.mp3`, mapped to the rainbow sentence, added to the Service Worker’s offline assets, and audited in batch 053. No re-encoding or gain adjustment was applied.
+- Batch 052 remains an audit-only hold for all three failed “experiment began to bubble” takes. None was reused, mapped, published, or cached; batch 022’s original exclaim deferral remains intact.
+- The strict US-grade queue is now clear of eligible candidates; batch 053 is the only new recording for `school-us6-exclaim`. Full test and deployment checks should be completed before finalizing the branch.

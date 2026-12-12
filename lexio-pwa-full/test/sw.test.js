@@ -546,6 +546,20 @@ vm.runInNewContext(source, ctx);
   }
   assert.equal(batch051Paths[0], './media/voice/s-dc38d86bf0f73b7e.mp3');
 
+  const batch053 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-053-us-grade-exclaim-rainbow-correction');
+  assert.ok(batch053, 'batch 053 approved rainbow exclaim take has an offline manifest');
+  assert.equal(batch053.items.length, 1);
+  assert.equal(batch053.clipsPublished, 1);
+  assert.equal(batch053.items[0].sha256, 'c7a0486b62eb81e75aa726c94f409a0bfef1462b2371cabba80886df02706941');
+  const batch053Paths = Array.from(vm.runInNewContext('sentenceBatch053Assets', ctx));
+  assert.equal(batch053Paths.length, 1, 'only the user-approved batch-053 exclaim MP3 is allowlisted');
+  assert.deepEqual(batch053Paths, batch053.items.map(item => `./media/voice/${item.clip}.mp3`));
+  for (const url of batch053Paths) {
+    assert.ok(bulk.includes(url), `batch-053 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-053 offline asset is missing: ${url}`);
+  }
+  assert.equal(batch053Paths[0], './media/voice/s-353a953d9e44faf2.mp3');
+
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');
   assert.ok(usGradeWordBatch003, 'US-grade headword batch 003 is listed for offline playback');
