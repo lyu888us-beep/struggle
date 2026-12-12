@@ -7,8 +7,28 @@ const root=new URL('../',import.meta.url), read=p=>readFileSync(new URL(p,root),
 const html=read('index.html');
 const clips=JSON.parse(html.match(/const selectedRecordings = (\{[\s\S]*?\});/)[1]);
 const sentenceManifest=JSON.parse(read('media/voice/sentence-audio-manifest.json'));
+const sha256=text=>createHash('sha256').update(String(text||'').trim()).digest('hex');
 const contentExcludedSentenceHashes=new Set((sentenceManifest.generatedBatches||[]).flatMap(batch=>batch.contentSafetyReview?.excludedTextSha256||[]));
-const isContentExcludedSentence=text=>contentExcludedSentenceHashes.has(createHash('sha256').update(text).digest('hex'));
+const isContentExcludedSentence=text=>contentExcludedSentenceHashes.has(sha256(text));
+const historicalProtectedHashes={
+  excluded:contentExcludedSentenceHashes,
+  skipped:new Set(),
+  held:new Set(),
+  deferred:new Set(),
+  recorded:new Set(),
+};
+function addHistoricalHash(set,item){
+  if(item?.textSha256)set.add(item.textSha256);
+  else if(item?.text)set.add(sha256(item.text));
+}
+for(const batch of sentenceManifest.generatedBatches||[]){
+  for(const item of batch.skippedItems||[])addHistoricalHash(historicalProtectedHashes.skipped,item);
+  for(const item of batch.heldRows?.items||[])addHistoricalHash(historicalProtectedHashes.held,item);
+  for(const item of batch.selectionAudit?.oldCandidateReview?.decisions||[]){
+    if(item.decision==='deferred')addHistoricalHash(historicalProtectedHashes.deferred,item);
+  }
+  for(const item of batch.items||[])if(item.text)historicalProtectedHashes.recorded.add(sha256(item.text));
+}
 const demo=vm.runInNewContext(html.match(/const SAMPLE_WORDS = (\[[\s\S]*?\n      \]);/)[1]);
 const wordbank=JSON.parse(read('data/original-site-wordbank.json'));
 const books=wordbank.books;
@@ -51,20 +71,28 @@ for(const [text,clip] of Object.entries(clips)){
 }
 const missing=[...sentences].filter(([text])=>!Object.hasOwn(clips,text));
 const missingDictionaryPhrases=phraseOnly.filter(([text])=>!Object.hasOwn(clips,text));
+const hasHistoricalProtection=text=>Object.values(historicalProtectedHashes).some(hashes=>hashes.has(sha256(text)));
+const hasOrphanExactFile=text=>existsSync(new URL(`media/voice/s-${sha256(text).slice(0,16)}.mp3`,root));
+const eligibleMissing=missing.filter(([text])=>!hasHistoricalProtection(text)&&!hasOrphanExactFile(text));
 const summary={
   uniqueRecordableSentences:sentences.size,
   contentExcludedSentences:contentExcludedRecordableSentences.length,
   recordedRecordableSentences:sentences.size-missing.length,
   pendingRecordableSentences:missing.length,
+  eligiblePendingRecordableSentences:eligibleMissing.length,
   uniqueDictionaryPhrases:phraseOnly.length,
   recordedDictionaryPhrases:phraseOnly.length-missingDictionaryPhrases.length,
   pendingDictionaryPhrases:missingDictionaryPhrases.length,
   missingMappedAudioFiles:0,
 };
-if(process.argv.includes('--pending')){
-  for(const [text,source] of missing){const id=createHash('sha256').update(text).digest('hex').slice(0,16);
+const pendingOnly=process.argv.includes('--pending');
+const eligibleOnly=process.argv.includes('--eligible');
+if(pendingOnly&&eligibleOnly)throw new Error('Choose only one of --pending and --eligible');
+if(pendingOnly||eligibleOnly){
+  const rows=pendingOnly?missing:eligibleMissing;
+  for(const [text,source] of rows){const id=sha256(text).slice(0,16);
     console.log(JSON.stringify({voice_id:'voice-00',text,source,file:`media/voice/s-${id}.mp3`}));}
-  if(missingDictionaryPhrases.length)console.error(JSON.stringify({
+  if(pendingOnly&&missingDictionaryPhrases.length)console.error(JSON.stringify({
     note:'Dictionary fragments are reported separately and are not emitted as full-sentence jobs.',
     pendingDictionaryPhrases:missingDictionaryPhrases.length,
   }));

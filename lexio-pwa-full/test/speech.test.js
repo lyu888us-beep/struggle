@@ -2603,6 +2603,7 @@ const dir=path.join(__dirname,'..');
   assert.equal(queueSummary.contentExcludedSentences,79);
   assert.equal(queueSummary.recordedRecordableSentences,19127);
   assert.equal(queueSummary.pendingRecordableSentences,170);
+  assert.equal(queueSummary.eligiblePendingRecordableSentences,0);
   assert.equal(queueSummary.uniqueDictionaryPhrases,471);
   assert.equal(queueSummary.recordedDictionaryPhrases,471);
   assert.equal(queueSummary.pendingDictionaryPhrases,0);
@@ -2613,6 +2614,15 @@ const dir=path.join(__dirname,'..');
   assert.equal(pendingRows.length,queueSummary.pendingRecordableSentences);
   assert.ok(pendingRows.every(row=>row.voice_id==='voice-00'&&row.file.startsWith('media/voice/s-')));
   const pendingTexts=new Set(pendingRows.map(row=>row.text));
+  const fullSiteEligibleQueue=spawnSync(process.execPath,['scripts/voice-queue.mjs','--eligible'],{cwd:dir,encoding:'utf8'});
+  assert.equal(fullSiteEligibleQueue.status,0,fullSiteEligibleQueue.stderr||fullSiteEligibleQueue.stdout);
+  const fullSiteEligibleRows=fullSiteEligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
+  assert.equal(fullSiteEligibleRows.length,queueSummary.eligiblePendingRecordableSentences);
+  assert.equal(fullSiteEligibleRows.length,0,'all current full-site pending sentences have a historical protection record');
+  assert.ok(fullSiteEligibleRows.every(row=>pendingTexts.has(row.text)),'eligible full-site sentences must be in the live pending queue');
+  const conflictingQueueFlags=spawnSync(process.execPath,['scripts/voice-queue.mjs','--pending','--eligible'],{cwd:dir,encoding:'utf8'});
+  assert.notEqual(conflictingQueueFlags.status,0);
+  assert.match(conflictingQueueFlags.stderr,/Choose only one of --pending and --eligible/);
   const eligibleQueue=spawnSync(process.execPath,['scripts/us-grade-voice-audit.mjs','--eligible'],{cwd:dir,encoding:'utf8'});
   assert.equal(eligibleQueue.status,0,eligibleQueue.stderr||eligibleQueue.stdout);
   const eligibleRows=eligibleQueue.stdout.trim().split(/\r?\n/).filter(Boolean).map(line=>JSON.parse(line));
@@ -2629,6 +2639,20 @@ const dir=path.join(__dirname,'..');
     for(const item of batch.items||[])if(String(item.source||'').startsWith('us-grade:')&&item.text)protectedHashes.add(require('node:crypto').createHash('sha256').update(item.text.trim()).digest('hex'));
   }
   assert.ok([...eligibleHashes].every(hash=>!protectedHashes.has(hash)),'strict candidates must not overlap any historical skip, hold, deferral, or published exact text');
+  const fullSiteProtectedHashes=new Set();
+  const addProtectedText=item=>{
+    if(item?.textSha256)fullSiteProtectedHashes.add(item.textSha256);
+    else if(item?.text)fullSiteProtectedHashes.add(require('node:crypto').createHash('sha256').update(item.text.trim()).digest('hex'));
+  };
+  for(const batch of sentenceManifest.generatedBatches){
+    for(const hash of batch.contentSafetyReview?.excludedTextSha256||[])fullSiteProtectedHashes.add(hash);
+    for(const item of batch.skippedItems||[])addProtectedText(item);
+    for(const item of batch.heldRows?.items||[])addProtectedText(item);
+    for(const item of batch.selectionAudit?.oldCandidateReview?.decisions||[])if(item.decision==='deferred')addProtectedText(item);
+    for(const item of batch.items||[])addProtectedText(item);
+  }
+  assert.ok(pendingRows.every(row=>fullSiteProtectedHashes.has(require('node:crypto').createHash('sha256').update(row.text.trim()).digest('hex'))||fs.existsSync(path.join(dir,row.file))),
+    'each pending sentence must be historically protected or have its deterministic exact-text file already present');
   const sentenceBatch034=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-034-us-grade-copy-corrections');
   const sentenceBatch035=sentenceManifest.generatedBatches.find(batch=>batch.id==='sentence-batch-035-us-grade-copy-correction-followup');
   assert.ok(sentenceBatch034,'batch 034 records twenty copy corrections and per-take audio decisions');
