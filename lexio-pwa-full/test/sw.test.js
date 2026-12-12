@@ -279,9 +279,14 @@ vm.runInNewContext(source, ctx);
   assert.equal(batch036.heldRows.count, 10);
   assert.equal(batch036.audioVerification.productionMp3sPublished, 0);
   const batch054FreshLightly = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-054-us-grade-lightly-user-selected-fresh-take');
-  assert.ok(batch054FreshLightly, 'batch 054 is the only separately authorized reconsideration of a batch-036 held text');
+  assert.ok(batch054FreshLightly, 'batch 054 separately authorizes only its exact held-text reconsideration');
   assert.equal(batch054FreshLightly.selectionAudit.priorHeldAudioReused, false);
   assert.equal(batch054FreshLightly.items[0].sha256, '4dec21fcb60479c1d63bbdd17d8ef8820eee9cc53c04ef1d2547c8157682fa03');
+  const batch056FreshScholar = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-056-us-grade-scholar-user-selected-fresh-take');
+  assert.ok(batch056FreshScholar, 'batch 056 separately authorizes only its exact scholar held-text reconsideration');
+  assert.equal(batch056FreshScholar.selectionAudit.priorHeldAudioReused, false);
+  assert.equal(batch056FreshScholar.selectionAudit.priorSkippedAudioReused, false);
+  assert.equal(batch056FreshScholar.items[0].sha256, 'a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085');
   for (const held of batch036.heldRows.items) {
     const heldPath = `./media/voice/s-${held.textSha256.slice(0, 16)}.mp3`;
     if (held.wordId === 'school-us4-lightly') {
@@ -293,6 +298,16 @@ vm.runInNewContext(source, ctx);
       const currentHash = require('node:crypto').createHash('sha256').update(currentBytes).digest('hex');
       assert.equal(currentHash, batch054FreshLightly.items[0].sha256, 'the cached URL resolves to the exact user-selected batch-054 bytes');
       assert.notEqual(currentHash, oldTrack.finalMp3Attempt.sha256, 'the historically protected batch-036 MP3 was not published or reused');
+    } else if (held.wordId === 'school-us4-scholar') {
+      const oldTrack = batch036.sourceTrackReports.find(track => track.wordId === held.wordId);
+      assert.equal(held.reuseGeneratedTakeProhibited, true);
+      assert.equal(oldTrack.published, 0);
+      assert.ok(bulk.includes(heldPath), 'the deterministic scholar URL is allowlisted only for the distinct batch-056 user-approved take');
+      const currentBytes = fs.readFileSync(path.join(__dirname, '..', heldPath));
+      const currentHash = require('node:crypto').createHash('sha256').update(currentBytes).digest('hex');
+      assert.equal(currentHash, batch056FreshScholar.items[0].sha256, 'the cached URL resolves to the exact batch-056 user-approved bytes');
+      assert.notEqual(currentHash, oldTrack.finalMp3Attempt.sha256, 'the historically protected batch-036 MP3 was not published or reused');
+      assert.notEqual(batch056FreshScholar.items[0].sourceFile, oldTrack.sourceFile, 'the fresh MP3 was generated independently of the held batch-036 WAV');
     } else {
       assert.ok(!bulk.includes(heldPath), `historically protected batch-036 audio must not enter offline assets: ${held.wordId}`);
       assert.ok(!fs.existsSync(path.join(__dirname, '..', heldPath)), `historically protected batch-036 MP3 must not be published: ${held.wordId}`);
@@ -620,6 +635,25 @@ vm.runInNewContext(source, ctx);
     assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'), batch055.items[0].sha256);
   }
   assert.equal(batch055Paths[0], './media/voice/s-29ecd346e21a5874.mp3');
+
+  const batch056 = sentenceManifest.generatedBatches.find(batch => batch.id === 'sentence-batch-056-us-grade-scholar-user-selected-fresh-take');
+  assert.ok(batch056, 'batch 056 records the exact user-approved scholar candidate');
+  assert.equal(batch056.items.length, 1);
+  assert.equal(batch056.clipsPublished, 1);
+  assert.equal(batch056.selectionAudit.priorSkippedAudioReused, false);
+  assert.equal(batch056.selectionAudit.priorHeldAudioReused, false);
+  assert.equal(batch056.items[0].sha256, 'a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085');
+  const batch056Paths = Array.from(vm.runInNewContext('sentenceBatch056Assets', ctx));
+  assert.equal(batch056Paths.length, 1, 'only the user-approved batch-056 take is allowlisted');
+  assert.deepEqual(batch056Paths, batch056.items.map(item => `./media/voice/${item.clip}.mp3`));
+  assert.equal(batch056Paths[0], './media/voice/s-0108f8df8b23b902.mp3');
+  for (const url of batch056Paths) {
+    assert.ok(bulk.includes(url), `batch-056 clip is not in bulk offline assets: ${url}`);
+    assert.ok(fs.existsSync(path.join(__dirname, '..', url)), `batch-056 offline asset is missing: ${url}`);
+    const bytes = fs.readFileSync(path.join(__dirname, '..', url));
+    assert.equal(bytes.length, 16318);
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'), batch056.items[0].sha256);
+  }
 
   const wordManifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'media', 'voice', 'word-audio-manifest.json'), 'utf8'));
   const usGradeWordBatch003 = wordManifest.generatedBatches.find(batch => batch.id === 'us-grade-1-9-voice00-batched-003-headword-backfill');

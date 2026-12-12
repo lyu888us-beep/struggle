@@ -75041,6 +75041,242 @@
         ]
       },
       "speechGenerationVoiceId": "voice-03"
+    },
+    {
+      "id": "sentence-batch-056-us-grade-scholar-user-selected-fresh-take",
+      "sourcePack": "us-grade-1-9",
+      "itemsConsidered": 1,
+      "eligibleRows": 0,
+      "clipsPublished": 1,
+      "skippedAfterSafetyChecks": 0,
+      "unsafeBoundaries": 0,
+      "alignmentFailedGroups": [],
+      "generatedSourceClips": 1,
+      "decodedSourceClips": 1,
+      "individuallyHumanListened": true,
+      "humanListeningReviewCompleted": true,
+      "automatedKeywordFlagsAreSafetyVerdicts": false,
+      "captureMethod": "One fresh standalone MP3 was generated for the user-approved exact US-grade sentence using Arena speech-generation voice-03 (en-US). The user listened to the exact candidate and approved only this SHA-256; no held or skipped audio was reused.",
+      "productionEncoding": "The exact user-approved generated MP3 was copied byte-for-byte into production; no gain adjustment, editing, or re-encoding.",
+      "sourceAudioGroups": [],
+      "contentSafetyReview": {
+        "reviewed": 1,
+        "excludedCandidates": 0,
+        "excludedTextSha256": [],
+        "excludedClipIds": [],
+        "automatedKeywordFlagsAreSafetyVerdicts": false,
+        "moderationBlockedPhraseMatches": 0,
+        "decisions": [
+          {
+            "source": "us-grade:school-us4-scholar",
+            "wordId": "school-us4-scholar",
+            "text": "The young scholar learns quickly.",
+            "textSha256": "0108f8df8b23b90228f680ed4bc88a57721c859d410085cae97a0ef4fb7d11c8",
+            "decision": "historically-protected-row-authorized-for-one-fresh-standalone-attempt",
+            "reason": "The exact row remains protected by batch 016 unsafe-boundary and batch 036 held-history records; the user separately authorized this one standalone fresh recording and approved its exact hash. This approval does not alter the earlier protection decisions or authorize other rows."
+          }
+        ]
+      },
+      "selectionAudit": {
+        "candidatePoolSource": "Fresh US-grade --pending snapshot: this exact example was pending but protected by batch-016 unsafe-boundary and batch-036 held history. Strict --eligible returned zero. The user selected this one row for a fresh standalone attempt; no other protected row was authorized.",
+        "wholeSitePendingRecordableSentencesBeforeSelection": 163,
+        "strictUSGradeCandidates": 0,
+        "selectedForRecording": 1,
+        "selectedSentencesIndividuallyReviewed": true,
+        "selectedSources": [
+          "us-grade:school-us4-scholar"
+        ],
+        "selectedTextSha256": [
+          "0108f8df8b23b90228f680ed4bc88a57721c859d410085cae97a0ef4fb7d11c8"
+        ],
+        "allSelectedRowsWereExactCurrentlyPendingExamples": true,
+        "allSelectedRowsHadNoMappedOrExistingExactFile": true,
+        "selectedProtectedIntersections": {
+          "excluded": 0,
+          "skipped": 1,
+          "held": 1,
+          "deferred": 0,
+          "previouslyRecorded": 0
+        },
+        "priorHeldRowsExplicitlyRetried": 1,
+        "priorSkippedAudioReused": false,
+        "priorHeldAudioReused": false,
+        "freshAttemptsForSingleSentence": 1,
+        "userAuthorizedFreshAttempts": 1,
+        "userSelectedCandidateSha256": "a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085",
+        "userUnselectedCandidateSha256": [],
+        "selectionNote": "The user listened to and explicitly approved the exact fresh standalone MP3 by SHA-256. Only this one take is published. The batch-016 skip, batch-036 hold, and all unrelated historical protections remain recorded and in force."
+      },
+      "sourceTrackReports": [
+        {
+          "index": 1,
+          "attemptId": "fresh-standalone-attempt-01",
+          "wordId": "school-us4-scholar",
+          "source": "us-grade:school-us4-scholar",
+          "text": "The young scholar learns quickly.",
+          "textSha256": "0108f8df8b23b90228f680ed4bc88a57721c859d410085cae97a0ef4fb7d11c8",
+          "clip": "s-0108f8df8b23b902",
+          "sourceFile": ".tmp-voice/scholar-fresh-01.mp3",
+          "generatedSourceFile": ".tmp-voice/scholar-fresh-01.mp3",
+          "bytes": 16318,
+          "sha256": "a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085",
+          "decoded": true,
+          "durationSeconds": 2.011,
+          "sampleRate": 44100,
+          "bitrate": 63998,
+          "peakSample": 18679,
+          "rms": 2956.8,
+          "exactTokenSequenceMatched": true,
+          "alignedTokens": [
+            "the",
+            "young",
+            "scholar",
+            "learns",
+            "quickly"
+          ],
+          "alignmentMethod": "PocketSphinx JSGF constrained exact-token sequence alignment; unconstrained PocketSphinx recognition checked independently.",
+          "unconstrainedPocketSphinxHypothesis": "the young scholar learns quickly",
+          "freePocketSphinxExactMatch": true,
+          "freeRecognitionOrthographicNormalizationUsed": false,
+          "basicAudioMetricsPassed": true,
+          "uniqueSha256": true,
+          "published": 1,
+          "decision": "selected-and-user-approved-exact-mp3",
+          "sourceRole": "standalone-generated-utterance-attempt",
+          "sourceOrigin": "generated-this-batch",
+          "priorProtection": {
+            "protected": true,
+            "categories": [
+              "skipped",
+              "held"
+            ],
+            "history": [
+              {
+                "batchId": "sentence-batch-016-us-grade-examples",
+                "reason": "unsafe-boundary"
+              },
+              {
+                "batchId": "sentence-batch-036-us-grade-examples",
+                "reason": "held-historical-skip-protection-no-publication"
+              }
+            ]
+          },
+          "productionMp3File": "media/voice/s-0108f8df8b23b902.mp3",
+          "publishedMp3Bytes": 16318,
+          "publishedMp3Sha256": "a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085",
+          "publishedMp3Decoded": true,
+          "publishedMp3ExactTokenSequenceMatched": true,
+          "publishedMp3FreePocketSphinxHypothesis": "the young scholar learns quickly",
+          "publishedMp3FreePocketSphinxExactMatch": true,
+          "publishedMp3BasicAudioMetricsPassed": true,
+          "publishedMp3PeakSample": 18679,
+          "publishedMp3Rms": 2956.8,
+          "publishedMp3DurationSeconds": 2.011,
+          "publishedMp3FreeRecognitionOrthographicNormalizationUsed": false,
+          "publicationAllowed": true,
+          "publicationBlocker": "none-after-explicit-user-selection",
+          "userSelectionOverride": {
+            "applied": true,
+            "reason": "After listening to the exact fresh standalone take, the user explicitly approved SHA-256 a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085. Only this one exact MP3 is authorized; prior batch-016/036 protection records remain intact.",
+            "freeRecognitionDisagreementAcknowledged": false
+          }
+        }
+      ],
+      "items": [
+        {
+          "source": "us-grade:school-us4-scholar",
+          "wordId": "school-us4-scholar",
+          "text": "The young scholar learns quickly.",
+          "textSha256": "0108f8df8b23b90228f680ed4bc88a57721c859d410085cae97a0ef4fb7d11c8",
+          "clip": "s-0108f8df8b23b902",
+          "file": "s-0108f8df8b23b902.mp3",
+          "bytes": 16318,
+          "sha256": "a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085",
+          "alignment": "PocketSphinx constrained exact-token sequence and independent word-level alignment; the final MP3 was decoded, freely recognized, and checked for audio levels.",
+          "alignedTokens": [
+            "the",
+            "young",
+            "scholar",
+            "learns",
+            "quickly"
+          ],
+          "ffmpegDecoded": true,
+          "freePocketSphinxExactMatch": true,
+          "freePocketSphinxHypothesis": "the young scholar learns quickly",
+          "basicAudioMetricsPassed": true,
+          "durationSeconds": 2.011,
+          "sampleRate": 44100,
+          "bitrate": 63998,
+          "peakSample": 18679,
+          "rms": 2956.8,
+          "userApproved": true,
+          "userApprovedAfterListening": true,
+          "manuallyHeardByUser": true,
+          "decision": "approved-exact-candidate-01-after-listening",
+          "sourceFile": ".tmp-voice/scholar-fresh-01.mp3",
+          "sourceOrigin": "generated-this-batch"
+        }
+      ],
+      "skippedItems": [],
+      "unsafeBoundaryDetails": [],
+      "heldRows": {
+        "count": 0,
+        "items": []
+      },
+      "audioVerification": {
+        "individualFilesFfmpegDecoded": 1,
+        "pocketsphinxExactWordOrderAligned": 1,
+        "uniqueFileSha256": 1,
+        "unconstrainedPocketSphinxTranscriptsMatched": 1,
+        "individuallyHeardByHuman": true,
+        "sourceTracksFfmpegDecoded": 0,
+        "exactSourceTrackWordOrderMatched": 0,
+        "sourceUnconstrainedRecognitionMatched": 0,
+        "sourceCutBoundariesCheckedUsing20msRms": 0,
+        "safeSourceBoundariesFound": 0,
+        "publishedCutsUsingSafeBoundaries": 0,
+        "unsafeSourceBoundariesRejected": 0,
+        "recoverySourceTracks": 0,
+        "standaloneGeneratedUtteranceAttempts": 1,
+        "directGeneratedMp3sDecoded": 1,
+        "directGeneratedMp3sConstrainedAligned": 1,
+        "directGeneratedMp3sFreeRecognized": 1,
+        "recognizerDisagreementCandidatesHeld": 0,
+        "finalMp3CandidatesEncoded": 0,
+        "finalMp3sDecoded": 1,
+        "finalMp3sPassingConstrainedAlignment": 1,
+        "finalMp3sPassingUnconstrainedRecognition": 1,
+        "finalMp3sHeldAfterRecognition": 0,
+        "recordingLevelNormalizedFiles": 0,
+        "recordingLevelNormalizationMethod": "No gain adjustment or re-encoding; direct MP3 decoded at 16 kHz, constrained-aligned, independently word-aligned, freely recognized, and checked for duration, peak, and RMS.",
+        "totalPublishedBytes": 16318,
+        "productionMp3sPublished": 1,
+        "humanApprovedProductionMp3s": 1
+      },
+      "voice_id": "voice-00",
+      "language": "en-US",
+      "speechGenerationVoiceId": "voice-03",
+      "humanListeningReview": {
+        "reviewDate": "2026-11-20",
+        "reviewerType": "human",
+        "method": "The exact generated MP3 was presented in the Arena file viewer and explicitly approved by the user after listening.",
+        "scope": "published-production-mp3-only; historical source takes and all unrelated protected rows remain unapproved and unpublished.",
+        "decision": "approved",
+        "approvedItems": [
+          {
+            "source": "us-grade:school-us4-scholar",
+            "text": "The young scholar learns quickly.",
+            "textSha256": "0108f8df8b23b90228f680ed4bc88a57721c859d410085cae97a0ef4fb7d11c8",
+            "clip": "s-0108f8df8b23b902",
+            "file": "s-0108f8df8b23b902.mp3",
+            "bytes": 16318,
+            "sha256": "a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085",
+            "decision": "approved",
+            "notes": "The user listened to the exact candidate and explicitly approved SHA-256 a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085. This approval applies only to this MP3."
+          }
+        ],
+        "unapprovedAlternates": []
+      }
     }
   ]
 }
