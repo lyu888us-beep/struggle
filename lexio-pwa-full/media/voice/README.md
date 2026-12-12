@@ -4,8 +4,8 @@
 
 - 全站完整句队列：19,297 条可录文本中 19,135 条已映射，162 条仍待录；剩余待录项均保留历史保护，严格候选为 0。471 个词典短语全部有音频，映射缺失文件为 0。
 - 美国 1–9 年级：2,300/2,300 个词头录音；1,706/1,942 条例句有精确音频，79 条内容排除，157 条待补，当前严格 eligible 为 0。
-- 批次 056 集成用户听审后按精确 hash 批准的 `The young scholar learns quickly.`（`school-us4-scholar`）→ `s-0108f8df8b23b902.mp3`（16,318 bytes，SHA-256 `a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085`）。MP3 解码、受限精确词序、五词对齐、自由识别、音量和哈希均通过；Arena 生成音色 `voice-03` 与项目音频目录标签 `voice-00` 分开记载。批次 016 `unsafe-boundary` 跳过及批次 036 held 音频保持原样，旧 WAV/MP3 未复用；该单句授权不解除其他保护。详见 `sentence-audio-manifest.json`。
-- 批次 055 的 `Her disappointment was manifest in the silence that followed.` 仍只发布用户听审后选择的 10 号新录音 `s-29ecd346e21a5874.mp3`（29,902 bytes，SHA-256 `962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0`）；另外九条不发布、不缓存、不得复用。批次 045 旧源音频仍 held。
+- 批次 056 集成用户听审后按精确 hash 批准的 `The young scholar learns quickly.`（`school-us4-scholar`）→ `s-0108f8df8b23b902.mp3`（16,318 bytes，SHA-256 `a99aa361d5d7ad3136bbd5250c661d5785ea411a4335487cf484f83f2acb8085`）；实际听审/批准日为 `2026-11-20`。MP3 解码、受限精确词序、五词对齐、自由识别、音量和哈希均通过；Arena 生成音色 `voice-03` 与项目音频目录标签 `voice-00` 分开记载。批次 016 `unsafe-boundary` 跳过及批次 036 held 音频保持原样，旧 WAV/MP3 未复用；该单句授权不解除其他保护。详见 `sentence-audio-manifest.json`。
+- 批次 055 的 `Her disappointment was manifest in the silence that followed.` 仍只发布用户听审后选择的 10 号新录音 `s-29ecd346e21a5874.mp3`（29,902 bytes，SHA-256 `962c6a7361150b9258a6c53532b0e3003296a12445ec2b48f73333c488b894e0`）；实际听审/批准日期更正为 `2026-12-12`。另外九条不发布、不缓存、不得复用，批次 045 旧源音频仍 held。批次 051 的实际听审日 `2026-11-20` 与复审到期日 `2026-12-12` 是独立日期，均保持不变。
 - 本地语音临时素材和 PocketSphinx/FFmpeg 依赖位于被根目录 `.gitignore` 忽略的 `.tmp-voice/`；不要提交 WAV、未选暂存 MP3、模型包或临时审计脚本。逐条机器审计记录在 `sentence-audio-manifest.json`。
 
 旧章节中“当前/截至批次 043”等计数是历史快照；如有差异，以本节、实时 `voice-queue.mjs`／`us-grade-voice-audit.mjs` 输出和 Git manifest 为准。

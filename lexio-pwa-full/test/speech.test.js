@@ -649,7 +649,7 @@ const dir=path.join(__dirname,'..');
   assert.equal(manifestBatch055.audioVerification.finalMp3sDecoded,1);
   assert.equal(manifestBatch055.audioVerification.finalMp3sPassingUnconstrainedRecognition,1);
   assert.equal(manifestBatch055.heldRows.count,9);
-  assert.equal(manifestBatch055.humanListeningReview.reviewDate,'2026-11-20');
+  assert.equal(manifestBatch055.humanListeningReview.reviewDate,'2026-12-12','batch 055 records the actual user listening approval date');
   assert.equal(manifestBatch055.humanListeningReview.decision,'approved');
   assert.equal(manifestBatch055.humanListeningReview.approvedItems.length,1);
   assert.equal(manifestBatch055.humanListeningReview.approvedItems[0].sha256,manifestFreshSelectedHash);
